@@ -18,6 +18,7 @@ export function Navbar() {
     { label: "Online Consult", href: "/online-homeopathy-consultation" },
     { label: "Treatments", href: "/treatment" },
     { label: "Find Doctors", href: "/doctors" },
+    { label: "Blog", href: "/blog" },
     { label: "For Doctors", href: "/join" },
     { label: "About", href: "/about" },
   ];
