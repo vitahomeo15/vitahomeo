@@ -17,7 +17,8 @@ export type PractitionerCategory = "homoeopathy" | "electro_homoeopathy" | "othe
 export type PractitionerClassification = 
   | "Verified Homoeopathy Practitioner" 
   | "Verified Electro Homoeopathy Practitioner" 
-  | "Other Healthcare Practitioner";
+  | "Other Healthcare Practitioner"
+  | "Verified Specialist";
 
 export interface Doctor {
   slug: string;           // Unique URL identifier. e.g. "dr-arun-kumar"
@@ -193,7 +194,7 @@ export const doctors: Doctor[] = [
     city: "Pune",
     state: "Maharashtra",
     practitionerCategory: "homoeopathy",
-    practitionerClassification: "Verified Homoeopathy Practitioner",
+    practitionerClassification: "Verified Specialist",
     schemaType: "Physician",
     registration_authority: "Maharashtra University of Health Sciences & Karnataka Board of Homoeopathic Medicine (DHA Licensed)",
     verification_status: "verified",

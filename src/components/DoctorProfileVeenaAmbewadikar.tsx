@@ -347,7 +347,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                 {/* Verified badge & Ratings */}
                 <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
                   <span className="text-[11px] font-bold text-brand bg-brand/10 dark:bg-brand/20 px-3 py-1 rounded-full uppercase tracking-wider flex items-center gap-1.5 border border-brand/20">
-                    <ShieldCheck className="w-3.5 h-3.5 text-brand" /> Verified Homoeopathy Practitioner
+                    <ShieldCheck className="w-3.5 h-3.5 text-brand" /> Verified Specialist
                   </span>
                   <a
                     href="#reviews"
@@ -382,13 +382,6 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                     <MessageSquare className="w-4 h-4 text-[#0ea98b] shrink-0" />
                     <span>English, Hindi, Marathi, Kannada</span>
                   </div>
-                </div>
-
-                {/* Preferred Consultation Hours Badge */}
-                <div className="pt-1">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-xl border border-emerald-500/20">
-                    <Clock className="w-3.5 h-3.5" /> Preferred Hours: Morning (9am – 12pm) &bull; Afternoon (12pm – 4pm)
-                  </span>
                 </div>
 
                 {/* Hero CTAs */}
@@ -493,6 +486,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                         src={cs.image}
                         alt={`${cs.title} Before and After Treatment by Dr. Veena Ambewadikar`}
                         fill
+                        sizes="(max-width: 768px) 100vw, 400px"
                         className="object-cover"
                       />
                     </div>
@@ -520,6 +514,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                     src="/doc-photos/dr-veena-achievements.jpg"
                     alt="Dr. Veena Ambewadikar Achievements Document and Dubai Clinical Cases"
                     fill
+                    sizes="(max-width: 1024px) 100vw, 800px"
                     className="object-contain p-2"
                   />
                 </div>
