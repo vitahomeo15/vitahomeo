@@ -9,6 +9,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/online-homeopathy-consultation",
+        destination: "/doctors",
+        permanent: true,
+      },
+      {
         source: "/treatments",
         destination: "/treatment",
         permanent: true,

@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${baseUrl}`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 1.0 },
-    { url: `${baseUrl}/online-homeopathy-consultation`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/treatment`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/doctors`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/book`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
