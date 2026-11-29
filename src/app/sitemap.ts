@@ -17,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/book`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/about`, lastModified: ABOUT_DATE, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/contact`, lastModified: ABOUT_DATE, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/blog`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${baseUrl}/join`, lastModified: ABOUT_DATE, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/terms`, lastModified: POLICY_DATE, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/privacy`, lastModified: POLICY_DATE, changeFrequency: 'yearly', priority: 0.3 },
@@ -85,6 +84,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...treatmentRoutes,
     ...categoryRoutes,
     ...doctorRoutes,
-    ...blogRoutes,
   ]
 }

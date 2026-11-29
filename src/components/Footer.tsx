@@ -51,7 +51,6 @@ export function Footer() {
             <h5 className="font-bold text-xs text-ink dark:text-white uppercase tracking-widest">Platform</h5>
             <ul className="flex flex-col gap-3 text-xs text-body-text dark:text-[#aebba8] font-medium">
               <li><Link href="/doctors" className="hover:text-brand transition-colors">Find Doctors</Link></li>
-              <li><Link href="/blog" className="hover:text-brand transition-colors">Wellness Blog</Link></li>
               <li><Link href="/join" className="hover:text-brand transition-colors">For Doctors</Link></li>
               <li><Link href="/about" className="hover:text-brand transition-colors">About Us</Link></li>
               <li><Link href="/contact" className="hover:text-brand transition-colors">Contact Us</Link></li>

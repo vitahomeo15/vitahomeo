@@ -17,7 +17,6 @@ export function Navbar() {
     { label: "Home", href: "/" },
     { label: "Treatments", href: "/treatment" },
     { label: "Find Doctors", href: "/doctors" },
-    { label: "Blog", href: "/blog" },
     { label: "For Doctors", href: "/join" },
     { label: "About", href: "/about" },
   ];

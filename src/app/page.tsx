@@ -106,12 +106,8 @@ export default async function Home() {
     { q: "Are the homeopathic doctors on VitaHomeo verified?", a: "Yes. Every practitioner undergoes rigorous, independent credential validation. We verify formal qualifications and statutory registrations across Classical Homoeopathy (such as BHMS, MD Homoeopathy with State Boards of Homoeopathy) and Electro-Homeopathy (such as B.E.M.S., M.B.E.H. with the Board of Electro Homoeopathic Medicine, Bihar) directly against statutory and council records before onboarding." }
   ];
 
-  // Blog Previews (Curated for the homepage)
-  const blogPreviews = [
-    blogPosts.find(p => p.id === "post-1"),
-    blogPosts.find(p => p.id === "post-2"),
-    blogPosts.find(p => p.id === "post-5")
-  ].filter((p): p is typeof blogPosts[0] => !!p);
+  // Blog Previews (Temporarily disabled while blog page is removed)
+  const blogPreviews: typeof blogPosts = [];
 
   return (
     <div className="min-h-screen flex flex-col bg-bg-custom relative">
