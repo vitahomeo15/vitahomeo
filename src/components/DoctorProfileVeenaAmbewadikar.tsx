@@ -25,7 +25,9 @@ import {
   HeartHandshake,
   GraduationCap,
   Building,
-  CheckCircle2
+  CheckCircle2,
+  Activity,
+  HeartPulse
 } from "lucide-react";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
@@ -63,10 +65,10 @@ interface DoctorProfileVeenaAmbewadikarProps {
 }
 
 export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileVeenaAmbewadikarProps) {
-  // Booking widget state
+  // Booking widget state (Morning: 9am-12pm, Afternoon: 12pm-4pm)
   const [selectedMode, setSelectedMode] = useState<"video" | "audio">("video");
   const [selectedDateIndex, setSelectedDateIndex] = useState(0);
-  const [selectedPeriod, setSelectedPeriod] = useState<"morning" | "afternoon" | "evening">("morning");
+  const [selectedPeriod, setSelectedPeriod] = useState<"morning" | "afternoon">("morning");
   const [selectedSlot, setSelectedSlot] = useState("10:30 AM");
 
   // FAQ Accordion open state
@@ -102,16 +104,12 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
   };
   const bookingDates = generateDates();
 
-  // Consultation time slots for Dr. Veena Ambewadikar
-  const morningSlots = ["10:30 AM", "11:30 AM", "12:30 PM"];
-  const afternoonSlots = ["02:30 PM", "03:30 PM", "04:30 PM"];
-  const eveningSlots = ["05:30 PM", "06:30 PM"];
+  // Consultation time slots matching exact requested preferred timings:
+  // Morning (9am - 12pm), Afternoon (12pm - 4pm)
+  const morningSlots = ["09:30 AM", "10:30 AM", "11:30 AM"];
+  const afternoonSlots = ["12:30 PM", "01:30 PM", "02:30 PM", "03:30 PM"];
 
-  const activeSlots = selectedPeriod === "morning"
-    ? morningSlots
-    : selectedPeriod === "afternoon"
-    ? afternoonSlots
-    : eveningSlots;
+  const activeSlots = selectedPeriod === "morning" ? morningSlots : afternoonSlots;
 
   // Toggle FAQ
   const toggleFaq = (index: number) => {
@@ -122,7 +120,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
   const selectedDateObj = bookingDates[selectedDateIndex];
   const modeLabel = selectedMode === "video" ? "Online Video Consultation" : "Online Audio Consultation";
   const whatsappBookingUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    `Hi VitaHomeo! I'd like to book a ${modeLabel} with ${doctor.name} on ${selectedDateObj.dayName} (${selectedDateObj.dateNum}) at ${selectedSlot}. Please confirm availability.`
+    `Hi VitaHomeo! I'd like to book a ${modeLabel} with ${doctor.name} on ${selectedDateObj.dayName} (${selectedDateObj.dateNum}) during ${selectedPeriod === "morning" ? "Morning (9am - 12pm)" : "Afternoon (12pm - 4pm)"} at ${selectedSlot}. Please confirm availability.`
   )}`;
 
   // Review submission
@@ -158,37 +156,73 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
     ? (reviews.reduce((acc, r) => acc + r.rating, 0) / reviews.length).toFixed(1)
     : "0.0";
 
-  // Areas of clinical expertise tailored to Dr. Veena Ambewadikar's profile
+  // Areas of clinical expertise tailored directly to Dr. Veena Ambewadikar's submission
   const structuredExpertise = [
     {
-      title: "Classical Homeopathy & Constitutional Care",
-      desc: "Comprehensive Hahnemannian case analysis addressing chronic root causes, miasms, and individual vital force dynamics.",
-      icon: Sparkles
-    },
-    {
-      title: "Respiratory & Chronic Allergic Disorders",
-      desc: "Specialized clinical management of Allergic Rhinitis, Allergic Bronchitis, chronic sinus congestion, and wheezing.",
+      title: "Allergic Rhinitis, Bronchitis & Asthma",
+      desc: "Specialized clinical treatment of recurrent sneezing, allergic cough, chronic sinus pressure, wheezing, and bronchial hypersensitivity.",
       icon: Stethoscope
     },
     {
-      title: "Chronic Skin Conditions & Allergic Dermatitis",
-      desc: "Gentle non-steroidal protocols for eczema, chronic dermatitis, psoriasis, acne, and recurring skin hypersensitivity.",
-      icon: Award
+      title: "Allergic Dermatitis, Acne & Chronic Skin Diseases",
+      desc: "Gentle non-steroidal protocols for chronic eczema, severe inflammatory acne, psoriasis, allergic hives, and persistent skin rashes.",
+      icon: Sparkles
     },
     {
-      title: "Pediatric Care & Child Immunity",
-      desc: "Safe, natural constitutional remedies for recurrent pediatric infections, allergies, behavioral wellness, and growth.",
+      title: "Digestive Disorders (IBS, Constipation, Piles)",
+      desc: "Constitutional remedies to restore gastrointestinal function, managing irritable bowel syndrome, chronic constipation, and hemorrhoids.",
+      icon: Activity
+    },
+    {
+      title: "Children's Recurring Infections & Immunity Building",
+      desc: "Safe, natural constitutional homeopathic medicine for recurrent pediatric colds, tonsillitis, low vitality, and long-term immunity.",
       icon: HeartHandshake
     },
     {
-      title: "Gynecological & Hormonal Balance",
-      desc: "Individualized homeopathic therapies for menstrual irregularities, PCOS/PCOD, menopausal transitions, and hormonal health.",
+      title: "Female Disorders & Hormonal Health",
+      desc: "Individualized homeopathic therapies for menstrual irregularities, PCOS/PCOD, dysmenorrhea, menopausal transitions, and hormonal health.",
       icon: CheckCircle
     },
     {
-      title: "Clinical Nutrition, Diet & Yoga Guidance",
-      desc: "Integrating evidence-based dietetics, nutritional guidance, and yoga/meditation principles to enhance long-term vitality.",
-      icon: ShieldCheck
+      title: "Classical Homeopathy & In-Depth Case Evaluation",
+      desc: "Over 30 years of expertise in Hahnemannian constitutional prescribing, evaluating root causes, mental-emotional state, and vital force.",
+      icon: Award
+    }
+  ];
+
+  // Documented Clinical Cases Treated by Dr. Veena Ambewadikar
+  const clinicalCases = [
+    {
+      id: "case-1",
+      title: "Bullous Palmoplantar Blisters & Digital Lesions",
+      category: "Dermatological Pathology",
+      image: "/doc-photos/dr-veena-case-1-blister.jpg",
+      result: "Healed without Scars",
+      description: "Severe acute painful bullous eruption on fingers and palm successfully resolved with constitutional homeopathy."
+    },
+    {
+      id: "case-2",
+      title: "Pediatric Allergic Dermatitis & Flexural Eczema",
+      category: "Pediatric Eczema",
+      image: "/doc-photos/dr-veena-case-2-dermatitis.jpg",
+      result: "Complete Skin Clearance",
+      description: "Chronic popliteal allergic eczema and itching in a young child treated to full recovery without steroid relapses."
+    },
+    {
+      id: "case-3",
+      title: "Chronic Hand Eczema & Knuckle Lichenification",
+      category: "Chronic Skin Disease",
+      image: "/doc-photos/dr-veena-case-3-hand-eczema.jpg",
+      result: "Texture & Tone Restored",
+      description: "Longstanding severe hyperkeratotic fissures, thick eczema patches, and hyperpigmentation cleared effectively."
+    },
+    {
+      id: "case-4",
+      title: "Severe Inflammatory Facial Cystic Acne & Erythema",
+      category: "Facial Acne Recovery",
+      image: "/doc-photos/dr-veena-case-4-acne.jpg",
+      result: "Substantial Clearance",
+      description: "Deep painful cystic acne, pustules, and chronic facial erythema significantly calmed and cleared."
     }
   ];
 
@@ -197,8 +231,8 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
     {
       period: "January 2017 – Present",
       role: "Homoeopathic Practitioner (DHA Licensed)",
-      org: "WeCare Medical Center, Karama, Dubai, UAE",
-      desc: "Treating multi-ethnic patient populations with classical homeopathy, allergy management, and holistic chronic care."
+      org: "Practicing in 2 Medical Clinics in Dubai, UAE (including WeCare Medical Center)",
+      desc: "Treating multi-ethnic acute and chronic patient populations with classical homeopathy, allergy care, and constitutional therapy."
     },
     {
       period: "November 2014 – August 2016",
@@ -216,7 +250,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
       period: "June 1998 – July 2014",
       role: "Homoeopathic Clinical Practice",
       org: "Self-Clinic, Pune, Maharashtra, India",
-      desc: "16 years of independent clinical practice in Pune, diagnosing and treating chronic skin, respiratory, and gynaec cases."
+      desc: "16 years of independent clinical practice in Pune, diagnosing and treating chronic skin, respiratory, digestive, and gynaec cases."
     },
     {
       period: "June 1995 – March 1998",
@@ -246,11 +280,11 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
   const faqs = [
     {
       q: "How does an online video consultation with Dr. (Mrs.) Veena Ambewadikar work?",
-      a: "Choose your preferred date and time slot. Our coordination team confirms your appointment on WhatsApp. At your scheduled time, you join a private 30–40 minute video or audio consultation with Dr. Veena Ambewadikar for comprehensive case analysis, symptom review, and constitutional prescribing."
+      a: "Choose your preferred date and select either Morning (9:00 AM – 12:00 PM) or Afternoon (12:00 PM – 4:00 PM). Our coordination team confirms your appointment on WhatsApp. At your scheduled time, you join a private 30–40 minute video or audio consultation with Dr. Veena Ambewadikar for comprehensive case analysis, symptom review, and constitutional prescribing."
     },
     {
       q: "What conditions does Dr. Veena Ambewadikar specialize in treating?",
-      a: "With over 30 years of clinical experience, Dr. Ambewadikar specializes in chronic allergic conditions (Allergic Rhinitis, Allergic Bronchitis, Allergic Dermatitis), chronic eczema, pediatric complaints, gynecological imbalances, digestive disorders, and individualized diet/lifestyle counseling."
+      a: "With over 30 years of clinical experience, Dr. Ambewadikar specializes in treating Allergic Rhinitis, Allergic Bronchitis, Asthma, Allergic Dermatitis, Acne, and other chronic skin diseases, Digestive Disorders like IBS, constipation, and piles, Female disorders, and recurrent childhood infections while boosting natural immunity."
     },
     {
       q: "What is included in the ₹999 consultation fee?",
@@ -258,7 +292,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
     },
     {
       q: "Can patients from across India and abroad consult Dr. Veena Ambewadikar?",
-      a: "Yes. Dr. Ambewadikar holds a DHA license in Dubai and over 20 years of practice experience in India (Pune, Maharashtra and Belgaum, Karnataka). She regularly conducts online video consultations for patients across India, the UAE, and internationally."
+      a: "Yes. Dr. Ambewadikar is currently practicing in 2 clinics in Dubai with DHA licensure and has nearly 20 years of practice experience in India (Pune, Maharashtra and Belgaum, Karnataka). She regularly conducts online video consultations for patients across India, the UAE, and internationally."
     },
     {
       q: "What languages does Dr. Veena Ambewadikar speak?",
@@ -303,7 +337,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                 {/* Status Dot Pill */}
                 <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 sm:left-auto sm:right-2 sm:translate-x-0 bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] shadow-sm px-2.5 py-0.5 rounded-full flex items-center gap-1.5 whitespace-nowrap">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                  <span className="text-[10px] font-black text-ink dark:text-white uppercase tracking-wider">Available</span>
+                  <span className="text-[10px] font-black text-ink dark:text-white uppercase tracking-wider">Available Online</span>
                 </div>
               </div>
 
@@ -320,14 +354,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                     className="text-[11px] font-bold text-amber-700 dark:text-amber-400 bg-amber-500/10 px-3 py-1 rounded-full flex items-center gap-1 border border-amber-500/20 hover:bg-amber-500/20 transition-colors"
                   >
                     <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
-                    {reviews.length > 0 ? (
-                      <>
-                        <span>{averageRating}</span>
-                        <span className="text-muted-text dark:text-[#71806c]">({reviews.length} reviews)</span>
-                      </>
-                    ) : (
-                      <span>30+ Yrs Exp.</span>
-                    )}
+                    <span>30 Years Exp.</span>
                   </a>
                 </div>
 
@@ -345,16 +372,23 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                 <div className="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-y-2 gap-x-4 text-xs font-semibold text-body-text dark:text-[#aebba8]">
                   <div className="flex items-center gap-1.5">
                     <Clock className="w-4 h-4 text-brand shrink-0" />
-                    <span>30+ Years Clinical & Academic Experience</span>
+                    <span>30 Years Clinical &amp; Academic Experience</span>
                   </div>
                   <div className="flex items-center gap-1.5">
                     <MapPin className="w-4 h-4 text-brand shrink-0" />
-                    <span>Pune, Maharashtra / Dubai, UAE</span>
+                    <span>Practicing in Dubai (2 Clinics) &amp; Pune, India</span>
                   </div>
                   <div className="flex items-center gap-1.5">
                     <MessageSquare className="w-4 h-4 text-[#0ea98b] shrink-0" />
                     <span>English, Hindi, Marathi, Kannada</span>
                   </div>
+                </div>
+
+                {/* Preferred Consultation Hours Badge */}
+                <div className="pt-1">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-xl border border-emerald-500/20">
+                    <Clock className="w-3.5 h-3.5" /> Preferred Hours: Morning (9am – 12pm) &bull; Afternoon (12pm – 4pm)
+                  </span>
                 </div>
 
                 {/* Hero CTAs */}
@@ -366,10 +400,10 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                     <Calendar className="w-4 h-4" /> Book Appointment
                   </a>
                   <a
-                    href="#reviews"
-                    className="px-5 py-2.5 rounded-xl bg-bg-soft dark:bg-[#162315] hover:bg-brand/10 text-ink dark:text-white border border-line-custom dark:border-[#1d2a1a] text-xs font-bold transition-all"
+                    href="#achievements"
+                    className="px-5 py-2.5 rounded-xl bg-bg-soft dark:bg-[#162315] hover:bg-brand/10 text-ink dark:text-white border border-line-custom dark:border-[#1d2a1a] text-xs font-bold transition-all flex items-center gap-1.5"
                   >
-                    Read Patient Reviews
+                    <Award className="w-4 h-4 text-brand" /> View Achievements &amp; Cases
                   </a>
                 </div>
 
@@ -377,11 +411,11 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
             </div>
           </div>
 
-          {/* SECTION 2: ABOUT THE DOCTOR */}
+          {/* SECTION 2: PROFESSIONAL BIO */}
           <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-4">
             <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
               <BookOpen className="w-5 h-5 text-brand" />
-              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">About Dr. (Mrs.) Veena Ambewadikar</h2>
+              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Professional Bio</h2>
             </div>
 
             <div className="text-sm text-body-text dark:text-[#aebba8] leading-relaxed font-semibold space-y-3">
@@ -389,19 +423,116 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                 {doctor.bio}
               </p>
               <p>
-                Throughout her distinguished 30-year career, Dr. Ambewadikar has practiced classical Hahnemannian homeopathy in premier medical institutions across India and Dubai. Having served as a Homeopathic Lecturer for 7 years at Dr. D.Y. Patil Homoeopathic Medical College, Pune, she brings deep academic rigor, exhaustive case-taking methodology, and a holistic focus on mind-body well-being.
+                &ldquo;I am Dr. Veena Ambewadikar with professional experience of 30 years and a former lecturer in a homeopathy college in Pune. At present, I am practicing in Dubai in 2 clinics, treating many acute and chronic cases with good results. My expertise is in treating Allergic Rhinitis, Bronchitis, Asthma, Allergic Dermatitis, Acne and other chronic skin diseases, Digestive Disorders like IBS, Constipation, and Piles, Female disorders, and children recurring infections while improving natural immunity and many more conditions.&rdquo;
               </p>
               <p>
-                She holds extensive expertise in treating chronic allergic conditions such as Allergic Rhinitis, Allergic Bronchitis, and Allergic Dermatitis, alongside pediatric health, women&apos;s hormonal disorders, and personalized nutritional guidance.
+                Dr. Ambewadikar conducts detailed constitutional case-taking over secure video appointments, examining the physical symptoms, mental-emotional state, environmental triggers, and individual predispositions to curate precise, non-steroidal homeopathic remedies.
               </p>
             </div>
           </div>
 
-          {/* SECTION 3: PRACTICE HIGHLIGHTS */}
+          {/* SECTION 3: ACHIEVEMENTS & CLINICAL CASES (BEFORE / AFTER) */}
+          <div id="achievements" className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-6">
+            <div className="border-b border-line-custom dark:border-[#1d2a1a] pb-4">
+              <div className="flex items-center gap-2 mb-1">
+                <Award className="w-5 h-5 text-brand" />
+                <span className="text-[11px] font-bold text-brand uppercase tracking-wider">Clinical Track Record</span>
+              </div>
+              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">
+                Achievements &amp; Documented Clinical Results
+              </h2>
+              <p className="text-xs text-body-text dark:text-[#aebba8] mt-1 font-medium">
+                Proven patient outcomes achieved through individualized Classical Homeopathy across India and Dubai.
+              </p>
+            </div>
+
+            {/* Core Achievement Cards */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="p-4 rounded-2xl bg-brand/5 dark:bg-brand/10 border border-brand/20">
+                <span className="text-2xl font-black text-brand block">20 Years</span>
+                <span className="text-xs font-bold text-ink dark:text-white block mt-0.5">Practice in India</span>
+                <p className="text-[11px] text-body-text dark:text-[#aebba8] mt-1">Nearly two decades of distinguished clinical practice in Pune &amp; Belgaum.</p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-brand/5 dark:bg-brand/10 border border-brand/20">
+                <span className="text-2xl font-black text-brand block">7 Years</span>
+                <span className="text-xs font-bold text-ink dark:text-white block mt-0.5">Homeopathic Lecturer</span>
+                <p className="text-[11px] text-body-text dark:text-[#aebba8] mt-1">Academic faculty at Dr. D.Y. Patil Homoeopathic Medical College, Pune.</p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-brand/5 dark:bg-brand/10 border border-brand/20">
+                <span className="text-2xl font-black text-brand block">2 Clinics</span>
+                <span className="text-xs font-bold text-ink dark:text-white block mt-0.5">Active in Dubai, UAE</span>
+                <p className="text-[11px] text-body-text dark:text-[#aebba8] mt-1">Practicing with DHA license, treating acute &amp; chronic cases with best results.</p>
+              </div>
+            </div>
+
+            {/* Clinical Cases Header */}
+            <div className="space-y-4 pt-2">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-black text-ink dark:text-white uppercase tracking-wider flex items-center gap-1.5">
+                    <Sparkles className="w-4 h-4 text-brand" /> Documented Cases Treated in Dubai Recently:
+                  </h3>
+                  <span className="text-xs text-body-text dark:text-[#aebba8]">Before and After photographic verification of clinical healing</span>
+                </div>
+                <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full uppercase self-start sm:self-auto">
+                  Verified Clinical Proof
+                </span>
+              </div>
+
+              {/* 4 Clinical Cases Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {clinicalCases.map((cs) => (
+                  <div
+                    key={cs.id}
+                    className="rounded-2xl border border-line-custom dark:border-[#1d2a1a] bg-bg-soft/40 dark:bg-[#162315]/40 overflow-hidden flex flex-col justify-between hover:border-brand/40 transition-all shadow-xs"
+                  >
+                    <div className="relative w-full aspect-square bg-black/10 overflow-hidden">
+                      <Image
+                        src={cs.image}
+                        alt={`${cs.title} Before and After Treatment by Dr. Veena Ambewadikar`}
+                        fill
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="p-4 space-y-1">
+                      <div className="flex items-center justify-between">
+                        <span className="text-[10px] font-bold text-brand uppercase tracking-wider">{cs.category}</span>
+                        <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full">{cs.result}</span>
+                      </div>
+                      <h4 className="text-xs font-black text-ink dark:text-white leading-snug">{cs.title}</h4>
+                      <p className="text-[11px] text-body-text dark:text-[#aebba8] font-medium leading-relaxed">
+                        {cs.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* Full Original Achievements Showcase Banner */}
+              <div className="mt-6 pt-4 border-t border-line-custom dark:border-[#1d2a1a] space-y-2">
+                <span className="text-xs font-bold text-ink dark:text-white block">
+                  Original Verification Showcase Document:
+                </span>
+                <div className="relative w-full aspect-[2/1] rounded-2xl overflow-hidden border border-line-custom dark:border-[#1d2a1a] bg-white shadow-xs">
+                  <Image
+                    src="/doc-photos/dr-veena-achievements.jpg"
+                    alt="Dr. Veena Ambewadikar Achievements Document and Dubai Clinical Cases"
+                    fill
+                    className="object-contain p-2"
+                  />
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          {/* SECTION 4: CONSULTATION & PRACTICE DETAILS */}
           <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
             <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
               <Stethoscope className="w-5 h-5 text-brand" />
-              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Consultation & Practice Highlights</h2>
+              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Consultation &amp; Practice Details</h2>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -409,16 +540,16 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                 <span className="text-[10px] uppercase font-bold text-muted-text dark:text-[#71806c] tracking-wider block">
                   Clinical Experience
                 </span>
-                <span className="text-sm font-bold text-ink dark:text-white">30+ Years Practice (Since 1995)</span>
-                <p className="text-xs text-body-text dark:text-[#aebba8]">20+ years in India (Pune, Belgaum) &amp; DHA Licensed in Dubai</p>
+                <span className="text-sm font-bold text-ink dark:text-white">30 Years Practice (Since 1995)</span>
+                <p className="text-xs text-body-text dark:text-[#aebba8]">Practicing in 2 clinics in Dubai; 20 years in Pune &amp; Belgaum</p>
               </div>
 
               <div className="p-4 rounded-2xl bg-bg-soft dark:bg-[#162315]/60 border border-line-custom dark:border-[#1d2a1a] space-y-1">
                 <span className="text-[10px] uppercase font-bold text-muted-text dark:text-[#71806c] tracking-wider block">
-                  Academic Experience
+                  Preferred Consultation Hours
                 </span>
-                <span className="text-sm font-bold text-ink dark:text-white">7 Years Lecturer</span>
-                <p className="text-xs text-body-text dark:text-[#aebba8]">Dr. D.Y. Patil Homoeopathic Medical College, Pune</p>
+                <span className="text-sm font-bold text-ink dark:text-white">Morning (9am - 12pm) &bull; Afternoon (12pm - 4pm)</span>
+                <p className="text-xs text-body-text dark:text-[#aebba8]">Convenient slots across both morning and afternoon periods</p>
               </div>
 
               <div className="p-4 rounded-2xl bg-bg-soft dark:bg-[#162315]/60 border border-line-custom dark:border-[#1d2a1a] space-y-1">
@@ -434,70 +565,16 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                   Languages Spoken
                 </span>
                 <span className="text-sm font-bold text-ink dark:text-white">English, Hindi, Marathi, Kannada</span>
-                <p className="text-xs text-body-text dark:text-[#aebba8]">Multilingual consultations for clear communication</p>
+                <p className="text-xs text-body-text dark:text-[#aebba8]">Multilingual consultations for clear, comfortable patient interaction</p>
               </div>
             </div>
           </div>
 
-          {/* SECTION 4: EDUCATION & LICENSURE TIMELINE */}
-          <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
-            <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
-              <GraduationCap className="w-5 h-5 text-brand" />
-              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Education & Statutory Accreditations</h2>
-            </div>
-
-            <div className="space-y-4">
-              {educationHistory.map((edu, idx) => (
-                <div key={idx} className="p-4 rounded-2xl bg-bg-soft/50 dark:bg-[#162315]/40 border border-line-custom dark:border-[#1d2a1a] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                  <div>
-                    <span className="text-sm font-bold text-ink dark:text-white block">{edu.degree}</span>
-                    <span className="text-xs text-body-text dark:text-[#aebba8] font-medium">{edu.institution}</span>
-                  </div>
-                  <div className="flex items-center gap-2 shrink-0">
-                    <span className="text-[11px] font-bold text-brand bg-brand/10 px-2.5 py-1 rounded-full">Year: {edu.year}</span>
-                    <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">{edu.status}</span>
-                  </div>
-                </div>
-              ))}
-
-              <div className="p-4 rounded-2xl bg-brand/5 dark:bg-brand/10 border border-brand/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <div>
-                  <span className="text-sm font-bold text-ink dark:text-white block">DHA Medical Licensure (Dubai Health Authority)</span>
-                  <span className="text-xs text-body-text dark:text-[#aebba8] font-medium">Licensed Homoeopathic Practitioner, Dubai, UAE</span>
-                </div>
-                <span className="text-[11px] font-bold text-brand bg-white dark:bg-[#101c0f] border border-brand/30 px-3 py-1 rounded-full self-start sm:self-auto">
-                  Active Licensed
-                </span>
-              </div>
-            </div>
-          </div>
-
-          {/* SECTION 5: CAREER & CLINICAL EXPERIENCE TIMELINE */}
-          <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
-            <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
-              <Building className="w-5 h-5 text-brand" />
-              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Clinical & Academic Journey</h2>
-            </div>
-
-            <div className="space-y-4">
-              {careerTimeline.map((item, idx) => (
-                <div key={idx} className="p-4 rounded-2xl border border-line-custom dark:border-[#1d2a1a] bg-bg-soft/30 dark:bg-[#162315]/30 space-y-1">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                    <span className="text-sm font-black text-ink dark:text-white">{item.role}</span>
-                    <span className="text-[11px] font-bold text-brand">{item.period}</span>
-                  </div>
-                  <span className="text-xs text-brand-dark dark:text-brand font-bold block">{item.org}</span>
-                  <p className="text-xs text-body-text dark:text-[#aebba8] font-medium">{item.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* SECTION 6: AREAS OF CLINICAL EXPERTISE */}
+          {/* SECTION 5: SPECIALIZED CLINICAL EXPERTISE */}
           <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
             <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
               <Sparkles className="w-5 h-5 text-brand" />
-              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Specialized Clinical Expertise</h2>
+              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Key Areas of Clinical Expertise</h2>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -523,7 +600,61 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
             </div>
           </div>
 
-          {/* SECTION 7: FAQS */}
+          {/* SECTION 6: EDUCATION & LICENSURE TIMELINE */}
+          <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
+            <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
+              <GraduationCap className="w-5 h-5 text-brand" />
+              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Education &amp; Statutory Accreditations</h2>
+            </div>
+
+            <div className="space-y-4">
+              {educationHistory.map((edu, idx) => (
+                <div key={idx} className="p-4 rounded-2xl bg-bg-soft/50 dark:bg-[#162315]/40 border border-line-custom dark:border-[#1d2a1a] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <span className="text-sm font-bold text-ink dark:text-white block">{edu.degree}</span>
+                    <span className="text-xs text-body-text dark:text-[#aebba8] font-medium">{edu.institution}</span>
+                  </div>
+                  <div className="flex items-center gap-2 shrink-0">
+                    <span className="text-[11px] font-bold text-brand bg-brand/10 px-2.5 py-1 rounded-full">Year: {edu.year}</span>
+                    <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">{edu.status}</span>
+                  </div>
+                </div>
+              ))}
+
+              <div className="p-4 rounded-2xl bg-brand/5 dark:bg-brand/10 border border-brand/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <span className="text-sm font-bold text-ink dark:text-white block">DHA Medical Licensure (Dubai Health Authority)</span>
+                  <span className="text-xs text-body-text dark:text-[#aebba8] font-medium">Licensed Homoeopathic Practitioner, Dubai, UAE (Active in 2 Clinics)</span>
+                </div>
+                <span className="text-[11px] font-bold text-brand bg-white dark:bg-[#101c0f] border border-brand/30 px-3 py-1 rounded-full self-start sm:self-auto">
+                  Active Licensed
+                </span>
+              </div>
+            </div>
+          </div>
+
+          {/* SECTION 7: CLINICAL & ACADEMIC JOURNEY */}
+          <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
+            <div className="flex items-center gap-2 border-b border-line-custom dark:border-[#1d2a1a] pb-3">
+              <Building className="w-5 h-5 text-brand" />
+              <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Clinical &amp; Academic Journey</h2>
+            </div>
+
+            <div className="space-y-4">
+              {careerTimeline.map((item, idx) => (
+                <div key={idx} className="p-4 rounded-2xl border border-line-custom dark:border-[#1d2a1a] bg-bg-soft/30 dark:bg-[#162315]/30 space-y-1">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <span className="text-sm font-black text-ink dark:text-white">{item.role}</span>
+                    <span className="text-[11px] font-bold text-brand">{item.period}</span>
+                  </div>
+                  <span className="text-xs text-brand-dark dark:text-brand font-bold block">{item.org}</span>
+                  <p className="text-xs text-body-text dark:text-[#aebba8] font-medium">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* SECTION 8: FAQS */}
           <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-5">
             <div className="border-b border-line-custom dark:border-[#1d2a1a] pb-3">
               <h2 className="text-xl md:text-2xl font-black text-ink dark:text-white tracking-tight">Frequently Asked Questions</h2>
@@ -560,7 +691,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
             </div>
           </div>
 
-          {/* SECTION 8: PATIENT REVIEWS */}
+          {/* SECTION 9: PATIENT REVIEWS */}
           <div id="reviews" className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-6">
             <div className="flex items-center justify-between border-b border-line-custom dark:border-[#1d2a1a] pb-4">
               <div>
@@ -607,7 +738,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
                     type="text"
                     value={newReview.condition}
                     onChange={(e) => setNewReview({ ...newReview, condition: e.target.value })}
-                    placeholder="e.g. Allergic Rhinitis, Eczema"
+                    placeholder="e.g. Allergic Rhinitis, Eczema, IBS"
                     className="w-full h-10 px-3.5 rounded-xl bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] text-xs font-semibold text-ink dark:text-white"
                   />
                 </div>
@@ -751,29 +882,43 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
               </div>
             </div>
 
-            {/* Period Selector (Morning, Afternoon, Evening) */}
+            {/* Period Selector (Morning 9am - 12pm, Afternoon 12pm - 4pm) */}
             <div className="space-y-2">
               <label className="text-[10px] font-bold uppercase tracking-wider text-muted-text dark:text-[#71806c] block">
                 3. Preferred Period
               </label>
-              <div className="grid grid-cols-3 gap-1.5">
-                {(["morning", "afternoon", "evening"] as const).map((period) => (
-                  <button
-                    key={period}
-                    type="button"
-                    onClick={() => {
-                      setSelectedPeriod(period);
-                      setSelectedSlot(period === "morning" ? "10:30 AM" : period === "afternoon" ? "02:30 PM" : "05:30 PM");
-                    }}
-                    className={`py-1.5 px-1 rounded-lg border text-[11px] font-bold capitalize transition-all ${
-                      selectedPeriod === period
-                        ? "border-brand bg-brand/10 text-brand"
-                        : "border-line-custom dark:border-[#1d2a1a] text-body-text dark:text-[#aebba8]"
-                    }`}
-                  >
-                    {period}
-                  </button>
-                ))}
+              <div className="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedPeriod("morning");
+                    setSelectedSlot("10:30 AM");
+                  }}
+                  className={`py-2 px-2 rounded-xl border text-xs font-bold transition-all text-center ${
+                    selectedPeriod === "morning"
+                      ? "border-brand bg-brand/10 text-brand shadow-xs"
+                      : "border-line-custom dark:border-[#1d2a1a] text-body-text dark:text-[#aebba8] hover:border-brand/40"
+                  }`}
+                >
+                  <span className="block font-bold">Morning</span>
+                  <span className="block text-[10px] opacity-75 font-normal">9:00 AM – 12:00 PM</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedPeriod("afternoon");
+                    setSelectedSlot("01:30 PM");
+                  }}
+                  className={`py-2 px-2 rounded-xl border text-xs font-bold transition-all text-center ${
+                    selectedPeriod === "afternoon"
+                      ? "border-brand bg-brand/10 text-brand shadow-xs"
+                      : "border-line-custom dark:border-[#1d2a1a] text-body-text dark:text-[#aebba8] hover:border-brand/40"
+                  }`}
+                >
+                  <span className="block font-bold">Afternoon</span>
+                  <span className="block text-[10px] opacity-75 font-normal">12:00 PM – 4:00 PM</span>
+                </button>
               </div>
             </div>
 
