@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 400" width="550" height="400" fill="none">
+  <defs>
+    <linearGradient id="bgMec" x1="0" y1="0" x2="550" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6FAF6"/>
+    </linearGradient>
+    <filter id="boxShadow" x="-10" y="-10" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="550" height="400" rx="18" fill="url(#bgMec)" stroke="#E2ECE2" stroke-width="1.5"/>
+
+  <!-- Diagram Title -->
+  <text x="275" y="38" text-anchor="middle" fill="#1B3820" font-family="system-ui, sans-serif" font-size="15" font-weight="700">How Insulin & Glucose Function in the Body</text>
+  <text x="275" y="56" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Insulin unlocks cell channels so glucose can enter and generate cellular energy</text>
+
+  <!-- Blood Vessel Section -->
+  <rect x="40" y="85" width="470" height="110" rx="14" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="60" y="108" fill="#991B1B" font-family="system-ui, sans-serif" font-size="11" font-weight="700">BLOODSTREAM</text>
+
+  <!-- Glucose Molecules (Hexagons / Circles) -->
+  <g transform="translate(180, 105)">
+    <circle cx="0" cy="15" r="11" fill="#F59E0B"/>
+    <text x="0" y="19" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10" font-weight="800">G</text>
+    <circle cx="45" cy="35" r="11" fill="#F59E0B"/>
+    <text x="45" y="39" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10" font-weight="800">G</text>
+    <circle cx="95" cy="18" r="11" fill="#F59E0B"/>
+    <text x="95" y="22" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10" font-weight="800">G</text>
+    <circle cx="150" cy="40" r="11" fill="#F59E0B"/>
+    <text x="150" y="44" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10" font-weight="800">G</text>
+  </g>
+
+  <!-- Insulin Molecules (Key shape / Triangle) -->
+  <g transform="translate(180, 145)">
+    <rect x="-40" y="0" width="18" height="18" rx="4" fill="#10B981"/>
+    <path d="M-35 9h8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="20" y="-5" width="18" height="18" rx="4" fill="#10B981"/>
+    <path d="M25 4h8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="120" y="-8" width="18" height="18" rx="4" fill="#10B981"/>
+    <path d="M125 1h8" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- Pancreas Source Callout on Left -->
+  <g transform="translate(55, 130)">
+    <rect width="90" height="48" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2"/>
+    <text x="45" y="22" text-anchor="middle" fill="#B91C1C" font-family="system-ui, sans-serif" font-size="10" font-weight="700">PANCREAS</text>
+    <text x="45" y="38" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Produces Insulin</text>
+  </g>
+
+  <!-- Downward Flow Arrows -->
+  <path d="M225 198v30m0 0l-4-6m4 6l4-6" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+  <path d="M375 198v30m0 0l-4-6m4 6l4-6" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Body Cell Section -->
+  <rect x="40" y="240" width="470" height="135" rx="16" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="2"/>
+  <text x="60" y="265" fill="#166534" font-family="system-ui, sans-serif" font-size="12" font-weight="700">BODY CELL MEMBRANE</text>
+
+  <!-- Insulin Receptor -->
+  <g transform="translate(200, 230)">
+    <rect x="0" y="0" width="48" height="24" rx="6" fill="#10B981"/>
+    <text x="24" y="16" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="9" font-weight="700">RECEPTOR</text>
+    <path d="M24 24v20" stroke="#10B981" stroke-width="2" stroke-dasharray="2 2"/>
+    <text x="24" y="60" text-anchor="middle" fill="#15803D" font-family="system-ui, sans-serif" font-size="9" font-weight="600">Insulin Unlocks</text>
+  </g>
+
+  <!-- Glucose Channel / Gate -->
+  <g transform="translate(350, 230)">
+    <rect x="0" y="0" width="55" height="24" rx="6" fill="#F59E0B"/>
+    <text x="27" y="16" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="9" font-weight="700">CHANNEL</text>
+    <path d="M27 24v35m0 0l-4-5m4 5l4-5" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="27" y="76" text-anchor="middle" fill="#B45309" font-family="system-ui, sans-serif" font-size="9" font-weight="700">Glucose Enters Cell</text>
+  </g>
+
+  <!-- Cell Energy Result -->
+  <g transform="translate(330, 325)">
+    <rect width="150" height="34" rx="8" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+    <text x="75" y="21" text-anchor="middle" fill="#92400E" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Cellular Energy (ATP)</text>
+  </g>
+
+  <!-- Legend at Bottom Left -->
+  <g transform="translate(60, 310)">
+    <circle cx="8" cy="8" r="6" fill="#F59E0B"/>
+    <text x="20" y="12" fill="#475569" font-family="system-ui, sans-serif" font-size="10">Glucose (G)</text>
+    <rect x="2" y="24" width="12" height="12" rx="3" fill="#10B981"/>
+    <text x="20" y="34" fill="#475569" font-family="system-ui, sans-serif" font-size="10">Insulin Hormone</text>
+  </g>
+</svg>

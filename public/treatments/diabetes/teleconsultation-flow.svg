@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 450" width="650" height="450" fill="none">
+  <rect width="650" height="450" rx="20" fill="#FFFFFF" stroke="#DCEBDC" stroke-width="1.5"/>
+
+  <text x="325" y="42" text-anchor="middle" fill="#1B3820" font-family="system-ui, sans-serif" font-size="17" font-weight="800">VitaHomeo 5-Step Teleconsultation Workflow</text>
+  <text x="325" y="64" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">How patients across India connect with verified doctors for constitutional guidance</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(45, 100)">
+    <rect width="100" height="130" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+    <circle cx="50" cy="35" r="18" fill="#16A34A"/>
+    <text x="50" y="41" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800">1</text>
+    <text x="50" y="75" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Find Doctor</text>
+    <text x="50" y="93" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Browse verified</text>
+    <text x="50" y="106" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">specialist profiles</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(165, 100)">
+    <rect width="100" height="130" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+    <circle cx="50" cy="35" r="18" fill="#16A34A"/>
+    <text x="50" y="41" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800">2</text>
+    <text x="50" y="75" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">WhatsApp</text>
+    <text x="50" y="93" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Request slot and</text>
+    <text x="50" y="106" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">confirm schedule</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(285, 100)">
+    <rect width="100" height="130" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="2"/>
+    <circle cx="50" cy="35" r="18" fill="#15803D"/>
+    <text x="50" y="41" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800">3</text>
+    <text x="50" y="75" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Video Call</text>
+    <text x="50" y="93" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">20-30 min detailed</text>
+    <text x="50" y="106" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">constitutional review</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(405, 100)">
+    <rect width="100" height="130" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+    <circle cx="50" cy="35" r="18" fill="#16A34A"/>
+    <text x="50" y="41" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800">4</text>
+    <text x="50" y="75" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Prescription</text>
+    <text x="50" y="93" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Digital signed PDF</text>
+    <text x="50" y="106" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">sent via WhatsApp</text>
+  </g>
+
+  <!-- Step 5 -->
+  <g transform="translate(525, 100)">
+    <rect width="100" height="130" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+    <circle cx="50" cy="35" r="18" fill="#16A34A"/>
+    <text x="50" y="41" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="800">5</text>
+    <text x="50" y="75" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Follow-Up</text>
+    <text x="50" y="93" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Progress review in</text>
+    <text x="50" y="106" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">2 to 4 weeks</text>
+  </g>
+
+  <!-- Large Bottom Feature Banner -->
+  <g transform="translate(45, 260)">
+    <rect width="580" height="145" rx="16" fill="#F8FAF8" stroke="#E2ECE2" stroke-width="1.2"/>
+    <circle cx="55" cy="50" r="24" fill="#2E7D32" fill-opacity="0.12"/>
+    <path d="M47 50l5 5 10-10" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="95" y="45" fill="#1B3820" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Committed to Ethical & Collaborative Healthcare</text>
+    <text x="95" y="65" fill="#475569" font-family="system-ui, sans-serif" font-size="11" font-weight="500">VitaHomeo consultations act as supportive care and do not replace primary medical oversight.</text>
+    <text x="95" y="82" fill="#475569" font-family="system-ui, sans-serif" font-size="11" font-weight="500">Always continue your prescribed insulin, oral antidiabetics, and routine lab tests.</text>
+    
+    <rect x="95" y="100" width="220" height="28" rx="6" fill="#16A34A"/>
+    <text x="205" y="118" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Fee: ₹999 / Complete Session</text>
+  </g>
+</svg>

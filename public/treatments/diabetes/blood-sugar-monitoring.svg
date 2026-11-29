@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 400" width="550" height="400" fill="none">
+  <rect width="550" height="400" rx="18" fill="#FFFFFF" stroke="#E2ECE2" stroke-width="1.5"/>
+
+  <text x="275" y="38" text-anchor="middle" fill="#1B3820" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Home Blood Glucose Monitoring Routine</text>
+  <text x="275" y="56" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Empowering precise medical management through consistent data logs</text>
+
+  <!-- Glucometer Device Illustration on Left -->
+  <g transform="translate(80, 95)">
+    <!-- Device Body -->
+    <rect width="140" height="220" rx="30" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+    <!-- Screen -->
+    <rect x="18" y="28" width="104" height="85" rx="10" fill="#0284C7"/>
+    <rect x="22" y="32" width="96" height="77" rx="8" fill="#0369A1"/>
+    <!-- Digital Number -->
+    <text x="70" y="78" text-anchor="middle" fill="#FFFFFF" font-family="monospace, monospace" font-size="34" font-weight="900">110</text>
+    <text x="70" y="98" text-anchor="middle" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="10" font-weight="600">mg/dL • FASTING</text>
+
+    <!-- Test Strip at Top -->
+    <rect x="58" y="-15" width="24" height="20" rx="3" fill="#F8FAFC" stroke="#94A3B8"/>
+    <rect x="66" y="-12" width="8" height="6" fill="#F59E0B"/>
+
+    <!-- Central Button -->
+    <circle cx="70" cy="155" r="20" fill="#334155" stroke="#475569" stroke-width="2"/>
+    <circle cx="70" cy="155" r="8" fill="#0284C7"/>
+  </g>
+
+  <!-- Monitoring Timetable on Right -->
+  <g transform="translate(255, 95)">
+    <!-- Fasting -->
+    <rect width="240" height="60" rx="10" fill="#F0FDF4" stroke="#DCFCE7" stroke-width="1.2"/>
+    <circle cx="28" cy="30" r="14" fill="#16A34A" fill-opacity="0.2"/>
+    <text x="28" y="35" text-anchor="middle" fill="#166534" font-family="system-ui, sans-serif" font-size="12" font-weight="800">F</text>
+    <text x="52" y="24" fill="#14532D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Fasting Blood Sugar (FBS)</text>
+    <text x="52" y="40" fill="#15803D" font-family="system-ui, sans-serif" font-size="12" font-weight="800">Target: 80 - 130 mg/dL</text>
+    <text x="52" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Tested first thing in morning before meals</text>
+
+    <!-- Post-Prandial -->
+    <g transform="translate(0, 75)">
+      <rect width="240" height="60" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1.2"/>
+      <circle cx="28" cy="30" r="14" fill="#2563EB" fill-opacity="0.2"/>
+      <text x="28" y="35" text-anchor="middle" fill="#1D4ED8" font-family="system-ui, sans-serif" font-size="11" font-weight="800">PP</text>
+      <text x="52" y="24" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Post-Meal Glucose (PPBS)</text>
+      <text x="52" y="40" fill="#1D4ED8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">Target: &lt; 180 mg/dL</text>
+      <text x="52" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Tested 2 hours after your primary meal</text>
+    </g>
+
+    <!-- Quarterly HbA1c -->
+    <g transform="translate(0, 150)">
+      <rect width="240" height="60" rx="10" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.2"/>
+      <circle cx="28" cy="30" r="14" fill="#D97706" fill-opacity="0.2"/>
+      <text x="28" y="35" text-anchor="middle" fill="#B45309" font-family="system-ui, sans-serif" font-size="10" font-weight="800">A1c</text>
+      <text x="52" y="24" fill="#92400E" font-family="system-ui, sans-serif" font-size="11" font-weight="700">HbA1c Lab Test (3 Months)</text>
+      <text x="52" y="40" fill="#B45309" font-family="system-ui, sans-serif" font-size="12" font-weight="800">Target: &lt; 7.0% (Personalized)</text>
+      <text x="52" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">Shows overall 90-day metabolic control</text>
+    </g>
+  </g>
+
+  <!-- Bottom Advisory -->
+  <rect x="80" y="335" width="415" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="287" y="358" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="10" font-weight="500">Record all values in your VitaHomeo digital health logbook to share during reviews.</text>
+</svg>

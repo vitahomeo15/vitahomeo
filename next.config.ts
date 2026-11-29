@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  images: {
+    dangerouslyAllowSVG: true,
+  },
   experimental: {
     serverActions: {
       bodySizeLimit: "10mb",

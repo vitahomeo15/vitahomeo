@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/privacy`, lastModified: POLICY_DATE, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/refund-policy`, lastModified: POLICY_DATE, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/disclaimer`, lastModified: POLICY_DATE, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${baseUrl}/diabetes-support`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
   ]
 
   // Dedicated city location doctor routes (Programmatic Local SEO)

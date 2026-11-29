@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 400" width="550" height="400" fill="none">
+  <rect width="550" height="400" rx="18" fill="#FFFFFF" stroke="#E2ECE2" stroke-width="1.5"/>
+
+  <text x="275" y="38" text-anchor="middle" fill="#1B3820" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Early Signs & Symptoms of Diabetes</text>
+  <text x="275" y="56" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Recognizing bodily warning signals for prompt laboratory assessment</text>
+
+  <!-- 6 Grid Item Layout -->
+  <!-- 1. Thirst -->
+  <g transform="translate(45, 80)">
+    <rect width="215" height="85" rx="12" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <circle cx="40" cy="42" r="22" fill="#16A34A" fill-opacity="0.15"/>
+    <!-- Water Drop -->
+    <path d="M40 28c-6 8-11 14-11 19a11 11 0 0 0 22 0c0-5-5-11-11-19z" fill="#16A34A"/>
+    <text x="75" y="36" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Extreme Thirst</text>
+    <text x="75" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Polydipsia caused by dehydration</text>
+  </g>
+
+  <!-- 2. Frequent Urination -->
+  <g transform="translate(290, 80)">
+    <rect width="215" height="85" rx="12" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <circle cx="40" cy="42" r="22" fill="#16A34A" fill-opacity="0.15"/>
+    <!-- Clock / Fluid -->
+    <circle cx="40" cy="42" r="12" stroke="#16A34A" stroke-width="2"/>
+    <path d="M40 35v7l5 3" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+    <text x="75" y="36" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Frequent Urination</text>
+    <text x="75" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Polyuria especially at nighttime</text>
+  </g>
+
+  <!-- 3. Constant Fatigue -->
+  <g transform="translate(45, 180)">
+    <rect width="215" height="85" rx="12" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <circle cx="40" cy="42" r="22" fill="#16A34A" fill-opacity="0.15"/>
+    <!-- Battery low -->
+    <rect x="28" y="36" width="22" height="13" rx="2" stroke="#16A34A" stroke-width="2"/>
+    <rect x="50" y="39" width="3" height="7" rx="1" fill="#16A34A"/>
+    <rect x="31" y="39" width="6" height="7" fill="#16A34A"/>
+    <text x="75" y="36" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Exhaustion & Fatigue</text>
+    <text x="75" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Glucose cannot enter starved cells</text>
+  </g>
+
+  <!-- 4. Blurred Vision -->
+  <g transform="translate(290, 180)">
+    <rect width="215" height="85" rx="12" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <circle cx="40" cy="42" r="22" fill="#16A34A" fill-opacity="0.15"/>
+    <!-- Eye -->
+    <path d="M28 42s5-9 12-9 12 9 12 9-5 9-12 9-12-9-12-9z" stroke="#16A34A" stroke-width="2"/>
+    <circle cx="40" cy="42" r="4" fill="#16A34A"/>
+    <text x="75" y="36" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Blurred Vision</text>
+    <text x="75" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Fluid shifts alter eye lens shape</text>
+  </g>
+
+  <!-- 5. Slow Healing Wounds -->
+  <g transform="translate(45, 280)">
+    <rect width="215" height="85" rx="12" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <circle cx="40" cy="42" r="22" fill="#16A34A" fill-opacity="0.15"/>
+    <!-- Bandage cross -->
+    <rect x="29" y="39" width="22" height="6" rx="2" fill="#16A34A"/>
+    <rect x="37" y="31" width="6" height="22" rx="2" fill="#16A34A"/>
+    <text x="75" y="36" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Slow Healing Cuts</text>
+    <text x="75" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Impaired circulation and immunity</text>
+  </g>
+
+  <!-- 6. Unexplained Weight Loss -->
+  <g transform="translate(290, 280)">
+    <rect width="215" height="85" rx="12" fill="#F0FDF4" stroke="#DCFCE7"/>
+    <circle cx="40" cy="42" r="22" fill="#16A34A" fill-opacity="0.15"/>
+    <!-- Scale icon -->
+    <path d="M40 32v18M32 38h16M28 48l4-10M52 48l-4-10" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+    <text x="75" y="36" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Sudden Weight Loss</text>
+    <text x="75" y="52" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Body burns muscle & fat stores</text>
+  </g>
+</svg>

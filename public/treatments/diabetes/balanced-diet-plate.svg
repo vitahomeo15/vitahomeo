@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" fill="none">
+  <rect width="600" height="400" rx="18" fill="#FFFFFF" stroke="#E2ECE2" stroke-width="1.5"/>
+
+  <text x="300" y="36" text-anchor="middle" fill="#1B3820" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Balanced Plate Method for Diabetes Support</text>
+  <text x="300" y="55" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">An evidence-informed Indian dietary structure to stabilize post-meal glucose</text>
+
+  <!-- The Plate (Circular Diagram) -->
+  <g transform="translate(160, 220)">
+    <!-- Plate Rim -->
+    <circle cx="0" cy="0" r="130" fill="#F8FAF8" stroke="#CBD5E1" stroke-width="4"/>
+    <circle cx="0" cy="0" r="115" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- 50% Non-Starchy Vegetables (Left Half) -->
+    <path d="M0 -115 A 115 115 0 0 0 0 115 Z" fill="#22C55E" fill-opacity="0.25" stroke="#16A34A" stroke-width="2"/>
+    <text x="-55" y="-10" text-anchor="middle" fill="#166534" font-family="system-ui, sans-serif" font-size="13" font-weight="800">50%</text>
+    <text x="-55" y="10" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Green Veggies</text>
+    <text x="-55" y="26" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="9">Palak, Methi, Bhindi,</text>
+    <text x="-55" y="38" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="9">Salad, Cucumber</text>
+
+    <!-- 25% Protein & Pulses (Top Right Quarter) -->
+    <path d="M0 -115 A 115 115 0 0 1 115 0 L 0 0 Z" fill="#3B82F6" fill-opacity="0.2" stroke="#2563EB" stroke-width="2"/>
+    <text x="50" y="-45" text-anchor="middle" fill="#1E40AF" font-family="system-ui, sans-serif" font-size="13" font-weight="800">25%</text>
+    <text x="50" y="-28" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Healthy Protein</text>
+    <text x="50" y="-12" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="9">Dal, Chana, Paneer, Sprouts</text>
+
+    <!-- 25% Complex Carbohydrates / Whole Grains (Bottom Right Quarter) -->
+    <path d="M115 0 A 115 115 0 0 1 0 115 L 0 0 Z" fill="#F59E0B" fill-opacity="0.25" stroke="#D97706" stroke-width="2"/>
+    <text x="50" y="45" text-anchor="middle" fill="#B45309" font-family="system-ui, sans-serif" font-size="13" font-weight="800">25%</text>
+    <text x="50" y="62" text-anchor="middle" fill="#92400E" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Whole Grains</text>
+    <text x="50" y="78" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="9">Millets, Brown Rice, Roti</text>
+  </g>
+
+  <!-- Side Callout Cards on Right -->
+  <g transform="translate(360, 90)">
+    <rect width="200" height="70" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#166534" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Hydration & Electrolytes</text>
+    <text x="16" y="44" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">8-10 glasses of water daily</text>
+    <text x="16" y="58" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Avoid sweetened fruit juices</text>
+  </g>
+
+  <g transform="translate(360, 175)">
+    <rect width="200" height="70" rx="12" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#92400E" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Low Glycemic Index (GI)</text>
+    <text x="16" y="44" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">High-fiber whole pulses slow</text>
+    <text x="16" y="58" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">carbohydrate absorption</text>
+  </g>
+
+  <g transform="translate(360, 260)">
+    <rect width="200" height="70" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#1E40AF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Consistent Meal Timing</text>
+    <text x="16" y="44" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Prevents acute spikes and</text>
+    <text x="16" y="58" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">hypoglycemic crashes</text>
+  </g>
+
+  <!-- Footer Tip -->
+  <text x="300" y="375" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Always adjust carbohydrate intake according to your doctor's specific prescription and physical activity level.</text>
+</svg>
