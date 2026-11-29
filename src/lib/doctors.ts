@@ -14,7 +14,7 @@ function mapSupabaseDoctor(d: any): Doctor {
   const practiceState = d.practice_state || d.state || "India";
   const languages = Array.isArray(d.languages) && d.languages.length > 0
     ? d.languages
-    : (d.slug === "dr-rachamsetty-tejaswi" ? ["Telugu", "Hindi", "English"] : ["Hindi", "English"]);
+    : (d.slug === "dr-veena-ambewadikar" ? ["English", "Hindi", "Marathi", "Kannada"] : d.slug === "dr-rachamsetty-tejaswi" ? ["Telugu", "Hindi", "English"] : ["Hindi", "English"]);
 
   const isElectro = (d.qualification || d.degree || "").toLowerCase().includes("electro") ||
                     (d.registration_authority || "").toLowerCase().includes("electro");
