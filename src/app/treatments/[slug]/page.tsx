@@ -6,6 +6,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { treatmentsData, ConditionInfo, REVIEWER_TEJASWI } from "@/data/treatmentsData";
 import { DiabetesSupportPage } from "@/components/treatments/DiabetesSupportPage";
+import { HypertensionPage } from "@/components/treatments/HypertensionPage";
 import { 
   Check, 
   Clock, 
@@ -54,6 +55,39 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  if (slug === "hypertension") {
+    return {
+      title: "High Blood Pressure (Hypertension): Symptoms, Causes & Management | VitaHomeo",
+      description: "Learn about high blood pressure (hypertension) symptoms, causes, WHO reading stages, home monitoring, DASH diet, and online homeopathic doctor consultations at VitaHomeo.",
+      keywords: "Hypertension, High Blood Pressure, Homeopathic treatment for hypertension, high blood pressure symptoms, causes of high blood pressure, BP reading guide, DASH diet, homeopathy for high blood pressure, hypertension management",
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/hypertension",
+      },
+      openGraph: {
+        title: "High Blood Pressure (Hypertension): Symptoms, Causes & Management | VitaHomeo",
+        description: "Learn about high blood pressure (hypertension) symptoms, causes, WHO reading stages, home monitoring, DASH diet, and online homeopathic doctor consultations at VitaHomeo.",
+        url: "https://www.vitahomeo.com/treatments/hypertension",
+        siteName: "VitaHomeo",
+        locale: "en_IN",
+        type: "article",
+        images: [
+          {
+            url: "/treatments/hypertension/doctor-checking-patient-blood-pressure-digital-bp-monitor.jpg",
+            width: 1024,
+            height: 576,
+            alt: "Doctor checking adult patient blood pressure with digital BP monitor",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "High Blood Pressure (Hypertension): Symptoms, Causes & Management | VitaHomeo",
+        description: "Learn about high blood pressure (hypertension) symptoms, causes, WHO reading stages, home monitoring, DASH diet, and online homeopathic doctor consultations at VitaHomeo.",
+        images: ["/treatments/hypertension/doctor-checking-patient-blood-pressure-digital-bp-monitor.jpg"],
+      },
+    };
+  }
+
   const condition = treatmentsData[slug];
   const title = condition ? `${condition.title} Homeopathy Treatment | VitaHomeo` : "Homeopathy Treatment | VitaHomeo";
   const description = condition 
@@ -80,6 +114,11 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
   // Dedicated bespoke redesign for Diabetes Support
   if (slug === "diabetes-support") {
     return <DiabetesSupportPage />;
+  }
+
+  // Dedicated bespoke redesign for Hypertension
+  if (slug === "hypertension") {
+    return <HypertensionPage />;
   }
 
   // Retrieve condition info from data helper. If slug isn't matched, provide fallback

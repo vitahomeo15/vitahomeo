@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="normalGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="elevatedGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="stage1Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+    <linearGradient id="stage2Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <linearGradient id="crisisGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#881337" />
+      <stop offset="100%" stop-color="#BE123C" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1000" height="560" rx="20" fill="url(#bgGrad)" />
+  
+  <!-- Subtle Grid Accent -->
+  <line x1="60" y1="95" x2="940" y2="95" stroke="#334155" stroke-width="1.5" />
+  <line x1="60" y1="510" x2="940" y2="510" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Header Title -->
+  <g transform="translate(60, 48)">
+    <rect x="0" y="0" width="110" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+    <text x="55" y="16" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1.5">CLINICAL GUIDE</text>
+    <text x="125" y="19" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Blood Pressure Reading Categories &amp; Clinical Action Guide</text>
+    <text x="125" y="38" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">WHO &amp; AHA Clinical Guidelines (Measured in millimeters of mercury — mmHg)</text>
+  </g>
+
+  <!-- Table Header Bar -->
+  <g transform="translate(60, 115)">
+    <rect width="880" height="38" rx="8" fill="#1E293B" />
+    <text x="24" y="24" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">BP CATEGORY</text>
+    <text x="280" y="24" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">SYSTOLIC (TOP #)</text>
+    <text x="490" y="24" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">DIASTOLIC (BOTTOM #)</text>
+    <text x="710" y="24" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">RECOMMENDED ACTION</text>
+  </g>
+
+  <!-- Row 1: Normal -->
+  <g transform="translate(60, 165)">
+    <rect width="880" height="60" rx="10" fill="#0F172A" stroke="#059669" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="0" y="0" width="8" height="60" rx="4" fill="url(#normalGrad)" />
+    <circle cx="28" cy="30" r="10" fill="#065F46" />
+    <path d="M24 30 L27 33 L32 26" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="48" y="28" fill="#ECFDF5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Normal</text>
+    <text x="48" y="44" fill="#6EE7B7" font-family="system-ui, -apple-system, sans-serif" font-size="11">Optimal cardiovascular range</text>
+    <text x="280" y="36" fill="#34D399" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Less than 120</text>
+    <text x="420" y="36" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">and</text>
+    <text x="490" y="36" fill="#34D399" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Less than 80</text>
+    <text x="710" y="28" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Maintain heart-healthy diet</text>
+    <text x="710" y="44" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">&amp; routine annual check-up</text>
+  </g>
+
+  <!-- Row 2: Elevated -->
+  <g transform="translate(60, 235)">
+    <rect width="880" height="60" rx="10" fill="#0F172A" stroke="#D97706" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="0" y="0" width="8" height="60" rx="4" fill="url(#elevatedGrad)" />
+    <circle cx="28" cy="30" r="10" fill="#78350F" />
+    <text x="28" y="34" fill="#FBBF24" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" text-anchor="middle">!</text>
+    <text x="48" y="28" fill="#FFFBEB" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Elevated</text>
+    <text x="48" y="44" fill="#FCD34D" font-family="system-ui, -apple-system, sans-serif" font-size="11">Early pre-hypertension stage</text>
+    <text x="280" y="36" fill="#FBBF24" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">120 – 129</text>
+    <text x="420" y="36" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">and</text>
+    <text x="490" y="36" fill="#34D399" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Less than 80</text>
+    <text x="710" y="28" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Adopt DASH diet, lower salt,</text>
+    <text x="710" y="44" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">re-test in 3 to 6 months</text>
+  </g>
+
+  <!-- Row 3: Stage 1 Hypertension -->
+  <g transform="translate(60, 305)">
+    <rect width="880" height="60" rx="10" fill="#0F172A" stroke="#EA580C" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="0" y="0" width="8" height="60" rx="4" fill="url(#stage1Grad)" />
+    <circle cx="28" cy="30" r="10" fill="#7C2D12" />
+    <text x="28" y="34" fill="#FB923C" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" text-anchor="middle">▲</text>
+    <text x="48" y="28" fill="#FFF7ED" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Stage 1 Hypertension</text>
+    <text x="48" y="44" fill="#FDBA74" font-family="system-ui, -apple-system, sans-serif" font-size="11">Mild-to-moderate clinical hypertension</text>
+    <text x="280" y="36" fill="#FB923C" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">130 – 139</text>
+    <text x="420" y="36" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">or</text>
+    <text x="490" y="36" fill="#FB923C" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">80 – 89</text>
+    <text x="710" y="28" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Lifestyle intervention &amp;</text>
+    <text x="710" y="44" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">clinical consultation with doctor</text>
+  </g>
+
+  <!-- Row 4: Stage 2 Hypertension -->
+  <g transform="translate(60, 375)">
+    <rect width="880" height="60" rx="10" fill="#0F172A" stroke="#DC2626" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="0" y="0" width="8" height="60" rx="4" fill="url(#stage2Grad)" />
+    <circle cx="28" cy="30" r="10" fill="#7F1D1D" />
+    <text x="28" y="35" fill="#F87171" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900" text-anchor="middle">!</text>
+    <text x="48" y="28" fill="#FEF2F2" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Stage 2 Hypertension</text>
+    <text x="48" y="44" fill="#FCA5A5" font-family="system-ui, -apple-system, sans-serif" font-size="11">Requires ongoing medical therapy</text>
+    <text x="280" y="36" fill="#F87171" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">140 or Higher</text>
+    <text x="420" y="36" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">or</text>
+    <text x="490" y="36" fill="#F87171" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">90 or Higher</text>
+    <text x="710" y="28" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Prescribed anti-hypertensive</text>
+    <text x="710" y="44" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">medication &amp; close monitoring</text>
+  </g>
+
+  <!-- Row 5: Hypertensive Crisis -->
+  <g transform="translate(60, 445)">
+    <rect width="880" height="55" rx="10" fill="#4C0519" stroke="#E11D48" stroke-width="2" filter="url(#shadow)" />
+    <rect x="0" y="0" width="8" height="55" rx="4" fill="url(#crisisGrad)" />
+    <circle cx="28" cy="27" r="10" fill="#881337" />
+    <path d="M23 23 L33 33 M33 23 L23 33" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round" />
+    <text x="48" y="25" fill="#FFF1F2" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800">Hypertensive Crisis</text>
+    <text x="48" y="41" fill="#FECDD3" font-family="system-ui, -apple-system, sans-serif" font-size="11">EMERGENCY MEDICAL ATTENTION</text>
+    <text x="280" y="34" fill="#FDA4AF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="800">Higher than 180</text>
+    <text x="420" y="34" fill="#FFF1F2" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">and/or</text>
+    <text x="490" y="34" fill="#FDA4AF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="800">Higher than 120</text>
+    <text x="710" y="25" fill="#FFE4E6" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">Seek immediate ER care</text>
+    <text x="710" y="41" fill="#FDA4AF" font-family="system-ui, -apple-system, sans-serif" font-size="11">Call emergency medical services</text>
+  </g>
+
+  <!-- Footer Citation -->
+  <text x="500" y="535" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="middle">Source: WHO Cardiovascular Diseases Guidelines &amp; American Heart Association (AHA/ACC) 2024 Clinical Guidelines. Prepared for VitaHomeo Patient Education.</text>
+</svg>
