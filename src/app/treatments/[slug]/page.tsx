@@ -7,6 +7,7 @@ import { Footer } from "@/components/Footer";
 import { treatmentsData, ConditionInfo, REVIEWER_TEJASWI } from "@/data/treatmentsData";
 import { DiabetesSupportPage } from "@/components/treatments/DiabetesSupportPage";
 import { HypertensionPage } from "@/components/treatments/HypertensionPage";
+import { ArthritisCarePage } from "@/components/treatments/ArthritisCarePage";
 import { 
   Check, 
   Clock, 
@@ -88,6 +89,39 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  if (slug === "arthritis" || slug === "arthritis-care-treatment-in-homeopathy") {
+    return {
+      title: "Arthritis Care Treatment in Homeopathy | Symptoms, Causes & Relief | VitaHomeo",
+      description: "Looking for arthritis care treatment in homeopathy? Learn about joint pain types, symptoms, safe daily care, and online consultations with verified doctors at VitaHomeo.",
+      keywords: "Arthritis Care Treatment in Homeopathy, homeopathy for arthritis, joint pain homeopathy, osteoarthritis support, rheumatoid arthritis care, gout homeopathic consultation, morning stiffness relief",
+      alternates: {
+        canonical: "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Arthritis Care Treatment in Homeopathy | Symptoms, Causes & Relief | VitaHomeo",
+        description: "Looking for arthritis care treatment in homeopathy? Learn about joint pain types, symptoms, safe daily care, and online consultations with verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy",
+        siteName: "VitaHomeo",
+        locale: "en_IN",
+        type: "article",
+        images: [
+          {
+            url: "/treatments/arthritis/arthritis-care-treatment-homeopathy-consultation.jpg",
+            width: 1024,
+            height: 576,
+            alt: "Online doctor consultation for arthritis care treatment in homeopathy at VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Arthritis Care Treatment in Homeopathy | Symptoms, Causes & Relief | VitaHomeo",
+        description: "Looking for arthritis care treatment in homeopathy? Learn about joint pain types, symptoms, safe daily care, and online consultations with verified doctors at VitaHomeo.",
+        images: ["/treatments/arthritis/arthritis-care-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
   const condition = treatmentsData[slug];
   const title = condition ? `${condition.title} Homeopathy Treatment | VitaHomeo` : "Homeopathy Treatment | VitaHomeo";
   const description = condition 
@@ -119,6 +153,11 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
   // Dedicated bespoke redesign for Hypertension
   if (slug === "hypertension") {
     return <HypertensionPage />;
+  }
+
+  // Dedicated bespoke redesign for Arthritis Care
+  if (slug === "arthritis" || slug === "arthritis-care-treatment-in-homeopathy") {
+    return <ArthritisCarePage />;
   }
 
   // Retrieve condition info from data helper. If slug isn't matched, provide fallback

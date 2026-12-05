@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/disclaimer`, lastModified: POLICY_DATE, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/diabetes-support`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/hypertension`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/arthritis-care-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
   ]
 
   // Dedicated city location doctor routes (Programmatic Local SEO)
