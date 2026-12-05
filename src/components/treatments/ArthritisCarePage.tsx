@@ -1090,11 +1090,7 @@ export function ArthritisCarePage() {
             <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 dark:bg-brand/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
 
             <div className="max-w-3xl mx-auto space-y-6 relative z-10">
-              <span className="inline-block text-xs font-bold uppercase tracking-widest text-emerald-200 bg-white/10 px-4 py-1.5 rounded-full border border-white/20">
-                Daily Mobility &amp; Joint Care
-              </span>
-
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black font-display leading-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white font-display leading-tight">
                 Take a Calm Step Towards Easier Joint Movement
               </h2>
 
@@ -1123,21 +1119,24 @@ export function ArthritisCarePage() {
                   Book a Consultation
                 </a>
               </div>
+
+              <p className="text-sm sm:text-base text-white/75 font-medium pt-6 border-t border-white/15">
+                VitaHomeo is here to make verified homeopathic consultations easier and safer to access across India.
+              </p>
             </div>
           </div>
         </section>
 
         {/* ================= SECTION 13: MEDICAL DISCLAIMER ================= */}
         <section className="max-w-6xl mx-auto px-6">
-          <div className="p-6 sm:p-8 rounded-2xl bg-amber-500/10 dark:bg-amber-950/20 border border-amber-500/30 dark:border-amber-900/60 text-xs sm:text-sm text-body-text dark:text-[#c4d4be] space-y-3">
-            <div className="flex items-center gap-2 font-bold text-ink dark:text-white">
-              <ShieldCheck className="w-4 h-4 text-brand" />
+          <div className="p-8 sm:p-10 rounded-2xl bg-[#F8FAF7] dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] text-sm sm:text-base text-body-text dark:text-[#aebba8] leading-relaxed space-y-3">
+            <h3 className="font-bold text-ink dark:text-white uppercase tracking-wider text-xs sm:text-sm">
               Medical Disclaimer &amp; Patient Safety Notice
-            </div>
-            <p className="leading-relaxed">
+            </h3>
+            <p>
               This page shares general health education and does not replace a personal medical diagnosis. Homeopathy has not been proven to cure rheumatoid arthritis, osteoarthritis, or gout. Do not stop prescribed arthritis drugs without asking your treating physician.
             </p>
-            <div className="pt-2 border-t border-amber-500/20 dark:border-amber-900/40 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-text dark:text-[#7f997c]">
+            <div className="pt-2 border-t border-line-custom/60 dark:border-[#1d2a1a] flex flex-wrap items-center justify-between gap-3 text-xs text-muted-text dark:text-[#7f997c]">
               <span>Reviewed by: Dr. Rachamsetty Tejaswi, MD Homoeopathy, MSc Clinical Nutrition (Reg. No. 8809/H/2019)</span>
               <span>Last Medical Review: December 5, 2026</span>
             </div>

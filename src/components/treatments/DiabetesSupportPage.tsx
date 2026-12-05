@@ -1122,7 +1122,7 @@ export function DiabetesSupportPage() {
             <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 dark:bg-brand/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
             
             <div className="max-w-3xl mx-auto space-y-6 relative z-10">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black font-display leading-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white font-display leading-tight">
                 Take an Informed Step Towards Better Health
               </h2>
               

@@ -1242,11 +1242,7 @@ export function HypertensionPage() {
             <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 dark:bg-brand/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
             
             <div className="max-w-3xl mx-auto space-y-6 relative z-10">
-              <span className="inline-block text-xs font-bold uppercase tracking-widest text-emerald-200 bg-white/10 px-4 py-1.5 rounded-full border border-white/20">
-                Proactive Cardiovascular Wellness
-              </span>
-
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black font-display leading-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white font-display leading-tight">
                 Take a Step Towards Better Blood Pressure &amp; Cardiovascular Health
               </h2>
               
@@ -1275,6 +1271,10 @@ export function HypertensionPage() {
                   Book a Consultation
                 </a>
               </div>
+
+              <p className="text-sm sm:text-base text-white/75 font-medium pt-6 border-t border-white/15">
+                VitaHomeo is here to make verified homeopathic consultations easier and safer to access across India.
+              </p>
             </div>
           </div>
         </section>
