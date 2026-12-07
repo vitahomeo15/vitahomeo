@@ -26,6 +26,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/hypertension`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/arthritis-care-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/eczema-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/psoriasis-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/acne-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/vitiligo-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
   ]
 
   // Dedicated city location doctor routes (Programmatic Local SEO)

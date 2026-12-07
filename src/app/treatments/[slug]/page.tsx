@@ -9,6 +9,9 @@ import { DiabetesSupportPage } from "@/components/treatments/DiabetesSupportPage
 import { HypertensionPage } from "@/components/treatments/HypertensionPage";
 import { ArthritisCarePage } from "@/components/treatments/ArthritisCarePage";
 import { EczemaTreatmentPage } from "@/components/treatments/EczemaTreatmentPage";
+import { PsoriasisTreatmentPage } from "@/components/treatments/PsoriasisTreatmentPage";
+import { AcneTreatmentPage } from "@/components/treatments/AcneTreatmentPage";
+import { VitiligoTreatmentPage } from "@/components/treatments/VitiligoTreatmentPage";
 import { 
   Check, 
   Clock, 
@@ -156,6 +159,132 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  if (slug === "psoriasis" || slug === "psoriasis-treatment-in-homeopathy") {
+    return {
+      title: "Psoriasis Treatment in Homeopathy | Symptoms, Triggers & Care | VitaHomeo",
+      description:
+        "Looking for psoriasis treatment in homeopathy? Learn about thick scaly plaques, flare triggers, gentle skin care, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Psoriasis Treatment in Homeopathy",
+        "homeopathy for psoriasis",
+        "psoriasis homeopathic treatment",
+        "scalp psoriasis homeopathy",
+        "plaque psoriasis care",
+        "psoriasis online consultation",
+        "VitaHomeo psoriasis care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Psoriasis Treatment in Homeopathy | Symptoms, Triggers & Care | VitaHomeo",
+        description:
+          "Looking for psoriasis treatment in homeopathy? Learn about thick scaly plaques, flare triggers, gentle skin care, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/psoriasis/psoriasis-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "Psoriasis treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Psoriasis Treatment in Homeopathy | Symptoms, Triggers & Care | VitaHomeo",
+        description:
+          "Looking for psoriasis treatment in homeopathy? Learn about thick scaly plaques, flare triggers, gentle skin care, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/psoriasis/psoriasis-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
+  if (slug === "acne" || slug === "acne-treatment-in-homeopathy") {
+    return {
+      title: "Acne Treatment in Homeopathy | Pimples, Triggers & Care | VitaHomeo",
+      description:
+        "Looking for acne treatment in homeopathy? Learn about pimple types, hormonal triggers, gentle face care, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Acne Treatment in Homeopathy",
+        "homeopathy for acne",
+        "pimples homeopathic treatment",
+        "hormonal acne homeopathy",
+        "cystic acne care",
+        "acne online consultation",
+        "VitaHomeo acne care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/acne-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Acne Treatment in Homeopathy | Pimples, Triggers & Care | VitaHomeo",
+        description:
+          "Looking for acne treatment in homeopathy? Learn about pimple types, hormonal triggers, gentle face care, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/acne-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/acne/acne-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "Acne treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Acne Treatment in Homeopathy | Pimples, Triggers & Care | VitaHomeo",
+        description:
+          "Looking for acne treatment in homeopathy? Learn about pimple types, hormonal triggers, gentle face care, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/acne/acne-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
+  if (slug === "vitiligo" || slug === "vitiligo-treatment-in-homeopathy") {
+    return {
+      title: "Vitiligo Treatment in Homeopathy | White Patches, Triggers & Care | VitaHomeo",
+      description:
+        "Looking for vitiligo treatment in homeopathy? Learn about white skin patches, autoimmune causes, sun safety, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Vitiligo Treatment in Homeopathy",
+        "homeopathy for vitiligo",
+        "leucoderma homeopathic treatment",
+        "white patches homeopathy",
+        "vitiligo skin care",
+        "vitiligo online consultation",
+        "VitaHomeo vitiligo care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Vitiligo Treatment in Homeopathy | White Patches, Triggers & Care | VitaHomeo",
+        description:
+          "Looking for vitiligo treatment in homeopathy? Learn about white skin patches, autoimmune causes, sun safety, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/vitiligo/vitiligo-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "Vitiligo treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Vitiligo Treatment in Homeopathy | White Patches, Triggers & Care | VitaHomeo",
+        description:
+          "Looking for vitiligo treatment in homeopathy? Learn about white skin patches, autoimmune causes, sun safety, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/vitiligo/vitiligo-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
   const condition = treatmentsData[slug];
   const title = condition ? `${condition.title} Homeopathy Treatment | VitaHomeo` : "Homeopathy Treatment | VitaHomeo";
   const description = condition 
@@ -197,6 +326,21 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
   // Dedicated bespoke redesign for Eczema Treatment
   if (slug === "eczema" || slug === "eczema-treatment-in-homeopathy") {
     return <EczemaTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Psoriasis Treatment
+  if (slug === "psoriasis" || slug === "psoriasis-treatment-in-homeopathy") {
+    return <PsoriasisTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Acne Treatment
+  if (slug === "acne" || slug === "acne-treatment-in-homeopathy") {
+    return <AcneTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Vitiligo Treatment
+  if (slug === "vitiligo" || slug === "vitiligo-treatment-in-homeopathy") {
+    return <VitiligoTreatmentPage />;
   }
 
   // Retrieve condition info from data helper. If slug isn't matched, provide fallback
