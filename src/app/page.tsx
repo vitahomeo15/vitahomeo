@@ -641,8 +641,8 @@ export default async function Home() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {verifiedDoctors.slice(0, 3).map((doc) => (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {verifiedDoctors.slice(0, 4).map((doc) => (
                 <div key={doc.slug} className="bg-white dark:bg-[#141e14] border border-[#e6ece6] dark:border-[#1d2a1a] rounded-card p-6 shadow-card-premium flex flex-col justify-between hover:border-brand/40 hover:shadow-floating-premium transition-all duration-300">
                   <div>
                     <div className="flex items-center gap-4 mb-4">
