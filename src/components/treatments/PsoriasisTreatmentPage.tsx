@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { doctors, Doctor } from "@/data/doctorsData";
+import { RandomTreatmentDoctors } from "@/components/treatments/RandomTreatmentDoctors";
 import {
   ArrowRight,
   ShieldCheck,
@@ -715,67 +715,10 @@ export function PsoriasisTreatmentPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {doctors.map((doc: Doctor) => (
-                <div
-                  key={doc.slug}
-                  className="bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] rounded-2xl p-6 sm:p-8 shadow-xs hover:border-brand/40 transition-all flex flex-col justify-between group"
-                >
-                  <div className="space-y-4">
-                    <div className="flex items-center gap-4">
-                      <div className="w-16 h-16 rounded-2xl overflow-hidden relative shrink-0 border border-line-custom dark:border-[#1d2a1a]">
-                        <Image
-                          src={doc.image}
-                          alt={`${doc.name}, verified practitioner for psoriasis consultation at VitaHomeo`}
-                          fill
-                          className="object-cover group-hover:scale-105 transition-transform duration-300"
-                        />
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-ink dark:text-white text-lg font-display">
-                          {doc.name}
-                        </h3>
-                        <p className="text-xs text-brand font-semibold">
-                          {doc.specialty}
-                        </p>
-                        <p className="text-xs text-muted-text dark:text-[#7f997c] mt-0.5">
-                          {doc.experience}
-                        </p>
-                      </div>
-                    </div>
-
-                    <div className="pt-2 border-t border-line-custom/60 dark:border-[#1d2a1a] text-xs text-body-text dark:text-[#aebba8] space-y-1">
-                      <p><strong>Degree:</strong> {doc.degree}</p>
-                      {doc.registration_number && (
-                        <p><strong>Registration:</strong> {doc.registration_authority} (Reg. {doc.registration_number})</p>
-                      )}
-                      <p><strong>Location:</strong> {doc.location}</p>
-                    </div>
-                  </div>
-
-                  <div className="pt-6 space-y-2">
-                    <Link
-                      href={`/doctors/${doc.slug}`}
-                      className="w-full inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-button text-xs font-bold text-brand-dark dark:text-white bg-bg-soft dark:bg-black/30 hover:bg-brand/10 transition-colors"
-                    >
-                      View Doctor Profile
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
-                    <a
-                      href={`https://wa.me/917765991145?text=${encodeURIComponent(
-                        `Hi VitaHomeo! I would like to book a consultation with ${doc.name} for psoriasis treatment in homeopathy.`
-                      )}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-button text-xs font-bold text-white bg-brand hover:bg-brand-hover transition-colors shadow-button-premium"
-                    >
-                      <MessageCircle className="w-3.5 h-3.5" />
-                      Book Consultation (₹{doc.fee || "999"})
-                    </a>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <RandomTreatmentDoctors
+              conditionLabel="psoriasis treatment in homeopathy"
+              cardTone="white"
+            />
           </div>
         </section>
 

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" width="1024" height="576" fill="none">
+  <defs>
+    <linearGradient id="uBg" x1="0" y1="0" x2="1024" y2="576" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F8F4"/>
+      <stop offset="100%" stop-color="#E4EFE4"/>
+    </linearGradient>
+    <filter id="uShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#1B3820" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="576" rx="28" fill="url(#uBg)"/>
+  <circle cx="140" cy="110" r="180" fill="#2E7D32" fill-opacity="0.05"/>
+  <circle cx="900" cy="480" r="210" fill="#2E7D32" fill-opacity="0.06"/>
+
+  <!-- Main Laptop / Video Consultation Card -->
+  <g filter="url(#uShadow)">
+    <rect x="92" y="64" width="840" height="448" rx="24" fill="#FFFFFF" stroke="#C8DBC8" stroke-width="2"/>
+  </g>
+
+  <!-- Top Header -->
+  <path d="M92 88C92 74.745 102.745 64 116 64H908C921.255 64 932 74.745 932 88V132H92V88Z" fill="#245929"/>
+  <circle cx="138" cy="98" r="16" fill="#FFFFFF" fill-opacity="0.16"/>
+  <path d="M131 98H145M138 91V105" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="170" y="104" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">VitaHomeo Online Skin &amp; Allergy Visit</text>
+  <rect x="786" y="82" width="112" height="32" rx="16" fill="#34D399" fill-opacity="0.22"/>
+  <circle cx="806" cy="98" r="5" fill="#34D399"/>
+  <text x="820" y="103" fill="#E6FFFA" font-family="system-ui, sans-serif" font-size="13" font-weight="700">VERIFIED</text>
+
+  <!-- Left: Video Screen -->
+  <g transform="translate(128, 162)">
+    <rect width="410" height="314" rx="18" fill="#EBF3EB" stroke="#B7D2B7" stroke-width="1.5"/>
+    <!-- Doctor illustration -->
+    <circle cx="205" cy="126" r="56" fill="#2E7D32" fill-opacity="0.14"/>
+    <circle cx="205" cy="108" r="28" fill="#2E7D32"/>
+    <path d="M148 214C148 180 173 160 205 160C237 160 262 180 262 214" fill="#2E7D32" fill-opacity="0.78"/>
+    <!-- Stethoscope -->
+    <path d="M180 165C180 192 230 192 230 165" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="205" cy="196" r="6" fill="#FFFFFF"/>
+    <!-- Patient PiP -->
+    <rect x="272" y="188" width="120" height="106" rx="14" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+    <circle cx="332" cy="224" r="18" fill="#E2E8F0"/>
+    <circle cx="332" cy="218" r="10" fill="#475569"/>
+    <path d="M308 264C308 248 318 240 332 240C346 240 356 248 356 264" fill="#475569" fill-opacity="0.8"/>
+    <rect x="18" y="256" width="184" height="38" rx="10" fill="#1B3820" fill-opacity="0.82"/>
+    <text x="34" y="280" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Homeopathic Skin Doctor</text>
+  </g>
+
+  <!-- Right: Urticaria Check Panel -->
+  <g transform="translate(568, 162)">
+    <rect width="328" height="314" rx="18" fill="#F9FBF9" stroke="#D7E6D7" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#1B3820" font-family="system-ui, sans-serif" font-size="18" font-weight="800">Urticaria Case Notes</text>
+
+    <!-- Card 1 -->
+    <rect x="24" y="58" width="280" height="68" rx="12" fill="#FFFFFF" stroke="#E2ECE2" stroke-width="1.5"/>
+    <circle cx="48" cy="92" r="12" fill="#FEE2E2"/>
+    <circle cx="48" cy="92" r="5" fill="#EF4444"/>
+    <text x="72" y="86" fill="#1B3820" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Welts &amp; Flare Timing</text>
+    <text x="72" y="108" fill="#526652" font-family="system-ui, sans-serif" font-size="12">Where hives appear &amp; how fast they fade</text>
+
+    <!-- Card 2 -->
+    <rect x="24" y="140" width="280" height="68" rx="12" fill="#FFFFFF" stroke="#E2ECE2" stroke-width="1.5"/>
+    <circle cx="48" cy="174" r="12" fill="#FEF3C7"/>
+    <path d="M48 168V176M48 180H48.01" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="72" y="168" fill="#1B3820" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Daily Trigger Check</text>
+    <text x="72" y="190" fill="#526652" font-family="system-ui, sans-serif" font-size="12">Heat, sweat, tight clothes, food, stress</text>
+
+    <!-- Card 3 -->
+    <rect x="24" y="222" width="280" height="68" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+    <circle cx="48" cy="256" r="12" fill="#10B981"/>
+    <path d="M43 256L46.5 259.5L53.5 252.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="72" y="250" fill="#065F46" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Digital Care Plan</text>
+    <text x="72" y="272" fill="#047857" font-family="system-ui, sans-serif" font-size="12">Personal remedy + cool skin steps</text>
+  </g>
+</svg>

@@ -3,11 +3,10 @@ import Link from "next/link";
 import Image from "next/image";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { doctors, Doctor } from "@/data/doctorsData";
+import { RandomTreatmentDoctors } from "@/components/treatments/RandomTreatmentDoctors";
 import { 
   Check, 
   Clock, 
-  ArrowRight, 
   ShieldCheck, 
   MessageCircle, 
   Stethoscope, 
@@ -916,72 +915,13 @@ export function DiabetesSupportPage() {
               </p>
             </div>
 
-            {/* Doctor Profiles in Expansive Full-Width Cards */}
-            <div className="space-y-6">
-              {doctors.map((doc: Doctor) => (
-                <div key={doc.slug} className="bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] rounded-2xl p-6 sm:p-8 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:border-brand/40 transition-all">
-                  
-                  {/* Photo & Bio */}
-                  <div className="flex items-start gap-5">
-                    <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden shrink-0 border-2 border-line-custom">
-                      <Image
-                        src={doc.image}
-                        alt={`${doc.name} - ${doc.degree} - Homeopathic Doctor at VitaHomeo`}
-                        fill
-                        sizes="96px"
-                        className="object-cover"
-                        loading="lazy"
-                      />
-                    </div>
-                    <div className="space-y-1.5">
-                      <span className="text-xs font-bold text-brand bg-brand/10 dark:bg-brand/20 px-3 py-1 rounded-full uppercase tracking-wider inline-block">
-                        {doc.practitionerClassification || "Verified Practitioner"}
-                      </span>
-                      <h4 className="text-xl sm:text-2xl font-bold text-ink dark:text-white font-display">
-                        {doc.name}
-                      </h4>
-                      <p className="text-sm font-semibold text-brand-dark dark:text-brand">{doc.degree}</p>
-                      <p className="text-xs sm:text-sm text-muted-text dark:text-[#9bb299] font-medium">
-                        {doc.registration_number ? `Council Reg. No. ${doc.registration_number}` : (doc.registration_authority || "State Medical Board Registered")}
-                      </p>
-                      <p className="text-sm text-body-text dark:text-[#c4d4be] pt-1">
-                        Experience: <strong>{doc.experience || "Senior Clinical Practice"}</strong> | Fee: <strong className="text-brand">₹{doc.fee || "999"}</strong>
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Actions */}
-                  <div className="flex flex-col sm:flex-row md:flex-col gap-3 w-full md:w-auto shrink-0">
-                    <Link
-                      href={`/doctors/${doc.slug}`}
-                      className="px-6 py-3 text-center text-sm font-bold border-2 border-line-custom dark:border-[#1d2a1a] rounded-button text-ink dark:text-white hover:border-brand hover:text-brand transition-colors"
-                    >
-                      View Full Profile
-                    </Link>
-                    <a
-                      href={`https://wa.me/917765991145?text=${encodeURIComponent(`Hi VitaHomeo! I would like to book a consultation with ${doc.name} regarding diabetes supportive care.`)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="px-6 py-3 text-center text-sm font-bold bg-brand hover:bg-brand-hover text-white rounded-button shadow-sm transition-all flex items-center justify-center gap-2"
-                    >
-                      <MessageCircle className="w-4 h-4" />
-                      Book Consultation
-                    </a>
-                  </div>
-
-                </div>
-              ))}
-            </div>
-
-            <div className="pt-4 text-center">
-              <Link
-                href="/doctors"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-brand hover:bg-brand-hover text-white font-bold text-base rounded-button shadow-button-premium hover:scale-[1.01] transition-all"
-              >
-                <span>Explore All Verified Homeopathic Doctors</span>
-                <ArrowRight className="w-5 h-5" />
-              </Link>
-            </div>
+            {/* 3 Random Verified Doctors + Explore More Doctors */}
+            <RandomTreatmentDoctors
+              conditionLabel="diabetes supportive care"
+              variant="list"
+              cardTone="white"
+              exploreLabel="Explore More Doctors"
+            />
 
           </div>
         </section>

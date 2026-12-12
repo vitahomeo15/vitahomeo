@@ -12,6 +12,12 @@ import { EczemaTreatmentPage } from "@/components/treatments/EczemaTreatmentPage
 import { PsoriasisTreatmentPage } from "@/components/treatments/PsoriasisTreatmentPage";
 import { AcneTreatmentPage } from "@/components/treatments/AcneTreatmentPage";
 import { VitiligoTreatmentPage } from "@/components/treatments/VitiligoTreatmentPage";
+import { UrticariaTreatmentPage } from "@/components/treatments/UrticariaTreatmentPage";
+import { PcosPcodTreatmentPage } from "@/components/treatments/PcosPcodTreatmentPage";
+import { MenstrualDisordersTreatmentPage } from "@/components/treatments/MenstrualDisordersTreatmentPage";
+import { FertilitySupportTreatmentPage } from "@/components/treatments/FertilitySupportTreatmentPage";
+import { MenopauseSupportTreatmentPage } from "@/components/treatments/MenopauseSupportTreatmentPage";
+import { RandomTreatmentDoctors } from "@/components/treatments/RandomTreatmentDoctors";
 import { 
   Check, 
   Clock, 
@@ -285,6 +291,230 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  if (slug === "urticaria" || slug === "urticaria-treatment-in-homeopathy") {
+    return {
+      title: "Urticaria Treatment in Homeopathy | Hives, Triggers & Relief | VitaHomeo",
+      description:
+        "Looking for urticaria treatment in homeopathy? Learn about itchy red hives, common flare triggers, cool daily care, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Urticaria Treatment in Homeopathy",
+        "homeopathy for urticaria",
+        "hives homeopathic treatment",
+        "chronic urticaria care",
+        "itchy welts homeopathy",
+        "urticaria online consultation",
+        "VitaHomeo urticaria care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/urticaria-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Urticaria Treatment in Homeopathy | Hives, Triggers & Relief | VitaHomeo",
+        description:
+          "Looking for urticaria treatment in homeopathy? Learn about itchy red hives, common flare triggers, cool daily care, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/urticaria-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/urticaria/urticaria-treatment-homeopathy-consultation.svg",
+            width: 1024,
+            height: 576,
+            alt: "Urticaria treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Urticaria Treatment in Homeopathy | Hives, Triggers & Relief | VitaHomeo",
+        description:
+          "Looking for urticaria treatment in homeopathy? Learn about itchy red hives, common flare triggers, cool daily care, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/urticaria/urticaria-treatment-homeopathy-consultation.svg"],
+      },
+    };
+  }
+
+  if (
+    slug === "pcos-pcod" ||
+    slug === "pcos-pcod-treatment-in-homeopathy" ||
+    slug === "pcos" ||
+    slug === "pcod"
+  ) {
+    return {
+      title: "PCOS / PCOD Treatment in Homeopathy | Periods, Hormones & Care | VitaHomeo",
+      description:
+        "Looking for PCOS / PCOD treatment in homeopathy? Learn about irregular periods, hormone balance, simple daily habits, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "PCOS / PCOD Treatment in Homeopathy",
+        "PCOS treatment in homeopathy",
+        "PCOD homeopathic treatment",
+        "homeopathy for irregular periods",
+        "hormonal balance homeopathy",
+        "PCOS online consultation",
+        "VitaHomeo PCOS PCOD care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "PCOS / PCOD Treatment in Homeopathy | Periods, Hormones & Care | VitaHomeo",
+        description:
+          "Looking for PCOS / PCOD treatment in homeopathy? Learn about irregular periods, hormone balance, simple daily habits, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/pcos-pcod/pcos-pcod-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "PCOS / PCOD treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "PCOS / PCOD Treatment in Homeopathy | Periods, Hormones & Care | VitaHomeo",
+        description:
+          "Looking for PCOS / PCOD treatment in homeopathy? Learn about irregular periods, hormone balance, simple daily habits, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/pcos-pcod/pcos-pcod-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
+  if (
+    slug === "menstrual-disorders" ||
+    slug === "menstrual-disorders-treatment-in-homeopathy"
+  ) {
+    return {
+      title: "Menstrual Disorders Treatment in Homeopathy | Cramps, Cycles & Care | VitaHomeo",
+      description:
+        "Looking for menstrual disorders treatment in homeopathy? Learn about period cramps, heavy bleeding, late cycles, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Menstrual Disorders Treatment in Homeopathy",
+        "homeopathy for menstrual disorders",
+        "period cramps homeopathic treatment",
+        "irregular periods homeopathy",
+        "heavy bleeding homeopathy",
+        "PMS care homeopathy",
+        "VitaHomeo period care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/menstrual-disorders-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Menstrual Disorders Treatment in Homeopathy | Cramps, Cycles & Care | VitaHomeo",
+        description:
+          "Looking for menstrual disorders treatment in homeopathy? Learn about period cramps, heavy bleeding, late cycles, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/menstrual-disorders-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/menstrual-disorders/menstrual-disorders-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "Menstrual disorders treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Menstrual Disorders Treatment in Homeopathy | Cramps, Cycles & Care | VitaHomeo",
+        description:
+          "Looking for menstrual disorders treatment in homeopathy? Learn about period cramps, heavy bleeding, late cycles, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/menstrual-disorders/menstrual-disorders-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
+  if (
+    slug === "fertility-support" ||
+    slug === "fertility-support-treatment-in-homeopathy"
+  ) {
+    return {
+      title: "Fertility Support Treatment in Homeopathy | Ovulation, Health & Care | VitaHomeo",
+      description:
+        "Looking for fertility support treatment in homeopathy? Learn about ovulation health, couple evaluation, daily nutrition, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Fertility Support Treatment in Homeopathy",
+        "homeopathy for fertility support",
+        "natural fertility homeopathic care",
+        "ovulation health homeopathy",
+        "couple fertility consultation",
+        "fertility wellness online consultation",
+        "VitaHomeo fertility support",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Fertility Support Treatment in Homeopathy | Ovulation, Health & Care | VitaHomeo",
+        description:
+          "Looking for fertility support treatment in homeopathy? Learn about ovulation health, couple evaluation, daily nutrition, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/fertility-support/fertility-support-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "Fertility support treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Fertility Support Treatment in Homeopathy | Ovulation, Health & Care | VitaHomeo",
+        description:
+          "Looking for fertility support treatment in homeopathy? Learn about ovulation health, couple evaluation, daily nutrition, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/fertility-support/fertility-support-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
+  if (
+    slug === "menopause" ||
+    slug === "menopause-support-treatment-in-homeopathy"
+  ) {
+    return {
+      title: "Menopause Support Treatment in Homeopathy | Hot Flashes & Care | VitaHomeo",
+      description:
+        "Looking for menopause support treatment in homeopathy? Learn about hot flashes, sleep changes, bone health, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Menopause Support Treatment in Homeopathy",
+        "homeopathy for menopause",
+        "hot flashes homeopathic treatment",
+        "perimenopause care homeopathy",
+        "night sweats natural care",
+        "menopause online consultation",
+        "VitaHomeo menopause care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy",
+      },
+      openGraph: {
+        title: "Menopause Support Treatment in Homeopathy | Hot Flashes & Care | VitaHomeo",
+        description:
+          "Looking for menopause support treatment in homeopathy? Learn about hot flashes, sleep changes, bone health, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/menopause/menopause-support-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "Menopause support treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Menopause Support Treatment in Homeopathy | Hot Flashes & Care | VitaHomeo",
+        description:
+          "Looking for menopause support treatment in homeopathy? Learn about hot flashes, sleep changes, bone health, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/menopause/menopause-support-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
   const condition = treatmentsData[slug];
   const title = condition ? `${condition.title} Homeopathy Treatment | VitaHomeo` : "Homeopathy Treatment | VitaHomeo";
   const description = condition 
@@ -341,6 +571,45 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
   // Dedicated bespoke redesign for Vitiligo Treatment
   if (slug === "vitiligo" || slug === "vitiligo-treatment-in-homeopathy") {
     return <VitiligoTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Urticaria Treatment
+  if (slug === "urticaria" || slug === "urticaria-treatment-in-homeopathy") {
+    return <UrticariaTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for PCOS / PCOD Treatment
+  if (
+    slug === "pcos-pcod" ||
+    slug === "pcos-pcod-treatment-in-homeopathy" ||
+    slug === "pcos" ||
+    slug === "pcod"
+  ) {
+    return <PcosPcodTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Menstrual Disorders Treatment
+  if (
+    slug === "menstrual-disorders" ||
+    slug === "menstrual-disorders-treatment-in-homeopathy"
+  ) {
+    return <MenstrualDisordersTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Fertility Support Treatment
+  if (
+    slug === "fertility-support" ||
+    slug === "fertility-support-treatment-in-homeopathy"
+  ) {
+    return <FertilitySupportTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Menopause Support Treatment
+  if (
+    slug === "menopause" ||
+    slug === "menopause-support-treatment-in-homeopathy"
+  ) {
+    return <MenopauseSupportTreatmentPage />;
   }
 
   // Retrieve condition info from data helper. If slug isn't matched, provide fallback
@@ -707,6 +976,25 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
 
           </div>
 
+        </section>
+
+        {/* Meet Our Verified Practitioners (3 Random Doctors + Explore More Doctors) */}
+        <section className="max-w-5xl mx-auto px-4">
+          <div className="bg-white dark:bg-[#101c0f] border border-line-custom dark:border-[#1d2a1a] rounded-[28px] p-6 md:p-8 shadow-sm space-y-6">
+            <div className="space-y-2">
+              <span className="text-xs font-bold text-brand uppercase tracking-wider">Verified Practitioners</span>
+              <h2 className="text-2xl md:text-3xl font-extrabold text-ink dark:text-white font-display">
+                Consult Verified Doctors for {condition.title}
+              </h2>
+              <p className="text-xs md:text-sm text-body-text dark:text-[#aebba8] font-medium">
+                Every practitioner on VitaHomeo clears identity and registration checks. View a doctor&apos;s full profile or browse the full directory below.
+              </p>
+            </div>
+            <RandomTreatmentDoctors
+              conditionLabel={`${condition.title} treatment in homeopathy`}
+              cardTone="soft"
+            />
+          </div>
         </section>
 
         {/* Regulatory & Safety Clinical Disclaimer */}

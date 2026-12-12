@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <linearGradient id="lifeBg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F9F4"/>
+      <stop offset="100%" stop-color="#E7F0E3"/>
+    </linearGradient>
+    <filter id="lifeShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1B3820" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="24" fill="url(#lifeBg)"/>
+  <circle cx="130" cy="120" r="140" fill="#2E7D32" fill-opacity="0.05"/>
+  <circle cx="680" cy="490" r="150" fill="#2E7D32" fill-opacity="0.06"/>
+
+  <g filter="url(#lifeShadow)">
+    <rect x="64" y="64" width="672" height="472" rx="24" fill="#FFFFFF" stroke="#C8DBC8" stroke-width="2"/>
+  </g>
+
+  <text x="104" y="122" fill="#1B3820" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">Trigger Diary &amp; Calm Daily Routine</text>
+  <text x="104" y="152" fill="#526652" font-family="system-ui, sans-serif" font-size="15">Spot hidden sparks behind hives and keep meals simple</text>
+
+  <!-- Left: Notebook / Trigger Diary -->
+  <g transform="translate(104, 188)">
+    <rect width="290" height="306" rx="18" fill="#F8FAF7" stroke="#C8DBC8" stroke-width="1.5"/>
+    <rect x="24" y="24" width="242" height="36" rx="8" fill="#245929"/>
+    <text x="42" y="47" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">My 7-Day Hives Log</text>
+
+    <rect x="24" y="78" width="242" height="46" rx="10" fill="#FFFFFF" stroke="#E2ECE2"/>
+    <text x="38" y="99" fill="#1B3820" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Time &amp; Food Eaten</text>
+    <text x="38" y="116" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Fresh home meal vs. packaged snack</text>
+
+    <rect x="24" y="138" width="242" height="46" rx="10" fill="#FFFFFF" stroke="#E2ECE2"/>
+    <text x="38" y="159" fill="#1B3820" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Heat, Sweat or Sun</text>
+    <text x="38" y="176" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Did welts pop up after exercise?</text>
+
+    <rect x="24" y="198" width="242" height="46" rx="10" fill="#FFFFFF" stroke="#E2ECE2"/>
+    <text x="38" y="219" fill="#1B3820" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Painkillers / New Tablets</text>
+    <text x="38" y="236" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Note any medicine taken before rash</text>
+
+    <text x="24" y="278" fill="#2E7D32" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Helps your doctor spot real triggers</text>
+  </g>
+
+  <!-- Right: Calm Habits Cards -->
+  <g transform="translate(420, 188)">
+    <!-- Fresh Meals -->
+    <rect width="276" height="92" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+    <circle cx="44" cy="46" r="20" fill="#D1FAE5"/>
+    <path d="M35 48C35 55 53 55 53 48H35Z" fill="#059669"/>
+    <circle cx="44" cy="42" r="5" fill="#10B981"/>
+    <text x="78" y="42" fill="#065F46" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Fresh Home Meals</text>
+    <text x="78" y="64" fill="#047857" font-family="system-ui, sans-serif" font-size="13">Skip artificial colors &amp; stale snacks</text>
+
+    <!-- Hydration -->
+    <rect y="107" width="276" height="92" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <circle cx="44" cy="153" r="20" fill="#DBEAFE"/>
+    <path d="M44 139C39 147 36 151 36 156C36 160.4 39.6 164 44 164C48.4 164 52 160.4 52 156C52 151 49 147 44 139Z" fill="#2563EB"/>
+    <text x="78" y="149" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Stay Cool &amp; Hydrated</text>
+    <text x="78" y="171" fill="#1D4ED8" font-family="system-ui, sans-serif" font-size="13">Plain water keeps skin cool inside</text>
+
+    <!-- Stress & Sleep -->
+    <rect y="214" width="276" height="92" rx="16" fill="#F4F8F4" stroke="#C8DBC8" stroke-width="1.5"/>
+    <circle cx="44" cy="260" r="20" fill="#DCFCE7"/>
+    <path d="M49 250C43 251 39 256 40 262C41 267 45 270 50 270C46 268 45 263 46 258C47 255 48 252 49 250Z" fill="#2E7D32"/>
+    <text x="78" y="256" fill="#1B3820" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Steady Sleep &amp; Calm</text>
+    <text x="78" y="278" fill="#526652" font-family="system-ui, sans-serif" font-size="13">Quiet breathing reduces stress flares</text>
+  </g>
+</svg>

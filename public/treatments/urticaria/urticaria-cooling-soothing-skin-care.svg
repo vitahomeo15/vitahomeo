@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <linearGradient id="coolBg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F8F5"/>
+      <stop offset="100%" stop-color="#E1F0EA"/>
+    </linearGradient>
+    <filter id="coolShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1B3820" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="24" fill="url(#coolBg)"/>
+  <circle cx="660" cy="110" r="130" fill="#0D9488" fill-opacity="0.06"/>
+  <circle cx="140" cy="490" r="140" fill="#2E7D32" fill-opacity="0.06"/>
+
+  <g filter="url(#coolShadow)">
+    <rect x="64" y="64" width="672" height="472" rx="24" fill="#FFFFFF" stroke="#CBE2D8" stroke-width="2"/>
+  </g>
+
+  <text x="104" y="122" fill="#1B3820" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">Cool Daily Habits for Itchy Hives</text>
+  <text x="104" y="152" fill="#526652" font-family="system-ui, sans-serif" font-size="15">Simple, non-scratch ways to calm warm skin flares</text>
+
+  <!-- Item 1: Cool Compress -->
+  <g transform="translate(104, 186)">
+    <rect width="276" height="142" rx="18" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.5"/>
+    <circle cx="52" cy="54" r="24" fill="#CCFBF1"/>
+    <path d="M52 38C45 48 41 53 41 59C41 65.075 45.925 70 52 70C58.075 70 63 65.075 63 59C63 53 59 48 52 38Z" fill="#0D9488"/>
+    <text x="92" y="50" fill="#134E4A" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Cool Damp Cloth</text>
+    <text x="92" y="76" fill="#335C58" font-family="system-ui, sans-serif" font-size="13">Press gently for 10 mins</text>
+    <text x="24" y="114" fill="#0F766E" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Calms burning itch without scratching</text>
+  </g>
+
+  <!-- Item 2: Plain Lotion -->
+  <g transform="translate(420, 186)">
+    <rect width="276" height="142" rx="18" fill="#F4F8F4" stroke="#C8DBC8" stroke-width="1.5"/>
+    <circle cx="52" cy="54" r="24" fill="#DCFCE7"/>
+    <rect x="44" y="42" width="16" height="24" rx="4" fill="#2E7D32"/>
+    <rect x="47" y="36" width="10" height="6" rx="2" fill="#1B5E20"/>
+    <text x="92" y="50" fill="#1B3820" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Unscented Lotion</text>
+    <text x="92" y="76" fill="#526652" font-family="system-ui, sans-serif" font-size="13">Plain, fragrance-free cream</text>
+    <text x="24" y="114" fill="#2E7D32" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Protects dry skin after a bath</text>
+  </g>
+
+  <!-- Item 3: Lukewarm Bath -->
+  <g transform="translate(104, 356)">
+    <rect width="276" height="142" rx="18" fill="#F8FAF7" stroke="#D7E6D7" stroke-width="1.5"/>
+    <circle cx="52" cy="54" r="24" fill="#E0F2FE"/>
+    <path d="M52 38V62M46 62A6 6 0 1 0 58 62" stroke="#0284C7" stroke-width="3" stroke-linecap="round"/>
+    <text x="92" y="50" fill="#1B3820" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Lukewarm Showers</text>
+    <text x="92" y="76" fill="#526652" font-family="system-ui, sans-serif" font-size="13">Skip hot steamy water</text>
+    <text x="24" y="114" fill="#0369A1" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Heat often brings fresh welts fast</text>
+  </g>
+
+  <!-- Item 4: Loose Cotton -->
+  <g transform="translate(420, 356)">
+    <rect width="276" height="142" rx="18" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5"/>
+    <circle cx="52" cy="54" r="24" fill="#FEF3C7"/>
+    <path d="M40 44L47 40H57L64 44L61 52L58 50V66H46V50L43 52L40 44Z" fill="#D97706"/>
+    <text x="92" y="50" fill="#78350F" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Soft Loose Cotton</text>
+    <text x="92" y="76" fill="#78350F" font-family="system-ui, sans-serif" font-size="13">No tight belts or rough wool</text>
+    <text x="24" y="114" fill="#B45309" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Prevents pressure hives on waist</text>
+  </g>
+</svg>

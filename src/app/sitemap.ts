@@ -29,6 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/psoriasis-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/acne-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
     { url: `${baseUrl}/vitiligo-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/urticaria-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/pcos-pcod-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/menstrual-disorders-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/fertility-support-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/menopause-support-treatment-in-homeopathy`, lastModified: RELEASE_TODAY, changeFrequency: 'weekly', priority: 0.85 },
   ]
 
   // Dedicated city location doctor routes (Programmatic Local SEO)
