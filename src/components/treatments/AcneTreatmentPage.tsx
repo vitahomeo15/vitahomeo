@@ -102,8 +102,8 @@ export function AcneTreatmentPage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/acne-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/acne-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/acne#webpage",
+        "url": "https://www.vitahomeo.com/treatments/acne",
         "name": "Acne Treatment in Homeopathy: Causes, Triggers and Daily Skin Care",
         "description": "Looking for acne treatment in homeopathy? Learn about pimple types, hormonal triggers, gentle face care, and consult verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -153,7 +153,7 @@ export function AcneTreatmentPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/acne-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/acne#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -165,7 +165,7 @@ export function AcneTreatmentPage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/acne-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/acne#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -183,7 +183,7 @@ export function AcneTreatmentPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "Acne Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/acne-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/acne"
           }
         ]
       }
@@ -539,7 +539,7 @@ export function AcneTreatmentPage() {
 
             <p className="text-base sm:text-lg text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
               Gentle oral remedies are chosen alongside clean, simple face-wash habits. If you also face dry rashes elsewhere, read our{" "}
-              <Link href="/eczema-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+              <Link href="/treatments/eczema" className="text-brand underline hover:text-brand-dark font-semibold">
                 eczema treatment page
               </Link>.
             </p>
@@ -789,7 +789,7 @@ export function AcneTreatmentPage() {
               </Link>
 
               <Link
-                href="/eczema-treatment-in-homeopathy"
+                href="/treatments/eczema"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -805,7 +805,7 @@ export function AcneTreatmentPage() {
               </Link>
 
               <Link
-                href="/psoriasis-treatment-in-homeopathy"
+                href="/treatments/psoriasis"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

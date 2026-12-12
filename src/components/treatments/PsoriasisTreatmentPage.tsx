@@ -102,8 +102,8 @@ export function PsoriasisTreatmentPage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/psoriasis#webpage",
+        "url": "https://www.vitahomeo.com/treatments/psoriasis",
         "name": "Psoriasis Treatment in Homeopathy: Symptoms, Triggers and Daily Skin Care",
         "description": "Looking for psoriasis treatment in homeopathy? Learn about thick scaly skin patches, flare triggers, safe daily soothing habits, and consult verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -153,7 +153,7 @@ export function PsoriasisTreatmentPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/psoriasis#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -165,7 +165,7 @@ export function PsoriasisTreatmentPage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/psoriasis#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -183,7 +183,7 @@ export function PsoriasisTreatmentPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "Psoriasis Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/psoriasis"
           }
         ]
       }
@@ -441,7 +441,7 @@ export function PsoriasisTreatmentPage() {
                 </p>
                 <p className="text-base text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
                   If joints feel stiff in the morning, read our{" "}
-                  <Link href="/arthritis-care-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/arthritis" className="text-brand underline hover:text-brand-dark font-semibold">
                     arthritis care guide
                   </Link>{" "}
                   and alert your doctor early.
@@ -495,7 +495,7 @@ export function PsoriasisTreatmentPage() {
                 <p>&bull; <strong>Skin Cuts &amp; Sunburns:</strong> New plaques often pop up along scratches, insect bites, or sunburns (Koebner sign).</p>
                 <p>&bull; <strong>Mental Stress &amp; Poor Sleep:</strong> Busy, anxious weeks fuel flare cycles. See our <Link href="/treatments/stress-burnout" className="text-brand underline hover:text-brand-dark">stress care guide</Link>.</p>
                 <p>&bull; <strong>Throat Infections:</strong> Strep sore throats and seasonal fevers commonly trigger sudden guttate spots.</p>
-                <p>&bull; <strong>Smoking, Alcohol &amp; Metabolic Health:</strong> Keeping <Link href="/diabetes-support" className="text-brand underline hover:text-brand-dark">blood sugar</Link> and <Link href="/hypertension" className="text-brand underline hover:text-brand-dark">blood pressure</Link> steady supports overall skin health.</p>
+                <p>&bull; <strong>Smoking, Alcohol &amp; Metabolic Health:</strong> Keeping <Link href="/treatments/diabetes-support" className="text-brand underline hover:text-brand-dark">blood sugar</Link> and <Link href="/treatments/hypertension" className="text-brand underline hover:text-brand-dark">blood pressure</Link> steady supports overall skin health.</p>
               </div>
             </div>
 
@@ -539,7 +539,7 @@ export function PsoriasisTreatmentPage() {
 
             <p className="text-base sm:text-lg text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
               Mild oral remedies are given alongside clear skin-moisturizing steps. You can also compare scaly plaques with dry skin rashes on our{" "}
-              <Link href="/eczema-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+              <Link href="/treatments/eczema" className="text-brand underline hover:text-brand-dark font-semibold">
                 eczema treatment page
               </Link>.
             </p>
@@ -773,7 +773,7 @@ export function PsoriasisTreatmentPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <Link
-                href="/eczema-treatment-in-homeopathy"
+                href="/treatments/eczema"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -789,7 +789,7 @@ export function PsoriasisTreatmentPage() {
               </Link>
 
               <Link
-                href="/arthritis-care-treatment-in-homeopathy"
+                href="/treatments/arthritis"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -837,7 +837,7 @@ export function PsoriasisTreatmentPage() {
               </Link>
 
               <Link
-                href="/diabetes-support"
+                href="/treatments/diabetes-support"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

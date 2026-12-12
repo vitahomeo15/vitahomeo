@@ -102,8 +102,8 @@ export function PcosPcodTreatmentPage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/pcos-pcod#webpage",
+        "url": "https://www.vitahomeo.com/treatments/pcos-pcod",
         "name": "PCOS / PCOD Treatment in Homeopathy: Symptoms, Hormones and Daily Care",
         "description": "Looking for PCOS / PCOD treatment in homeopathy? Learn about irregular periods, hormone balance, simple daily habits, and consult verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -153,7 +153,7 @@ export function PcosPcodTreatmentPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/pcos-pcod#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -165,7 +165,7 @@ export function PcosPcodTreatmentPage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/pcos-pcod#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -183,7 +183,7 @@ export function PcosPcodTreatmentPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "PCOS / PCOD Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/pcos-pcod"
           }
         ]
       }
@@ -395,7 +395,7 @@ export function PcosPcodTreatmentPage() {
                 </p>
                 <p className="text-base text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
                   Checking fasting sugar early helps protect against future{" "}
-                  <Link href="/diabetes-support" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/diabetes-support" className="text-brand underline hover:text-brand-dark font-semibold">
                     type 2 diabetes risk
                   </Link>.
                 </p>
@@ -450,7 +450,7 @@ export function PcosPcodTreatmentPage() {
                     thyroid guide
                   </Link>{" "}
                   and{" "}
-                  <Link href="/acne-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/acne" className="text-brand underline hover:text-brand-dark font-semibold">
                     acne care page
                   </Link>.
                 </p>
@@ -798,7 +798,7 @@ export function PcosPcodTreatmentPage() {
               </Link>
 
               <Link
-                href="/acne-treatment-in-homeopathy"
+                href="/treatments/acne"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -830,7 +830,7 @@ export function PcosPcodTreatmentPage() {
               </Link>
 
               <Link
-                href="/diabetes-support"
+                href="/treatments/diabetes-support"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

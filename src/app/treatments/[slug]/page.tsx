@@ -105,12 +105,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: "Looking for arthritis care treatment in homeopathy? Learn about joint pain types, symptoms, safe daily care, and online consultations with verified doctors at VitaHomeo.",
       keywords: "Arthritis Care Treatment in Homeopathy, homeopathy for arthritis, joint pain homeopathy, osteoarthritis support, rheumatoid arthritis care, gout homeopathic consultation, morning stiffness relief",
       alternates: {
-        canonical: "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/arthritis",
       },
       openGraph: {
         title: "Arthritis Care Treatment in Homeopathy | Symptoms, Causes & Relief | VitaHomeo",
         description: "Looking for arthritis care treatment in homeopathy? Learn about joint pain types, symptoms, safe daily care, and online consultations with verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/arthritis",
         siteName: "VitaHomeo",
         locale: "en_IN",
         type: "article",
@@ -138,12 +138,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: "Looking for eczema treatment in homeopathy? Learn about dry itchy skin symptoms, flare triggers, daily soothing habits, and consult verified doctors at VitaHomeo.",
       keywords: "Eczema Treatment in Homeopathy, homeopathy for eczema, atopic dermatitis homeopathy, dry itchy skin relief, hand eczema care, eczema triggers, non-steroidal skin support",
       alternates: {
-        canonical: "https://www.vitahomeo.com/eczema-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/eczema",
       },
       openGraph: {
         title: "Eczema Treatment in Homeopathy | Symptoms, Triggers & Relief | VitaHomeo",
         description: "Looking for eczema treatment in homeopathy? Learn about dry itchy skin symptoms, flare triggers, daily soothing habits, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/eczema-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/eczema",
         siteName: "VitaHomeo",
         locale: "en_IN",
         type: "article",
@@ -180,13 +180,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo psoriasis care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/psoriasis",
       },
       openGraph: {
         title: "Psoriasis Treatment in Homeopathy | Symptoms, Triggers & Care | VitaHomeo",
         description:
           "Looking for psoriasis treatment in homeopathy? Learn about thick scaly plaques, flare triggers, gentle skin care, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/psoriasis-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/psoriasis",
         type: "website",
         images: [
           {
@@ -222,13 +222,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo acne care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/acne-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/acne",
       },
       openGraph: {
         title: "Acne Treatment in Homeopathy | Pimples, Triggers & Care | VitaHomeo",
         description:
           "Looking for acne treatment in homeopathy? Learn about pimple types, hormonal triggers, gentle face care, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/acne-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/acne",
         type: "website",
         images: [
           {
@@ -264,13 +264,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo vitiligo care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/vitiligo",
       },
       openGraph: {
         title: "Vitiligo Treatment in Homeopathy | White Patches, Triggers & Care | VitaHomeo",
         description:
           "Looking for vitiligo treatment in homeopathy? Learn about white skin patches, autoimmune causes, sun safety, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/vitiligo",
         type: "website",
         images: [
           {
@@ -306,13 +306,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo urticaria care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/urticaria-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/urticaria",
       },
       openGraph: {
         title: "Urticaria Treatment in Homeopathy | Hives, Triggers & Relief | VitaHomeo",
         description:
           "Looking for urticaria treatment in homeopathy? Learn about itchy red hives, common flare triggers, cool daily care, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/urticaria-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/urticaria",
         type: "website",
         images: [
           {
@@ -353,13 +353,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo PCOS PCOD care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/pcos-pcod",
       },
       openGraph: {
         title: "PCOS / PCOD Treatment in Homeopathy | Periods, Hormones & Care | VitaHomeo",
         description:
           "Looking for PCOS / PCOD treatment in homeopathy? Learn about irregular periods, hormone balance, simple daily habits, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/pcos-pcod-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/pcos-pcod",
         type: "website",
         images: [
           {
@@ -398,13 +398,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo period care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/menstrual-disorders-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/menstrual-disorders",
       },
       openGraph: {
         title: "Menstrual Disorders Treatment in Homeopathy | Cramps, Cycles & Care | VitaHomeo",
         description:
           "Looking for menstrual disorders treatment in homeopathy? Learn about period cramps, heavy bleeding, late cycles, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/menstrual-disorders-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/menstrual-disorders",
         type: "website",
         images: [
           {
@@ -443,13 +443,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo fertility support",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/fertility-support",
       },
       openGraph: {
         title: "Fertility Support Treatment in Homeopathy | Ovulation, Health & Care | VitaHomeo",
         description:
           "Looking for fertility support treatment in homeopathy? Learn about ovulation health, couple evaluation, daily nutrition, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/fertility-support",
         type: "website",
         images: [
           {
@@ -488,13 +488,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         "VitaHomeo menopause care",
       ],
       alternates: {
-        canonical: "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy",
+        canonical: "https://www.vitahomeo.com/treatments/menopause",
       },
       openGraph: {
         title: "Menopause Support Treatment in Homeopathy | Hot Flashes & Care | VitaHomeo",
         description:
           "Looking for menopause support treatment in homeopathy? Learn about hot flashes, sleep changes, bone health, and consult verified doctors at VitaHomeo.",
-        url: "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy",
+        url: "https://www.vitahomeo.com/treatments/menopause",
         type: "website",
         images: [
           {

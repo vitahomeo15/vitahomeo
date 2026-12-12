@@ -102,8 +102,8 @@ export function VitiligoTreatmentPage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/vitiligo#webpage",
+        "url": "https://www.vitahomeo.com/treatments/vitiligo",
         "name": "Vitiligo Treatment in Homeopathy: Causes, Triggers and Daily Skin Care",
         "description": "Looking for vitiligo treatment in homeopathy? Learn about white skin patches, autoimmune causes, sun safety, and consult verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -153,7 +153,7 @@ export function VitiligoTreatmentPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/vitiligo#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -165,7 +165,7 @@ export function VitiligoTreatmentPage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/vitiligo#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -183,7 +183,7 @@ export function VitiligoTreatmentPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "Vitiligo Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/vitiligo-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/vitiligo"
           }
         ]
       }
@@ -542,7 +542,7 @@ export function VitiligoTreatmentPage() {
 
             <p className="text-base sm:text-lg text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
               Gentle oral remedies are chosen to calm internal flare signals alongside sun protection. You can also explore our{" "}
-              <Link href="/psoriasis-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+              <Link href="/treatments/psoriasis" className="text-brand underline hover:text-brand-dark font-semibold">
                 psoriasis treatment page
               </Link>{" "}
               for related immune skin education.
@@ -793,7 +793,7 @@ export function VitiligoTreatmentPage() {
               </Link>
 
               <Link
-                href="/psoriasis-treatment-in-homeopathy"
+                href="/treatments/psoriasis"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -809,7 +809,7 @@ export function VitiligoTreatmentPage() {
               </Link>
 
               <Link
-                href="/eczema-treatment-in-homeopathy"
+                href="/treatments/eczema"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

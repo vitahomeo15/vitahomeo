@@ -106,8 +106,8 @@ export function ArthritisCarePage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/arthritis#webpage",
+        "url": "https://www.vitahomeo.com/treatments/arthritis",
         "name": "Arthritis Care Treatment in Homeopathy: Joint Pain, Symptoms and Daily Relief",
         "description": "Learn about arthritis care treatment in homeopathy, types of joint pain, early warning signs, safe daily habits, and online consultations with verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -157,7 +157,7 @@ export function ArthritisCarePage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/arthritis#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -169,7 +169,7 @@ export function ArthritisCarePage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/arthritis#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -187,7 +187,7 @@ export function ArthritisCarePage() {
             "@type": "ListItem",
             "position": 3,
             "name": "Arthritis Care Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/arthritis-care-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/arthritis"
           }
         ]
       }
@@ -586,7 +586,7 @@ export function ArthritisCarePage() {
                 <h3 className="font-bold text-ink dark:text-white text-base font-display">3. Related Health Conditions</h3>
                 <p className="text-sm text-body-text dark:text-[#aebba8]">
                   High sugar in{" "}
-                  <Link href="/diabetes-support" className="text-brand underline hover:text-brand-dark">diabetes</Link>
+                  <Link href="/treatments/diabetes-support" className="text-brand underline hover:text-brand-dark">diabetes</Link>
                   {" "}or low hormone levels in{" "}
                   <Link href="/treatments/thyroid-disorders" className="text-brand underline hover:text-brand-dark">thyroid disorders</Link>
                   {" "}often stiffen joints and tendons.
@@ -596,7 +596,7 @@ export function ArthritisCarePage() {
                 <h3 className="font-bold text-ink dark:text-white text-base font-display">4. Long-Term Painkillers &amp; Blood Pressure</h3>
                 <p className="text-sm text-body-text dark:text-[#aebba8]">
                   Taking strong pain pills every week can strain your stomach, kidneys, and{" "}
-                  <Link href="/hypertension" className="text-brand underline hover:text-brand-dark">high blood pressure</Link>.
+                  <Link href="/treatments/hypertension" className="text-brand underline hover:text-brand-dark">high blood pressure</Link>.
                 </p>
               </div>
             </div>
@@ -916,7 +916,7 @@ export function ArthritisCarePage() {
               </Link>
 
               <Link
-                href="/diabetes-support"
+                href="/treatments/diabetes-support"
                 className="p-6 rounded-2xl bg-[#F8FAF7] dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -932,7 +932,7 @@ export function ArthritisCarePage() {
               </Link>
 
               <Link
-                href="/hypertension"
+                href="/treatments/hypertension"
                 className="p-6 rounded-2xl bg-[#F8FAF7] dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

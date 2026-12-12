@@ -102,8 +102,8 @@ export function FertilitySupportTreatmentPage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/fertility-support#webpage",
+        "url": "https://www.vitahomeo.com/treatments/fertility-support",
         "name": "Fertility Support Treatment in Homeopathy: Ovulation, Causes and Daily Care",
         "description": "Looking for fertility support treatment in homeopathy? Learn about ovulation health, couple evaluation, daily nutrition, and consult verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -153,7 +153,7 @@ export function FertilitySupportTreatmentPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/fertility-support#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -165,7 +165,7 @@ export function FertilitySupportTreatmentPage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/fertility-support#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -183,7 +183,7 @@ export function FertilitySupportTreatmentPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "Fertility Support Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/fertility-support-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/fertility-support"
           }
         ]
       }
@@ -395,7 +395,7 @@ export function FertilitySupportTreatmentPage() {
                 </p>
                 <p className="text-base text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
                   Explore related signs on our{" "}
-                  <Link href="/pcos-pcod-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/pcos-pcod" className="text-brand underline hover:text-brand-dark font-semibold">
                     PCOS / PCOD care page
                   </Link>{" "}
                   and{" "}
@@ -432,7 +432,7 @@ export function FertilitySupportTreatmentPage() {
                 </p>
                 <p className="text-base text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
                   In-person gynecology scans check structural issues clearly. Read our{" "}
-                  <Link href="/menstrual-disorders-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/menstrual-disorders" className="text-brand underline hover:text-brand-dark font-semibold">
                     menstrual disorders page
                   </Link>{" "}
                   for painful period signs.
@@ -502,7 +502,7 @@ export function FertilitySupportTreatmentPage() {
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm sm:text-base text-body-text dark:text-[#c4d4be]">
                 <p>&bull; <strong>Tobacco, Vaping &amp; Alcohol:</strong> Both nicotine and alcohol harm egg reserve quality and reduce healthy sperm shape.</p>
-                <p>&bull; <strong>Uncontrolled Blood Sugar:</strong> High insulin disrupts ovulation signals. See <Link href="/diabetes-support" className="text-brand underline hover:text-brand-dark">blood sugar care</Link>.</p>
+                <p>&bull; <strong>Uncontrolled Blood Sugar:</strong> High insulin disrupts ovulation signals. See <Link href="/treatments/diabetes-support" className="text-brand underline hover:text-brand-dark">blood sugar care</Link>.</p>
                 <p>&bull; <strong>Chronic Late-Night Sleep:</strong> Under 6 hours of broken rest shifts reproductive hormone timing. Read <Link href="/treatments/sleep-disorders" className="text-brand underline hover:text-brand-dark">sleep care</Link>.</p>
                 <p>&bull; <strong>Laptop Heat &amp; Tight Gear:</strong> Keeping hot laptops directly on the lap or tight sauna habits lowers sperm movement.</p>
               </div>
@@ -548,7 +548,7 @@ export function FertilitySupportTreatmentPage() {
 
             <p className="text-base sm:text-lg text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
               Mild constitutional remedies support daily balance alongside food timing and folate-rich meals. If cycles stay irregular from hormone shifts, compare notes on our{" "}
-              <Link href="/pcos-pcod-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+              <Link href="/treatments/pcos-pcod" className="text-brand underline hover:text-brand-dark font-semibold">
                 PCOS / PCOD treatment page
               </Link>.
             </p>
@@ -782,7 +782,7 @@ export function FertilitySupportTreatmentPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <Link
-                href="/pcos-pcod-treatment-in-homeopathy"
+                href="/treatments/pcos-pcod"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -798,7 +798,7 @@ export function FertilitySupportTreatmentPage() {
               </Link>
 
               <Link
-                href="/menstrual-disorders-treatment-in-homeopathy"
+                href="/treatments/menstrual-disorders"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -830,7 +830,7 @@ export function FertilitySupportTreatmentPage() {
               </Link>
 
               <Link
-                href="/diabetes-support"
+                href="/treatments/diabetes-support"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

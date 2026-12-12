@@ -102,8 +102,8 @@ export function MenopauseSupportTreatmentPage() {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy#webpage",
-        "url": "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy",
+        "@id": "https://www.vitahomeo.com/treatments/menopause#webpage",
+        "url": "https://www.vitahomeo.com/treatments/menopause",
         "name": "Menopause Support Treatment in Homeopathy: Hot Flashes, Sleep and Daily Care",
         "description": "Looking for menopause support treatment in homeopathy? Learn about hot flashes, sleep changes, bone health, and consult verified doctors at VitaHomeo.",
         "inLanguage": "en-IN",
@@ -153,7 +153,7 @@ export function MenopauseSupportTreatmentPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy#faq",
+        "@id": "https://www.vitahomeo.com/treatments/menopause#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -165,7 +165,7 @@ export function MenopauseSupportTreatmentPage() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy#breadcrumbs",
+        "@id": "https://www.vitahomeo.com/treatments/menopause#breadcrumbs",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -183,7 +183,7 @@ export function MenopauseSupportTreatmentPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "Menopause Support Treatment in Homeopathy",
-            "item": "https://www.vitahomeo.com/menopause-support-treatment-in-homeopathy"
+            "item": "https://www.vitahomeo.com/treatments/menopause"
           }
         ]
       }
@@ -432,7 +432,7 @@ export function MenopauseSupportTreatmentPage() {
                 </p>
                 <p className="text-base text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
                   Read practical joint tips on our{" "}
-                  <Link href="/arthritis-care-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/arthritis" className="text-brand underline hover:text-brand-dark font-semibold">
                     arthritis care guide
                   </Link>{" "}
                   and plan vitamin D checks.
@@ -451,11 +451,11 @@ export function MenopauseSupportTreatmentPage() {
                 </p>
                 <p className="text-base text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
                   Keep routine checks on{" "}
-                  <Link href="/hypertension" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/hypertension" className="text-brand underline hover:text-brand-dark font-semibold">
                     blood pressure
                   </Link>{" "}
                   and{" "}
-                  <Link href="/diabetes-support" className="text-brand underline hover:text-brand-dark font-semibold">
+                  <Link href="/treatments/diabetes-support" className="text-brand underline hover:text-brand-dark font-semibold">
                     blood sugar
                   </Link>{" "}
                   after age 45.
@@ -554,7 +554,7 @@ export function MenopauseSupportTreatmentPage() {
 
             <p className="text-base sm:text-lg text-body-text dark:text-[#c4d4be] leading-relaxed font-normal">
               Gentle non-hormonal remedies support your transition alongside calcium-rich Indian foods and simple movement. If periods are still irregular or heavy before stopping, read our{" "}
-              <Link href="/menstrual-disorders-treatment-in-homeopathy" className="text-brand underline hover:text-brand-dark font-semibold">
+              <Link href="/treatments/menstrual-disorders" className="text-brand underline hover:text-brand-dark font-semibold">
                 menstrual disorders page
               </Link>.
             </p>
@@ -788,7 +788,7 @@ export function MenopauseSupportTreatmentPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <Link
-                href="/menstrual-disorders-treatment-in-homeopathy"
+                href="/treatments/menstrual-disorders"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -836,7 +836,7 @@ export function MenopauseSupportTreatmentPage() {
               </Link>
 
               <Link
-                href="/arthritis-care-treatment-in-homeopathy"
+                href="/treatments/arthritis"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -852,7 +852,7 @@ export function MenopauseSupportTreatmentPage() {
               </Link>
 
               <Link
-                href="/hypertension"
+                href="/treatments/hypertension"
                 className="p-6 rounded-2xl bg-white dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">

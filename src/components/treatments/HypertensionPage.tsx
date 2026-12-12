@@ -639,7 +639,7 @@ export function HypertensionPage() {
                   title: "8. Other Health Conditions", 
                   desc: (
                     <>
-                      Kidney disease, metabolic syndrome, <Link href="/diabetes-support" className="text-brand underline hover:text-brand-dark">diabetes</Link>, and <Link href="/treatments/thyroid-disorders" className="text-brand underline hover:text-brand-dark">hormonal imbalances</Link> can directly elevate cardiovascular strain.
+                      Kidney disease, metabolic syndrome, <Link href="/treatments/diabetes-support" className="text-brand underline hover:text-brand-dark">diabetes</Link>, and <Link href="/treatments/thyroid-disorders" className="text-brand underline hover:text-brand-dark">hormonal imbalances</Link> can directly elevate cardiovascular strain.
                     </>
                   ) 
                 },
@@ -1027,7 +1027,7 @@ export function HypertensionPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <Link
-                href="/diabetes-support"
+                href="/treatments/diabetes-support"
                 className="p-6 rounded-2xl bg-[#F8FAF7] dark:bg-[#141e14] border border-line-custom dark:border-[#1d2a1a] shadow-xs hover:border-brand/40 transition-all group space-y-2"
               >
                 <div className="flex items-center justify-between">
@@ -1130,7 +1130,7 @@ export function HypertensionPage() {
               </span>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
                 {[
-                  { name: "Diabetes Care", href: "/diabetes-support", desc: "Metabolic Support" },
+                  { name: "Diabetes Care", href: "/treatments/diabetes-support", desc: "Metabolic Support" },
                   { name: "PCOS / PCOD", href: "/treatments/pcos-pcod", desc: "Hormonal Balance" },
                   { name: "Thyroid Disorders", href: "/treatments/thyroid-disorders", desc: "Endocrine Care" },
                   { name: "Stress & Burnout", href: "/treatments/stress-burnout", desc: "Nervous Wellness" },
