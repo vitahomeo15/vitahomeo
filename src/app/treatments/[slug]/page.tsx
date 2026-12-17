@@ -17,6 +17,9 @@ import { PcosPcodTreatmentPage } from "@/components/treatments/PcosPcodTreatment
 import { MenstrualDisordersTreatmentPage } from "@/components/treatments/MenstrualDisordersTreatmentPage";
 import { FertilitySupportTreatmentPage } from "@/components/treatments/FertilitySupportTreatmentPage";
 import { MenopauseSupportTreatmentPage } from "@/components/treatments/MenopauseSupportTreatmentPage";
+import { IbsTreatmentPage } from "@/components/treatments/IbsTreatmentPage";
+import { AcidityGerdTreatmentPage } from "@/components/treatments/AcidityGerdTreatmentPage";
+import { UlcerativeColitisTreatmentPage } from "@/components/treatments/UlcerativeColitisTreatmentPage";
 import { RandomTreatmentDoctors } from "@/components/treatments/RandomTreatmentDoctors";
 import { 
   Check, 
@@ -515,6 +518,123 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  if (slug === "ibs") {
+    return {
+      title: "IBS (Irritable Bowel Syndrome) Treatment in Homeopathy | VitaHomeo",
+      description:
+        "Looking for IBS (Irritable Bowel Syndrome) treatment in homeopathy? Learn about cramps, bloating, triggers, gentle diet habits, and consult doctors at VitaHomeo.",
+      keywords: [
+        "IBS (Irritable Bowel Syndrome) Treatment in Homeopathy",
+        "IBS treatment in homeopathy",
+        "irritable bowel syndrome homeopathy",
+        "homeopathy for bloating and cramps",
+        "IBS-D homeopathic care",
+        "IBS-C homeopathy",
+        "VitaHomeo IBS care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/ibs",
+      },
+      openGraph: {
+        title: "IBS (Irritable Bowel Syndrome) Treatment in Homeopathy | VitaHomeo",
+        description:
+          "Looking for IBS (Irritable Bowel Syndrome) treatment in homeopathy? Learn about cramps, bloating, triggers, gentle diet habits, and consult doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/treatments/ibs",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/ibs/ibs-treatment-homeopathy-consultation.jpg",
+            width: 1200,
+            height: 675,
+            alt: "IBS treatment in homeopathy consultation at home with VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "IBS (Irritable Bowel Syndrome) Treatment in Homeopathy | VitaHomeo",
+        description:
+          "Looking for IBS (Irritable Bowel Syndrome) treatment in homeopathy? Learn about cramps, bloating, triggers, gentle diet habits, and consult doctors at VitaHomeo.",
+        images: ["/treatments/ibs/ibs-treatment-homeopathy-consultation.jpg"],
+      },
+    };
+  }
+
+  if (slug === "acidity-gerd") {
+    return {
+      title: "Acidity & GERD Treatment in Homeopathy | Heartburn & Care | VitaHomeo",
+      description:
+        "Looking for Acidity & GERD treatment in homeopathy? Learn about chest burn, acid reflux triggers, posture habits, and consult verified doctors at VitaHomeo.",
+      keywords: [
+        "Acidity & GERD Treatment in Homeopathy",
+        "acidity treatment in homeopathy",
+        "GERD homeopathic care",
+        "heartburn natural relief",
+        "acid reflux homeopathy",
+        "chronic acidity consultation",
+        "VitaHomeo acidity care",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/acidity-gerd",
+      },
+      openGraph: {
+        title: "Acidity & GERD Treatment in Homeopathy | Heartburn & Care | VitaHomeo",
+        description:
+          "Looking for Acidity & GERD treatment in homeopathy? Learn about chest burn, acid reflux triggers, posture habits, and consult verified doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/treatments/acidity-gerd",
+        type: "website",
+        images: [
+          {
+            url: "/treatments/acidity-gerd/acidity-gerd-treatment-homeopathy-consultation.svg",
+            width: 1024,
+            height: 576,
+            alt: "Acidity and GERD treatment in homeopathy consultation overview at VitaHomeo",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Acidity & GERD Treatment in Homeopathy | Heartburn & Care | VitaHomeo",
+        description:
+          "Looking for Acidity & GERD treatment in homeopathy? Learn about chest burn, acid reflux triggers, posture habits, and consult verified doctors at VitaHomeo.",
+        images: ["/treatments/acidity-gerd/acidity-gerd-treatment-homeopathy-consultation.svg"],
+      },
+    };
+  }
+
+  if (slug === "ulcerative-colitis") {
+    return {
+      title: "Ulcerative Colitis Support Treatment in Homeopathy | Care & Diet | VitaHomeo",
+      description:
+        "Looking for Ulcerative Colitis support treatment in homeopathy? Learn safe flare habits, diet stages, lab monitoring, and consult verified VitaHomeo doctors.",
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/ulcerative-colitis",
+      },
+      openGraph: {
+        title: "Ulcerative Colitis Support Treatment in Homeopathy | Care & Diet | VitaHomeo",
+        description:
+          "Looking for Ulcerative Colitis support treatment in homeopathy? Learn safe flare habits, diet stages, lab monitoring, and consult verified VitaHomeo doctors.",
+        url: "https://www.vitahomeo.com/treatments/ulcerative-colitis",
+        type: "article",
+        images: [
+          {
+            url: "/treatments/ulcerative-colitis/ulcerative-colitis-support-treatment-homeopathy.svg",
+            width: 1024,
+            height: 576,
+            alt: "Ulcerative Colitis Support Treatment in Homeopathy overview diagram",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Ulcerative Colitis Support Treatment in Homeopathy | Care & Diet | VitaHomeo",
+        description:
+          "Looking for Ulcerative Colitis support treatment in homeopathy? Learn safe flare habits, diet stages, lab monitoring, and consult verified VitaHomeo doctors.",
+        images: ["/treatments/ulcerative-colitis/ulcerative-colitis-support-treatment-homeopathy.svg"],
+      },
+    };
+  }
+
   const condition = treatmentsData[slug];
   const title = condition ? `${condition.title} Homeopathy Treatment | VitaHomeo` : "Homeopathy Treatment | VitaHomeo";
   const description = condition 
@@ -610,6 +730,21 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
     slug === "menopause-support-treatment-in-homeopathy"
   ) {
     return <MenopauseSupportTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for IBS Treatment (keeping existing /treatments/ibs URL)
+  if (slug === "ibs") {
+    return <IbsTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Acidity & GERD Treatment (keeping existing /treatments/acidity-gerd URL)
+  if (slug === "acidity-gerd") {
+    return <AcidityGerdTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Ulcerative Colitis Support Treatment (keeping existing /treatments/ulcerative-colitis URL)
+  if (slug === "ulcerative-colitis") {
+    return <UlcerativeColitisTreatmentPage />;
   }
 
   // Retrieve condition info from data helper. If slug isn't matched, provide fallback

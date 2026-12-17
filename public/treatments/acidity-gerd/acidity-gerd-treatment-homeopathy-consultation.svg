@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" width="1024" height="576" fill="none">
+  <defs>
+    <linearGradient id="gerdHeroBg" x1="0" y1="0" x2="1024" y2="576" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F9F4"/>
+      <stop offset="100%" stop-color="#E7F0E3"/>
+    </linearGradient>
+    <filter id="gerdHeroShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1B3820" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="576" rx="28" fill="url(#gerdHeroBg)"/>
+  <circle cx="150" cy="110" r="140" fill="#2E7D32" fill-opacity="0.05"/>
+  <circle cx="880" cy="480" r="160" fill="#2E7D32" fill-opacity="0.06"/>
+
+  <g filter="url(#gerdHeroShadow)">
+    <rect x="72" y="56" width="880" height="464" rx="26" fill="#FFFFFF" stroke="#C8DBC8" stroke-width="2"/>
+  </g>
+
+  <text x="116" y="114" fill="#1B3820" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">Understanding Acid Reflux &amp; Valve Care</text>
+  <text x="116" y="146" fill="#526652" font-family="system-ui, sans-serif" font-size="16">How stomach acid moves upward and calm steps to protect throat comfort</text>
+
+  <!-- Left Panel: Esophageal Valve Diagram -->
+  <g transform="translate(116, 180)">
+    <rect width="380" height="296" rx="18" fill="#F8FAF7" stroke="#C8DBC8" stroke-width="1.5"/>
+    <rect x="24" y="22" width="332" height="36" rx="9" fill="#245929"/>
+    <text x="42" y="45" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">How Reflux Happens</text>
+
+    <rect x="24" y="76" width="332" height="60" rx="12" fill="#FFFFFF" stroke="#E2ECE2"/>
+    <circle cx="52" cy="106" r="14" fill="#DCFCE7"/>
+    <text x="47" y="111" fill="#166534" font-family="system-ui, sans-serif" font-size="13" font-weight="800">1</text>
+    <text x="78" y="100" fill="#1B3820" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Food Enters Stomach</text>
+    <text x="78" y="120" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Lower valve opens briefly, then closes tight</text>
+
+    <rect x="24" y="148" width="332" height="60" rx="12" fill="#FFF7ED" stroke="#FED7AA"/>
+    <circle cx="52" cy="178" r="14" fill="#FFEDD5"/>
+    <text x="47" y="183" fill="#9A3412" font-family="system-ui, sans-serif" font-size="13" font-weight="800">2</text>
+    <text x="78" y="172" fill="#9A3412" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Valve Relaxes Early</text>
+    <text x="78" y="192" fill="#C2410C" font-family="system-ui, sans-serif" font-size="12">Late heavy meals push pressure upward</text>
+
+    <rect x="24" y="220" width="332" height="58" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+    <circle cx="52" cy="249" r="14" fill="#FEE2E2"/>
+    <text x="47" y="254" fill="#991B1B" font-family="system-ui, sans-serif" font-size="13" font-weight="800">3</text>
+    <text x="78" y="243" fill="#991B1B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Heartburn &amp; Sour Burps</text>
+    <text x="78" y="263" fill="#B91C1C" font-family="system-ui, sans-serif" font-size="12">Stomach acid irritates the food pipe lining</text>
+  </g>
+
+  <!-- Right Panel: Consultation Focus -->
+  <g transform="translate(524, 180)">
+    <rect width="384" height="296" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+    <rect x="24" y="22" width="336" height="36" rx="9" fill="#047857"/>
+    <text x="42" y="45" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">VitaHomeo Case Review Focus</text>
+
+    <rect x="24" y="76" width="336" height="46" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+    <text x="40" y="104" fill="#065F46" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Chest Burn Timing &amp; Food Triggers</text>
+
+    <rect x="24" y="134" width="336" height="46" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+    <text x="40" y="162" fill="#065F46" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Night Cough, Throat Tickle &amp; Posture</text>
+
+    <rect x="24" y="192" width="336" height="46" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+    <text x="40" y="220" fill="#065F46" font-family="system-ui, sans-serif" font-size="14" font-weight="700">PPI Tablet History &amp; Safe Tapering Rules</text>
+
+    <text x="24" y="272" fill="#065F46" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Unhurried online guidance from verified doctors</text>
+  </g>
+</svg>
