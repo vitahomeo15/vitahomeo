@@ -12,6 +12,8 @@ import DoctorProfileInsiyaBohra from "@/components/DoctorProfileInsiyaBohra";
 import DoctorProfileNamrataButani from "@/components/DoctorProfileNamrataButani";
 import DoctorProfileMahendraSingh from "@/components/DoctorProfileMahendraSingh";
 import DoctorProfilePreetiVerma from "@/components/DoctorProfilePreetiVerma";
+import DoctorProfileAnuskaGhosh from "@/components/DoctorProfileAnuskaGhosh";
+import DoctorProfileShabanaGV from "@/components/DoctorProfileShabanaGV";
 import { getDoctorBySlug, getDoctors } from "@/lib/doctors";
 
 interface RouteParams {
@@ -195,6 +197,10 @@ export default async function DoctorProfilePage({ params }: RouteParams) {
             <DoctorProfileMahendraSingh doctor={normalizedDoctor} />
           ) : doc.slug === "dr-preeti-verma" ? (
             <DoctorProfilePreetiVerma doctor={normalizedDoctor} />
+          ) : doc.slug === "dr-anuska-ghosh" ? (
+            <DoctorProfileAnuskaGhosh doctor={normalizedDoctor} />
+          ) : doc.slug === "dr-shabana-gv" ? (
+            <DoctorProfileShabanaGV doctor={normalizedDoctor} />
           ) : (
             <DoctorProfileClient doctor={normalizedDoctor} />
           )}
