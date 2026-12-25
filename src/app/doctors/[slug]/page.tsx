@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
 
   return {
     title: `${doctorName} | ${classification} in ${practiceLoc} — VitaHomeo`,
-    description: `Consult ${doctorName} (${doc.degree}). ${classification} registered with ${doc.registration_authority}. Available for 30–40 min private online video consultations across India. Fee: ₹999.`,
+    description: `Consult ${doctorName} (${doc.degree}). ${classification} registered with ${doc.registration_authority}. Available for 30–40 min private online video consultations across India. Fee: ₹499.`,
     alternates: {
       canonical: `https://www.vitahomeo.com/doctors/${resolvedParams.slug}`,
     },
@@ -92,7 +92,7 @@ export default async function DoctorProfilePage({ params }: RouteParams) {
     practitionerClassification: doc.practitionerClassification || "Verified Practitioner",
     specialty: doc.specialty,
     bio: doc.bio,
-    fee: doc.fee || "999",
+    fee: doc.fee || "499",
     timing: doc.timing,
     days: doc.days,
     image: doc.image,
@@ -137,7 +137,7 @@ export default async function DoctorProfilePage({ params }: RouteParams) {
           "identifier": `Reg. No. ${doc.registration_number} (${doc.registration_authority})`
         } : {}),
         "knowsLanguage": normalizedDoctor.languages,
-        "priceRange": "₹999",
+        "priceRange": "₹499",
       },
       {
         "@type": "BreadcrumbList",

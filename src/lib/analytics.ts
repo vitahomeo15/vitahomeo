@@ -74,9 +74,9 @@ export function trackWhatsAppClick(params: WhatsAppClickParams) {
     doctor_name: params.doctorName || "Any Doctor",
     doctor_slug: params.doctorSlug || "general",
     condition: params.condition || "general",
-    fee: params.fee || "999",
+    fee: params.fee || "499",
     currency: "INR",
-    value: 999,
+    value: 499,
   };
 
   // Google Analytics 4 Event
@@ -85,7 +85,7 @@ export function trackWhatsAppClick(params: WhatsAppClickParams) {
     // Also dispatch as standard conversion lead trigger
     window.gtag("event", "conversion", {
       send_to: "AW-CONVERSION_ID/LABEL", // Fallback ready for Google Ads
-      value: 999,
+      value: 499,
       currency: "INR",
     });
   }
@@ -96,7 +96,7 @@ export function trackWhatsAppClick(params: WhatsAppClickParams) {
     window.fbq("track", "Contact", {
       content_name: params.condition || params.doctorName || "WhatsApp Consultation",
       currency: "INR",
-      value: 999,
+      value: 499,
     });
   }
 
@@ -122,7 +122,7 @@ export function trackConsultationLead(params: LeadSubmitParams) {
     doctor_slug: params.doctorSlug,
     condition: params.condition,
     consultation_type: params.consultationType || "Online Video",
-    value: 999,
+    value: 499,
     currency: "INR",
   };
 
@@ -134,7 +134,7 @@ export function trackConsultationLead(params: LeadSubmitParams) {
     window.fbq("track", "Lead", {
       content_name: params.doctorName || "Doctor Consultation Request",
       currency: "INR",
-      value: 999,
+      value: 499,
     });
   }
 

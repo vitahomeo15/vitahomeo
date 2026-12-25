@@ -166,7 +166,7 @@ export default async function Home() {
     },
     { 
       q: "How much does a consultation cost?", 
-      a: "Consultation fees are set directly by each individual doctor and shown clearly on their profile page before you book. Most doctors on VitaHomeo charge 999 rupees for a comprehensive consultation. There are zero hidden booking charges or platform fees." 
+      a: "Consultation fees are set directly by each individual doctor and shown clearly on their profile page before you book. Most doctors on VitaHomeo charge 499 rupees for a comprehensive consultation. There are zero hidden booking charges or platform fees." 
     },
     { 
       q: "Are homeopathic medicines safe for children and pregnant women?", 
@@ -211,7 +211,7 @@ export default async function Home() {
         "logo": "https://www.vitahomeo.com/logo-vitahomeo.png",
         "telephone": "+91-77659-91145",
         "medicalSpecialty": "Homeopathic Medicine",
-        "priceRange": "₹999",
+        "priceRange": "₹499",
         "description": "Online telemedicine platform connecting patients across India with state council verified homeopathic and electro-homeopathic doctors for constitutional care and digital prescriptions.",
         "areaServed": "India",
         "availableService": {
@@ -684,7 +684,7 @@ export default async function Home() {
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="text-muted-text">Consultation Fee:</span>
-                        <span className="font-bold text-brand text-sm">₹{doc.fee || "999"}</span>
+                        <span className="font-bold text-brand text-sm">₹{doc.fee || "499"}</span>
                       </div>
                     </div>
                   </div>

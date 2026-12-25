@@ -198,8 +198,8 @@ export default function DoctorProfileArunKumar({ doctor }: DoctorProfileArunKuma
       a: "After you select your preferred date and slot, our care team confirms your booking on WhatsApp. At your scheduled consultation time, you receive a secure video consultation link (WhatsApp Video or Google Meet) to speak directly with Dr. Arun Kumar in a private, unhurried 30-40 minute session."
     },
     {
-      q: "What is included in the ₹999 consultation fee?",
-      a: "The ₹999 fee includes a comprehensive 1-on-1 constitutional case-taking consultation, personalized lifestyle and dietary guidance, and follow-up support for 7 days regarding your prescribed plan."
+      q: "What is included in the ₹499 consultation fee?",
+      a: "The ₹499 fee includes a comprehensive 1-on-1 constitutional case-taking consultation, personalized lifestyle and dietary guidance, and follow-up support for 7 days regarding your prescribed plan."
     },
     {
       q: "How will I receive the prescribed homeopathic medicines?",
@@ -850,7 +850,7 @@ export default function DoctorProfileArunKumar({ doctor }: DoctorProfileArunKuma
               </div>
               <div className="flex items-center text-brand font-black text-2xl">
                 <IndianRupee className="w-5 h-5 shrink-0" />
-                <span>{doctor.fee || "999"}</span>
+                <span>{doctor.fee || "499"}</span>
               </div>
             </div>
 
@@ -950,7 +950,7 @@ export default function DoctorProfileArunKumar({ doctor }: DoctorProfileArunKuma
                 href={whatsappBookingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackWhatsAppClick({ source: "doctor_profile_sidebar", doctorName: doctor.name, doctorSlug: "dr-arun-kumar", fee: doctor.fee || "999" })}
+                onClick={() => trackWhatsAppClick({ source: "doctor_profile_sidebar", doctorName: doctor.name, doctorSlug: "dr-arun-kumar", fee: doctor.fee || "499" })}
                 className="w-full h-12 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-bold text-xs md:text-sm rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -990,7 +990,7 @@ export default function DoctorProfileArunKumar({ doctor }: DoctorProfileArunKuma
           </span>
           <div className="flex items-center text-brand font-black text-lg leading-tight">
             <IndianRupee className="w-4 h-4" />
-            <span>{doctor.fee || "999"}</span>
+            <span>{doctor.fee || "499"}</span>
           </div>
         </div>
 
@@ -998,7 +998,7 @@ export default function DoctorProfileArunKumar({ doctor }: DoctorProfileArunKuma
           href={whatsappBookingUrl}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => trackWhatsAppClick({ source: "doctor_profile_mobile_sticky", doctorName: doctor.name, doctorSlug: "dr-arun-kumar", fee: doctor.fee || "999" })}
+          onClick={() => trackWhatsAppClick({ source: "doctor_profile_mobile_sticky", doctorName: doctor.name, doctorSlug: "dr-arun-kumar", fee: doctor.fee || "499" })}
           className="px-5 py-2.5 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-bold text-xs rounded-xl shadow-md flex items-center gap-2"
         >
           <MessageCircle className="w-4 h-4" />

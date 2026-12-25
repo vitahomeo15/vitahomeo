@@ -98,7 +98,7 @@ export function Navbar() {
               href={`https://wa.me/917765991145?text=${encodeURIComponent("Hi VitaHomeo! I'd like to book a consultation. Could you please help me?")}`}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackWhatsAppClick({ source: "navbar_desktop", fee: "999" })}
+              onClick={() => trackWhatsAppClick({ source: "navbar_desktop", fee: "499" })}
               className="hidden md:inline-flex items-center justify-center h-10 px-5 rounded-button text-sm font-semibold text-white bg-brand hover:bg-brand-hover shadow-button-premium active:scale-[0.98] transition-all gap-1.5"
             >
               <MessageCircle className="w-4 h-4" />
@@ -157,7 +157,7 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
-                  trackWhatsAppClick({ source: "navbar_mobile", fee: "999" });
+                  trackWhatsAppClick({ source: "navbar_mobile", fee: "499" });
                   setMenuOpen(false);
                 }}
                 className="w-full flex items-center justify-center h-11 rounded-button font-semibold text-white bg-brand hover:bg-brand-hover shadow-button-premium gap-1.5"

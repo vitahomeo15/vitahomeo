@@ -46,7 +46,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee for Andhra Pradesh patients?",
-        a: "Consultation fees are standardized at ₹999 for a comprehensive 30–40 minute constitutional video session covering detailed case taking and clinical review."
+        a: "Consultation fees are standardized at ₹499 for a comprehensive 30–40 minute constitutional video session covering detailed case taking and clinical review."
       }
     ]
   },
@@ -75,7 +75,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee for Vijayawada residents?",
-        a: "Consultation fees are fixed at ₹999 for a comprehensive 30–40 minute constitutional video evaluation with no extra clinic booking charges."
+        a: "Consultation fees are fixed at ₹499 for a comprehensive 30–40 minute constitutional video evaluation with no extra clinic booking charges."
       }
     ]
   },
@@ -100,7 +100,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee for Telangana patients?",
-        a: "The fee is standardized at ₹999 for an unhurried 30–40 minute video session, which includes authorized digital prescription delivery."
+        a: "The fee is standardized at ₹499 for an unhurried 30–40 minute video session, which includes authorized digital prescription delivery."
       }
     ]
   },
@@ -129,7 +129,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the fee for Hyderabad consultations?",
-        a: "Consultations are standardized at ₹999 for a full 30–40 minute private video evaluation."
+        a: "Consultations are standardized at ₹499 for a full 30–40 minute private video evaluation."
       }
     ]
   },
@@ -157,7 +157,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Bihar?",
-        a: "The consultation fee is transparently standardized at ₹999 across all verified practitioners on the platform."
+        a: "The consultation fee is transparently standardized at ₹499 across all verified practitioners on the platform."
       }
     ]
   },
@@ -186,7 +186,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Patna?",
-        a: "The fee is standardized at ₹999 for a thorough 30–40 minute constitutional video session."
+        a: "The fee is standardized at ₹499 for a thorough 30–40 minute constitutional video session."
       }
     ]
   },
@@ -215,7 +215,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the fee for Hajipur residents?",
-        a: "The consultation is fixed at ₹999 for a comprehensive 30–40 minute case evaluation."
+        a: "The consultation is fixed at ₹499 for a comprehensive 30–40 minute case evaluation."
       }
     ]
   },
@@ -240,7 +240,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation charge for Jharkhand patients?",
-        a: "The fee is fixed at ₹999 for a complete 30–40 minute constitutional video appointment."
+        a: "The fee is fixed at ₹499 for a complete 30–40 minute constitutional video appointment."
       }
     ]
   },
@@ -265,7 +265,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in West Bengal?",
-        a: "The consultation fee is standardized at ₹999 for a comprehensive 30–40 minute session."
+        a: "The consultation fee is standardized at ₹499 for a comprehensive 30–40 minute session."
       }
     ]
   },
@@ -290,7 +290,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the fee for Kolkata patients?",
-        a: "Consultation fees are standardized at ₹999 for an in-depth 30–40 minute constitutional video session."
+        a: "Consultation fees are standardized at ₹499 for an in-depth 30–40 minute constitutional video session."
       }
     ]
   },
@@ -315,7 +315,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee for Odisha patients?",
-        a: "Consultations are standardized at ₹999 for an unhurried 30–40 minute evaluation."
+        a: "Consultations are standardized at ₹499 for an unhurried 30–40 minute evaluation."
       }
     ]
   },
@@ -343,7 +343,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee for Delhi NCR?",
-        a: "Consultations are standardized at ₹999 for a full 30–40 minute constitutional evaluation."
+        a: "Consultations are standardized at ₹499 for a full 30–40 minute constitutional evaluation."
       }
     ]
   },
@@ -372,7 +372,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the fee for Delhi patients?",
-        a: "The fee is standardized at ₹999 for a comprehensive 30–40 minute constitutional video evaluation."
+        a: "The fee is standardized at ₹499 for a comprehensive 30–40 minute constitutional video evaluation."
       }
     ]
   },
@@ -393,7 +393,7 @@ export const locationsData: Record<string, LocationInfo> = {
     faqs: [
       {
         q: "What is the fee for an online consultation in Haryana?",
-        a: "The fee is standardized at ₹999 for a thorough 30–40 minute video session with an authorized digital prescription."
+        a: "The fee is standardized at ₹499 for a thorough 30–40 minute video session with an authorized digital prescription."
       }
     ]
   },
@@ -418,7 +418,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the fee for Punjab patients?",
-        a: "Consultation fees are standardized at ₹999 across all verified practitioners."
+        a: "Consultation fees are standardized at ₹499 across all verified practitioners."
       }
     ]
   },
@@ -443,7 +443,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Himachal Pradesh?",
-        a: "The consultation fee is fixed at ₹999 for an unhurried 30–40 minute constitutional video session."
+        a: "The consultation fee is fixed at ₹499 for an unhurried 30–40 minute constitutional video session."
       }
     ]
   },
@@ -468,7 +468,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Uttarakhand?",
-        a: "Consultation is standardized at ₹999 for a detailed 30–40 minute evaluation."
+        a: "Consultation is standardized at ₹499 for a detailed 30–40 minute evaluation."
       }
     ]
   },
@@ -493,7 +493,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation charge across Uttar Pradesh?",
-        a: "The consultation fee is standardized at ₹999 for all cities in Uttar Pradesh."
+        a: "The consultation fee is standardized at ₹499 for all cities in Uttar Pradesh."
       }
     ]
   },
@@ -518,7 +518,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Lucknow?",
-        a: "The fee is fixed at ₹999 for a comprehensive 30–40 minute constitutional evaluation."
+        a: "The fee is fixed at ₹499 for a comprehensive 30–40 minute constitutional evaluation."
       }
     ]
   },
@@ -546,7 +546,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Maharashtra?",
-        a: "Consultations are standardized at ₹999 for a full 30–40 minute constitutional video session."
+        a: "Consultations are standardized at ₹499 for a full 30–40 minute constitutional video session."
       }
     ]
   },
@@ -571,7 +571,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Mumbai?",
-        a: "Consultation is standardized at ₹999 for a detailed 30–40 minute session."
+        a: "Consultation is standardized at ₹499 for a detailed 30–40 minute session."
       }
     ]
   },
@@ -592,7 +592,7 @@ export const locationsData: Record<string, LocationInfo> = {
     faqs: [
       {
         q: "What is the consultation fee in Pune?",
-        a: "Standardized at ₹999 for a full 30–40 minute private video evaluation."
+        a: "Standardized at ₹499 for a full 30–40 minute private video evaluation."
       },
       {
         q: "Can I consult in Hindi or English?",
@@ -621,7 +621,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Gujarat?",
-        a: "The fee is standardized at ₹999 for an in-depth 30–40 minute constitutional video evaluation."
+        a: "The fee is standardized at ₹499 for an in-depth 30–40 minute constitutional video evaluation."
       }
     ]
   },
@@ -646,7 +646,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee for Rajasthan patients?",
-        a: "The consultation fee is standardized at ₹999 for a thorough 30–40 minute evaluation."
+        a: "The consultation fee is standardized at ₹499 for a thorough 30–40 minute evaluation."
       }
     ]
   },
@@ -671,7 +671,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Goa?",
-        a: "The consultation fee is standardized at ₹999 for a comprehensive 30–40 minute video session."
+        a: "The consultation fee is standardized at ₹499 for a comprehensive 30–40 minute video session."
       }
     ]
   },
@@ -699,7 +699,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Karnataka?",
-        a: "Consultations are standardized at ₹999 for an in-depth 30–40 minute constitutional video session."
+        a: "Consultations are standardized at ₹499 for an in-depth 30–40 minute constitutional video session."
       }
     ]
   },
@@ -728,7 +728,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the fee for Bengaluru consultations?",
-        a: "The fee is fixed at ₹999 for a full 30–40 minute private video evaluation."
+        a: "The fee is fixed at ₹499 for a full 30–40 minute private video evaluation."
       }
     ]
   },
@@ -753,7 +753,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Tamil Nadu?",
-        a: "The consultation fee is standardized at ₹999 for a thorough 30–40 minute video session."
+        a: "The consultation fee is standardized at ₹499 for a thorough 30–40 minute video session."
       }
     ]
   },
@@ -778,7 +778,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Kerala?",
-        a: "Consultation fees are standardized at ₹999 for a comprehensive 30–40 minute constitutional video evaluation."
+        a: "Consultation fees are standardized at ₹499 for a comprehensive 30–40 minute constitutional video evaluation."
       }
     ]
   },
@@ -806,7 +806,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Madhya Pradesh?",
-        a: "Consultation is standardized at ₹999 for an in-depth 30–40 minute session."
+        a: "Consultation is standardized at ₹499 for an in-depth 30–40 minute session."
       }
     ]
   },
@@ -831,7 +831,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Chhattisgarh?",
-        a: "The fee is standardized at ₹999 for a full 30–40 minute constitutional evaluation."
+        a: "The fee is standardized at ₹499 for a full 30–40 minute constitutional evaluation."
       }
     ]
   },
@@ -859,7 +859,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Assam?",
-        a: "The consultation fee is standardized at ₹999 for a full 30–40 minute video session."
+        a: "The consultation fee is standardized at ₹499 for a full 30–40 minute video session."
       }
     ]
   },
@@ -879,7 +879,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Arunachal Pradesh?",
-        a: "The fee is standardized at ₹999 for a comprehensive 30–40 minute constitutional video evaluation."
+        a: "The fee is standardized at ₹499 for a comprehensive 30–40 minute constitutional video evaluation."
       }
     ]
   },
@@ -899,7 +899,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Manipur?",
-        a: "Standardized at ₹999 for a thorough 30–40 minute constitutional video evaluation."
+        a: "Standardized at ₹499 for a thorough 30–40 minute constitutional video evaluation."
       }
     ]
   },
@@ -919,7 +919,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Meghalaya?",
-        a: "The fee is standardized at ₹999 for a detailed 30–40 minute case evaluation."
+        a: "The fee is standardized at ₹499 for a detailed 30–40 minute case evaluation."
       }
     ]
   },
@@ -939,7 +939,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Mizoram?",
-        a: "The consultation fee is standardized at ₹999 for a thorough 30–40 minute evaluation."
+        a: "The consultation fee is standardized at ₹499 for a thorough 30–40 minute evaluation."
       }
     ]
   },
@@ -959,7 +959,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Nagaland?",
-        a: "Consultation fees are standardized at ₹999 for a comprehensive 30–40 minute session."
+        a: "Consultation fees are standardized at ₹499 for a comprehensive 30–40 minute session."
       }
     ]
   },
@@ -979,7 +979,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Sikkim?",
-        a: "The fee is standardized at ₹999 for an unhurried 30–40 minute constitutional video session."
+        a: "The fee is standardized at ₹499 for an unhurried 30–40 minute constitutional video session."
       }
     ]
   },
@@ -999,7 +999,7 @@ export const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "What is the consultation fee in Tripura?",
-        a: "The consultation fee is standardized at ₹999 for a comprehensive 30–40 minute constitutional video evaluation."
+        a: "The consultation fee is standardized at ₹499 for a comprehensive 30–40 minute constitutional video evaluation."
       }
     ]
   }

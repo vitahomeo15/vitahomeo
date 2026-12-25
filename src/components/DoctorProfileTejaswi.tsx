@@ -199,8 +199,8 @@ export default function DoctorProfileTejaswi({ doctor }: DoctorProfileTejaswiPro
       a: "After you choose your preferred date and slot, our care team confirms your booking on WhatsApp. At your consultation time, you receive a direct link for a secure 30-40 minute video or audio session with Dr. Tejaswi for comprehensive case analysis and dietary assessment."
     },
     {
-      q: "What is included in the ₹999 consultation fee?",
-      a: "The ₹999 fee includes a 1-on-1 constitutional consultation, detailed medical history review, personalized clinical nutrition and diet advice, and follow-up guidance for 7 days."
+      q: "What is included in the ₹499 consultation fee?",
+      a: "The ₹499 fee includes a 1-on-1 constitutional consultation, detailed medical history review, personalized clinical nutrition and diet advice, and follow-up guidance for 7 days."
     },
     {
       q: "Can Dr. Tejaswi advise on clinical nutrition alongside homeopathy?",
@@ -899,7 +899,7 @@ export default function DoctorProfileTejaswi({ doctor }: DoctorProfileTejaswiPro
               </div>
               <div className="flex items-center text-brand font-black text-2xl">
                 <IndianRupee className="w-5 h-5 shrink-0" />
-                <span>{doctor.fee || "999"}</span>
+                <span>{doctor.fee || "499"}</span>
               </div>
             </div>
 
@@ -1052,7 +1052,7 @@ export default function DoctorProfileTejaswi({ doctor }: DoctorProfileTejaswiPro
                 href={whatsappBookingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackWhatsAppClick({ source: "doctor_profile_sidebar", doctorName: doctor.name, doctorSlug: "dr-rachamsetty-tejaswi", fee: doctor.fee || "999" })}
+                onClick={() => trackWhatsAppClick({ source: "doctor_profile_sidebar", doctorName: doctor.name, doctorSlug: "dr-rachamsetty-tejaswi", fee: doctor.fee || "499" })}
                 className="w-full h-12 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-bold text-xs md:text-sm rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -1089,7 +1089,7 @@ export default function DoctorProfileTejaswi({ doctor }: DoctorProfileTejaswiPro
           </span>
           <div className="flex items-center text-brand font-black text-lg leading-tight">
             <IndianRupee className="w-4 h-4" />
-            <span>{doctor.fee || "999"}</span>
+            <span>{doctor.fee || "499"}</span>
           </div>
         </div>
 
@@ -1097,7 +1097,7 @@ export default function DoctorProfileTejaswi({ doctor }: DoctorProfileTejaswiPro
           href={whatsappBookingUrl}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => trackWhatsAppClick({ source: "doctor_profile_mobile_sticky", doctorName: doctor.name, doctorSlug: "dr-rachamsetty-tejaswi", fee: doctor.fee || "999" })}
+          onClick={() => trackWhatsAppClick({ source: "doctor_profile_mobile_sticky", doctorName: doctor.name, doctorSlug: "dr-rachamsetty-tejaswi", fee: doctor.fee || "499" })}
           className="px-5 py-2.5 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-bold text-xs rounded-xl shadow-md flex items-center gap-2"
         >
           <MessageCircle className="w-4 h-4" />

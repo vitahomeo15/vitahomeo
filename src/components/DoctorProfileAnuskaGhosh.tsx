@@ -649,7 +649,7 @@ export default function DoctorProfileAnuskaGhosh({ doctor }: DoctorProfileAnuska
               <div>
                 <span className="text-[10px] uppercase font-bold text-muted-text dark:text-[#71806c] tracking-wider block">Consultation Fee</span>
                 <div className="flex items-baseline gap-1 mt-0.5">
-                  <span className="text-2xl font-black text-ink dark:text-white">₹{doctor.fee || "999"}</span>
+                  <span className="text-2xl font-black text-ink dark:text-white">₹{doctor.fee || "499"}</span>
                   <span className="text-xs text-muted-text dark:text-[#71806c] font-semibold">/ session</span>
                 </div>
               </div>
@@ -813,7 +813,7 @@ export default function DoctorProfileAnuskaGhosh({ doctor }: DoctorProfileAnuska
                   source: "doctor_profile",
                   doctorSlug: "dr-anuska-ghosh",
                   doctorName: doctor.name,
-                  fee: doctor.fee || "999"
+                  fee: doctor.fee || "499"
                 })
               }
               className="w-full py-3.5 px-4 rounded-xl bg-brand hover:bg-brand-hover text-white text-xs font-black flex items-center justify-center gap-2 shadow-button-premium transition-all hover:scale-[1.01]"

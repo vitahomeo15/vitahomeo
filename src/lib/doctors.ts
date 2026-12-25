@@ -33,7 +33,7 @@ function mapSupabaseDoctor(d: any): Doctor {
     specialty: d.specialty || d.designation || "Homeopathic Specialist",
     location: location,
     bio: d.bio,
-    fee: d.consultation_fees ? String(d.consultation_fees) : d.fee || "999",
+    fee: d.consultation_fees ? String(d.consultation_fees) : d.fee || "499",
     days: d.days || "Mon – Sat",
     timing: d.timing || d.submitted_availability_hours || "06:00 PM – 10:00 PM",
     image: d.profile_photo_url || d.image || "/doc-photos/dr-arun-kumar.jpeg",

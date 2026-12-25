@@ -271,7 +271,7 @@ export default function DoctorProfileInsiyaBohra({ doctor }: DoctorProfileInsiya
       a: "No. Online homoeopathic consultations are not meant for emergencies. If you or a family member have severe or sudden symptoms such as chest pain, trouble breathing, or acute trauma, go to the nearest hospital immediately."
     },
     {
-      q: "What is included in the ₹999 consultation?",
+      q: "What is included in the ₹499 consultation?",
       a: "Your session includes a thorough 1-on-1 case-taking review of your symptoms, medical history, and lifestyle, followed by an individualised digital homoeopathic prescription and clear follow-up guidance."
     }
   ];
@@ -706,7 +706,7 @@ export default function DoctorProfileInsiyaBohra({ doctor }: DoctorProfileInsiya
               <div>
                 <span className="text-[10px] uppercase font-bold text-muted-text dark:text-[#71806c] tracking-wider block">Consultation Fee</span>
                 <div className="flex items-baseline gap-1 mt-0.5">
-                  <span className="text-2xl font-black text-ink dark:text-white">₹{doctor.fee || "999"}</span>
+                  <span className="text-2xl font-black text-ink dark:text-white">₹{doctor.fee || "499"}</span>
                   <span className="text-xs text-muted-text dark:text-[#71806c] font-semibold">/ session</span>
                 </div>
               </div>
@@ -875,7 +875,7 @@ export default function DoctorProfileInsiyaBohra({ doctor }: DoctorProfileInsiya
                   source: "doctor_profile",
                   doctorSlug: "dr-insiya-mohammad-bohra",
                   doctorName: doctor.name,
-                  fee: doctor.fee || "999"
+                  fee: doctor.fee || "499"
                 })
               }
               className="w-full py-3.5 px-4 rounded-xl bg-brand hover:bg-brand-hover text-white text-xs font-black flex items-center justify-center gap-2 shadow-button-premium transition-all hover:scale-[1.01]"

@@ -68,7 +68,7 @@ export default function DoctorsDirectoryClient({ initialDoctors }: DoctorsDirect
           Verified Homeopathic Specialists
         </h1>
         <p className="text-sm md:text-base text-body-text dark:text-[#aebba8] mt-1.5 leading-relaxed font-medium">
-          Consult state council registered homeopathic physicians online. In-depth constitutional video consultations (₹999) and authorized digital prescriptions on WhatsApp across all Indian states and capitals.
+          Consult state council registered homeopathic physicians online. In-depth constitutional video consultations (₹499) and authorized digital prescriptions on WhatsApp across all Indian states and capitals.
         </p>
       </div>
 
@@ -159,7 +159,7 @@ export default function DoctorsDirectoryClient({ initialDoctors }: DoctorsDirect
           </div>
         </div>
         <span className="px-3 py-1 rounded-full bg-emerald-600 text-white font-bold text-[10px] shrink-0 self-end sm:self-center">
-          Fee: ₹999 Standard
+          Fee: ₹499 Standard
         </span>
       </div>
 
@@ -168,7 +168,7 @@ export default function DoctorsDirectoryClient({ initialDoctors }: DoctorsDirect
         <div className="flex flex-col gap-6">
           {filteredDoctors.map((doc) => {
             const whatsappMsg = encodeURIComponent(
-              `Hi VitaHomeo! I'd like to book an online video consultation with ${doc.name} (Fee: ₹999). Could you please help me with available slots?`
+              `Hi VitaHomeo! I'd like to book an online video consultation with ${doc.name} (Fee: ₹499). Could you please help me with available slots?`
             );
 
             return (
@@ -269,7 +269,7 @@ export default function DoctorsDirectoryClient({ initialDoctors }: DoctorsDirect
                       </span>
                       <div className="flex items-center text-brand font-black text-2xl tracking-tight">
                         <IndianRupee className="w-5 h-5 mr-0.5" />
-                        <span>{doc.fee || "999"}</span>
+                        <span>{doc.fee || "499"}</span>
                       </div>
                     </div>
 
@@ -290,7 +290,7 @@ export default function DoctorsDirectoryClient({ initialDoctors }: DoctorsDirect
                       href={`https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMsg}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      onClick={() => trackWhatsAppClick({ source: "doctors_directory", doctorName: doc.name, doctorSlug: doc.slug, fee: doc.fee || "999" })}
+                      onClick={() => trackWhatsAppClick({ source: "doctors_directory", doctorName: doc.name, doctorSlug: doc.slug, fee: doc.fee || "499" })}
                       className="w-full h-10 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-all shadow-sm"
                     >
                       <MessageCircle className="w-4 h-4" />

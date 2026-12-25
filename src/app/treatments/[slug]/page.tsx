@@ -781,7 +781,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
 
   const reviewer = condition.reviewer || REVIEWER_TEJASWI;
   const whatsappBookingUrl = `https://wa.me/917765991145?text=${encodeURIComponent(
-    `Hi VitaHomeo! I would like to book a consultation for ${condition.title} with ${reviewer.name} (Fee: ₹999). Could you please guide me with available slots?`
+    `Hi VitaHomeo! I would like to book a consultation for ${condition.title} with ${reviewer.name} (Fee: ₹499). Could you please guide me with available slots?`
   )}`;
 
   // Structured Schema data JSON-LD (MedicalWebPage + FAQPage)
@@ -882,7 +882,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
                 className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-sm hover:scale-[1.01] transition-all flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Consult Specialist (₹999)</span>
+                <span>Consult Specialist (₹499)</span>
               </a>
               <Link 
                 href={`/doctors/${reviewer.slug}`} 
@@ -1057,7 +1057,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
               <div className="p-3 rounded-xl bg-bg-soft/70 dark:bg-[#162315]/70 border border-line-custom/60 dark:border-[#1d2a1a] space-y-1.5 text-[11px] font-semibold text-body-text dark:text-[#aebba8]">
                 <div className="flex items-center justify-between text-xs font-bold text-ink dark:text-white pb-1.5 border-b border-line-custom/50 dark:border-[#1d2a1a]">
                   <span>Consultation Fee</span>
-                  <span className="text-brand text-sm">₹999</span>
+                  <span className="text-brand text-sm">₹499</span>
                 </div>
                 <div className="flex items-center gap-1.5 pt-1">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1080,7 +1080,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
                 className="w-full h-11 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Book on WhatsApp (₹999)</span>
+                <span>Book on WhatsApp (₹499)</span>
               </a>
 
               <Link

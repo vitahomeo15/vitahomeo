@@ -38,7 +38,7 @@ export const REVIEWER_TEJASWI: MedicalReviewer = {
   registration: "Andhra Board for Homoeopathy (Reg. No. 8809/H/2019)",
   slug: "dr-rachamsetty-tejaswi",
   image: "/doc-photos/dr-rachamsetty-tejaswi.png",
-  fee: "999"
+  fee: "499"
 };
 
 export const REVIEWER_ARUN: MedicalReviewer = {
@@ -48,7 +48,7 @@ export const REVIEWER_ARUN: MedicalReviewer = {
   registration: "Board of Electro Homoeopathic Medicine, Bihar (Reg. No. 7979)",
   slug: "dr-arun-kumar",
   image: "/doc-photos/dr-arun-kumar.jpeg",
-  fee: "999"
+  fee: "499"
 };
 
 export const treatmentsData: Record<string, ConditionInfo> = {

@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
 
   return {
     title: `Homeopathic Doctors in ${location.displayName} | Online Consultation — VitaHomeo`,
-    description: `Consult verified homeopathic doctors online in ${location.displayName}. In-depth constitutional video care and authorized digital prescriptions on WhatsApp. Fee ₹999.`,
+    description: `Consult verified homeopathic doctors online in ${location.displayName}. In-depth constitutional video care and authorized digital prescriptions on WhatsApp. Fee ₹499.`,
     alternates: {
       canonical: `https://www.vitahomeo.com/doctor/${locationSlug}`,
     },
@@ -195,7 +195,7 @@ export default async function LocationDoctorPage({ params }: RouteParams) {
                 className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-sm hover:scale-[1.01] transition-all flex items-center justify-center gap-2 text-center"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Book Video Consult (₹999)</span>
+                <span>Book Video Consult (₹499)</span>
               </a>
               <Link
                 href="/doctors"
@@ -299,7 +299,7 @@ export default async function LocationDoctorPage({ params }: RouteParams) {
           <div className="flex flex-col gap-6">
             {displayDoctors.map((doc) => {
               const docWhatsappMsg = encodeURIComponent(
-                `Hi VitaHomeo! I would like to book an online video consultation with ${doc.name} for a patient in ${location.displayName} (Fee: ₹999). Could you please help me?`
+                `Hi VitaHomeo! I would like to book an online video consultation with ${doc.name} for a patient in ${location.displayName} (Fee: ₹499). Could you please help me?`
               );
 
               return (
@@ -396,7 +396,7 @@ export default async function LocationDoctorPage({ params }: RouteParams) {
                         </span>
                         <div className="flex items-center text-brand font-black text-2xl tracking-tight">
                           <IndianRupee className="w-5 h-5 mr-0.5" />
-                          <span>{doc.fee || "999"}</span>
+                          <span>{doc.fee || "499"}</span>
                         </div>
                       </div>
 

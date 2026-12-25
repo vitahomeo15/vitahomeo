@@ -287,8 +287,8 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
       a: "With over 30 years of clinical experience, Dr. Ambewadikar specializes in treating Allergic Rhinitis, Allergic Bronchitis, Asthma, Allergic Dermatitis, Acne, and other chronic skin diseases, Digestive Disorders like IBS, constipation, and piles, Female disorders, and recurrent childhood infections while boosting natural immunity."
     },
     {
-      q: "What is included in the ₹999 consultation fee?",
-      a: "The ₹999 fee covers a complete 1-on-1 constitutional consultation (30–40 mins), medical history and symptom review, digital prescription shared via WhatsApp, and diet/lifestyle recommendations."
+      q: "What is included in the ₹499 consultation fee?",
+      a: "The ₹499 fee covers a complete 1-on-1 constitutional consultation (30–40 mins), medical history and symptom review, digital prescription shared via WhatsApp, and diet/lifestyle recommendations."
     },
     {
       q: "Can patients from across India and abroad consult Dr. Veena Ambewadikar?",
@@ -813,7 +813,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
               <div>
                 <span className="text-[10px] uppercase font-bold text-muted-text dark:text-[#71806c] tracking-wider block">Consultation Fee</span>
                 <div className="flex items-baseline gap-1 mt-0.5">
-                  <span className="text-2xl font-black text-ink dark:text-white">₹{doctor.fee || "999"}</span>
+                  <span className="text-2xl font-black text-ink dark:text-white">₹{doctor.fee || "499"}</span>
                   <span className="text-xs text-muted-text dark:text-[#71806c] font-semibold">/ session</span>
                 </div>
               </div>
@@ -945,7 +945,7 @@ export default function DoctorProfileVeenaAmbewadikar({ doctor }: DoctorProfileV
               href={whatsappBookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackWhatsAppClick({ source: "doctor_profile", doctorSlug: "dr-veena-ambewadikar", doctorName: doctor.name, fee: "999" })}
+              onClick={() => trackWhatsAppClick({ source: "doctor_profile", doctorSlug: "dr-veena-ambewadikar", doctorName: doctor.name, fee: "499" })}
               className="w-full py-3.5 px-4 rounded-xl bg-brand hover:bg-brand-hover text-white text-xs font-black flex items-center justify-center gap-2 shadow-button-premium transition-all hover:scale-[1.01]"
             >
               <MessageCircle className="w-4.5 h-4.5" /> Book on WhatsApp

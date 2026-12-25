@@ -8,7 +8,7 @@ import DoctorsDirectoryClient from "@/components/DoctorsDirectoryClient";
 export const metadata: Metadata = {
   title: "Find Homeopathic Doctors Online | Verified Specialists — VitaHomeo",
   description:
-    "Browse verified homeopathic doctors on VitaHomeo. Search by city or state, view council registrations, fees (₹999), and book confidential online video consultations with official digital prescriptions on WhatsApp.",
+    "Browse verified homeopathic doctors on VitaHomeo. Search by city or state, view council registrations, fees (₹499), and book confidential online video consultations with official digital prescriptions on WhatsApp.",
   alternates: {
     canonical: "https://www.vitahomeo.com/doctors",
   },
@@ -41,7 +41,7 @@ export default async function DoctorsPage() {
               "name": doc.name,
               ...(doc.schemaType === "Physician" ? { "medicalSpecialty": "Homeopathic Medicine" } : { "jobTitle": doc.specialty }),
               "url": `https://www.vitahomeo.com/doctors/${doc.slug}`,
-              "priceRange": "₹999"
+              "priceRange": "₹499"
             }
           }))
         }
