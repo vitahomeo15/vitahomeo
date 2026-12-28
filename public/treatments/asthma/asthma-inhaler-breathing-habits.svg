@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="asthmaSafetyTitle asthmaSafetyDesc">
+  <title id="asthmaSafetyTitle">Inhaler Safety, Pursed-Lip Breathing, and Asthma Action Plan</title>
+  <desc id="asthmaSafetyDesc">Visual guide explaining steady inhaler safety, spacer use, calm pursed-lip breathing, warm hydration, and urgent warning flags.</desc>
+  <defs>
+    <linearGradient id="asBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9F4" />
+      <stop offset="100%" stop-color="#E7F0E3" />
+    </linearGradient>
+    <filter id="asShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183018" flood-opacity="0.07" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="28" fill="url(#asBg)" />
+  <rect x="36" y="34" width="728" height="532" rx="24" fill="#FFFFFF" filter="url(#asShadow)" />
+
+  <rect x="64" y="60" width="265" height="30" rx="15" fill="#EDF5EC" stroke="#CFE3CC" />
+  <text x="82" y="80" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2E7D32" letter-spacing="0.7">SAFE BREATHING ROUTINES</text>
+  <text x="64" y="122" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#182217">Smart Inhaler Care &amp; Calm Breathing Habits</text>
+  <text x="64" y="147" font-family="Arial, sans-serif" font-size="13.5" fill="#526150">Safe emergency readiness paired with gentle daily airway support</text>
+
+  <!-- Card 1 -->
+  <rect x="64" y="176" width="322" height="162" rx="18" fill="#F8FAF7" stroke="#D5E4D3" stroke-width="1.5" />
+  <circle cx="96" cy="212" r="16" fill="#2E7D32" />
+  <text x="96" y="217" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="122" y="217" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Keep Prescribed Inhalers Ready</text>
+  <text x="84" y="246" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">Never quit your daily preventer or rescue inhaler</text>
+  <text x="84" y="266" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">on your own. Rinse your mouth after steroid puffs</text>
+  <text x="84" y="286" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">and use a spacer chamber for full lung delivery.</text>
+  <text x="84" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2E7D32">Keep a valid rescue pump in your bag always</text>
+
+  <!-- Card 2 -->
+  <rect x="414" y="176" width="322" height="162" rx="18" fill="#F8FAF7" stroke="#D5E4D3" stroke-width="1.5" />
+  <circle cx="446" cy="212" r="16" fill="#2E7D32" />
+  <text x="446" y="217" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="472" y="217" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Pursed-Lip Calm Exhale</text>
+  <text x="434" y="246" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">Sit upright, breathe in gently through the nose</text>
+  <text x="434" y="266" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">for 2 counts, and blow out slowly through puckered</text>
+  <text x="434" y="286" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">lips for 4 counts to ease chest tension.</text>
+  <text x="434" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2E7D32">Slow exhales help prevent rapid shallow panic</text>
+
+  <!-- Card 3 -->
+  <rect x="64" y="362" width="322" height="168" rx="18" fill="#FFFBF7" stroke="#F0D8C8" stroke-width="1.5" />
+  <circle cx="96" cy="398" r="16" fill="#C2410C" />
+  <text x="96" y="403" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="122" y="403" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Warm Up Before Exercise</text>
+  <text x="84" y="432" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">Walk slowly for 10 minutes before brisk jogging or</text>
+  <text x="84" y="452" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">sports, and keep room-temperature fluids handy</text>
+  <text x="84" y="472" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">instead of gulping ice-cold water mid-workout.</text>
+  <text x="84" y="504" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9A3412">Stop &amp; rest promptly if chest tightness begins</text>
+
+  <!-- Card 4 -->
+  <rect x="414" y="362" width="322" height="168" rx="18" fill="#F8FAF7" stroke="#D5E4D3" stroke-width="1.5" />
+  <circle cx="446" cy="398" r="16" fill="#1E5C22" />
+  <text x="446" y="403" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="472" y="403" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Watch Urgent Breathing Signs</text>
+  <text x="434" y="432" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">Go to emergency care immediately if speaking feels</text>
+  <text x="434" y="452" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">breathless, lips turn bluish, chest muscles pull</text>
+  <text x="434" y="472" font-family="Arial, sans-serif" font-size="12.5" fill="#526150">in tightly, or rescue puffs do not open breathing.</text>
+  <text x="434" y="504" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1E5C22">Hospital nebulizers save lives during severe attacks</text>
+</svg>

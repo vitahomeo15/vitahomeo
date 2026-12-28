@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="constMealsTitle constMealsDesc">
+  <title id="constMealsTitle">Fiber &amp; Hydration Foods for Constipation Relief</title>
+  <desc id="constMealsDesc">Visual comparison of hydrating fiber foods that soften stools versus low-fiber foods that slow bowel movement.</desc>
+  <defs>
+    <linearGradient id="cMealsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9F4" />
+      <stop offset="100%" stop-color="#E7F0E3" />
+    </linearGradient>
+    <filter id="cMealShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183018" flood-opacity="0.07" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="28" fill="url(#cMealsBg)" />
+  <rect x="36" y="34" width="728" height="532" rx="24" fill="#FFFFFF" filter="url(#cMealShadow)" />
+
+  <rect x="64" y="60" width="230" height="30" rx="15" fill="#EDF5EC" stroke="#CFE3CC" />
+  <text x="82" y="80" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2E7D32" letter-spacing="0.7">DAILY BOWEL NUTRITION</text>
+  <text x="64" y="122" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#182217">Soften Stools Naturally: Fiber + Water</text>
+  <text x="64" y="147" font-family="Arial, sans-serif" font-size="13.5" fill="#526150">Fiber only moves smoothly when paired with steady water across the day</text>
+
+  <!-- Left Column: Helpful Daily Foods -->
+  <rect x="64" y="172" width="322" height="362" rx="18" fill="#F6FAF5" stroke="#C5DEC2" stroke-width="1.5" />
+  <rect x="84" y="192" width="282" height="44" rx="12" fill="#E3F2E1" />
+  <text x="225" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1E5C22">Add Gradually Each Day</text>
+
+  <circle cx="96" cy="268" r="18" fill="#DCF0DA" />
+  <path d="M96 256 C96 256, 104 265, 104 271 C104 275, 100.5 278, 96 278 C91.5 278, 88 275, 88 271 C88 265, 96 256, 96 256 Z" fill="#2E7D32" />
+  <text x="124" y="264" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Warm Morning Water</text>
+  <text x="124" y="282" font-family="Arial, sans-serif" font-size="12" fill="#526150">1–2 glasses after waking gently wake gut reflexes</text>
+
+  <circle cx="96" cy="332" r="18" fill="#DCF0DA" />
+  <circle cx="96" cy="332" r="7" fill="#2E7D32" />
+  <text x="124" y="328" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Soaked Prunes, Figs &amp; Chia</text>
+  <text x="124" y="346" font-family="Arial, sans-serif" font-size="12" fill="#526150">Overnight-soaked fruit or seeds hold soft moisture</text>
+
+  <circle cx="96" cy="396" r="18" fill="#DCF0DA" />
+  <path d="M89 396 L94 401 L103 391" fill="none" stroke="#1E5C22" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="124" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Cooked Sabzi, Oats &amp; Dal</text>
+  <text x="124" y="410" font-family="Arial, sans-serif" font-size="12" fill="#526150">Palak, lauki, oats porridge, guava &amp; papaya</text>
+
+  <rect x="84" y="446" width="282" height="68" rx="12" fill="#FFFFFF" stroke="#CBE1C9" />
+  <text x="100" y="470" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E5C22">Key Rule: Go Slowly With Fiber</text>
+  <text x="100" y="490" font-family="Arial, sans-serif" font-size="12" fill="#526150">Jumping from low fiber to huge bran bowls</text>
+  <text x="100" y="505" font-family="Arial, sans-serif" font-size="12" fill="#526150">without water causes trapped gas and cramps.</text>
+
+  <!-- Right Column: Foods That Slow Transit -->
+  <rect x="414" y="172" width="322" height="362" rx="18" fill="#FFFBF7" stroke="#F0D8C8" stroke-width="1.5" />
+  <rect x="434" y="192" width="282" height="44" rx="12" fill="#FEF0E6" />
+  <text x="575" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A3412">Foods That Dry &amp; Slow Stools</text>
+
+  <circle cx="446" cy="268" r="18" fill="#FDE8D7" />
+  <rect x="438" y="260" width="16" height="16" rx="4" fill="#C2410C" opacity="0.8" />
+  <text x="474" y="264" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Refined Flour (Maida) Snacks</text>
+  <text x="474" y="282" font-family="Arial, sans-serif" font-size="12" fill="#526150">White bread, biscuits, pizza &amp; bakery puffs</text>
+
+  <circle cx="446" cy="332" r="18" fill="#FDE8D7" />
+  <ellipse cx="446" cy="332" rx="9" ry="7" fill="#EA580C" opacity="0.8" />
+  <text x="474" y="328" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Heavy Cheese &amp; Red Meat</text>
+  <text x="474" y="346" font-family="Arial, sans-serif" font-size="12" fill="#526150">Slow to break down when eaten with zero greens</text>
+
+  <circle cx="446" cy="396" r="18" fill="#FDE8D7" />
+  <line x1="440" y1="390" x2="452" y2="402" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="452" y1="390" x2="440" y2="402" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round" />
+  <text x="474" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Too Much Strong Tea / Colas</text>
+  <text x="474" y="410" font-family="Arial, sans-serif" font-size="12" fill="#526150">Dry out hydration if replacing plain water</text>
+
+  <rect x="434" y="446" width="282" height="68" rx="12" fill="#FFFFFF" stroke="#F2DCD0" />
+  <text x="450" y="470" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#9A3412">Check Medicine Causes Too:</text>
+  <text x="450" y="490" font-family="Arial, sans-serif" font-size="12" fill="#526150">Iron supplements, calcium pills, and some</text>
+  <text x="450" y="505" font-family="Arial, sans-serif" font-size="12" fill="#526150">antacids frequently harden daily stools.</text>
+</svg>

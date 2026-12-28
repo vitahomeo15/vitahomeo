@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" width="1024" height="576" role="img" aria-labelledby="constHeroTitle constHeroDesc">
+  <title id="constHeroTitle">Constipation Relief Treatment in Homeopathy Overview</title>
+  <desc id="constHeroDesc">Editorial chart showing slow dry bowel movement versus smooth hydrated transit alongside VitaHomeo doctor case review steps.</desc>
+  <defs>
+    <linearGradient id="bgSage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9F4" />
+      <stop offset="100%" stop-color="#E7F0E3" />
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E7D32" />
+      <stop offset="100%" stop-color="#1E5C22" />
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#183018" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <rect width="1024" height="576" rx="28" fill="url(#bgSage)" />
+  <circle cx="910" cy="95" r="145" fill="#DCEBD6" opacity="0.55" />
+  <circle cx="115" cy="490" r="120" fill="#DCEBD6" opacity="0.45" />
+
+  <rect x="44" y="40" width="936" height="496" rx="24" fill="#FFFFFF" filter="url(#cardShadow)" />
+
+  <rect x="76" y="68" width="285" height="32" rx="16" fill="#EDF5EC" stroke="#CFE3CC" />
+  <text x="94" y="89" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2E7D32" letter-spacing="0.8">DIGESTIVE RHYTHM &amp; RELIEF</text>
+  <text x="76" y="136" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#182217">Supporting Smooth, Strain-Free Bowel Flow</text>
+  <text x="76" y="163" font-family="Arial, sans-serif" font-size="14" fill="#526150">Constitutional homeopathic care paired with water, soluble fiber, and natural posture</text>
+
+  <!-- Left Visual Panel: Transit Comparison -->
+  <rect x="76" y="188" width="430" height="314" rx="20" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <text x="102" y="220" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D32" letter-spacing="0.6">BOWEL TRANSIT COMPARISON</text>
+
+  <!-- Slow / Dry Transit -->
+  <rect x="102" y="238" width="180" height="170" rx="14" fill="#FFF7F5" stroke="#F4C7BF" />
+  <text x="192" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#9A3412">Sluggish &amp; Dry Gut</text>
+  <path d="M148 292 C142 280, 175 278, 192 284 C209 278, 240 280, 236 294 C242 320, 238 355, 224 374 C216 382, 206 376, 204 360 L204 322 L180 322 L180 374" fill="none" stroke="#FDBA74" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <circle cx="228" cy="316" r="5" fill="#B45309" />
+  <circle cx="230" cy="336" r="5" fill="#B45309" />
+  <circle cx="222" cy="356" r="5" fill="#B45309" />
+  <text x="192" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#7C2D12">Hard stools, straining, bloat</text>
+
+  <!-- Smooth Transit -->
+  <rect x="302" y="238" width="180" height="170" rx="14" fill="#F2F8F1" stroke="#BFE0BA" />
+  <text x="392" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1E5C22">Steady Soft Rhythm</text>
+  <path d="M348 292 C342 280, 375 278, 392 284 C409 278, 440 280, 436 294 C442 320, 438 355, 424 374 C416 382, 406 376, 404 360 L404 322 L380 322 L380 374" fill="none" stroke="#BBF7D0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M348 292 C342 280, 375 278, 392 284 C409 278, 440 280, 436 294 C442 320, 438 355, 424 374" fill="none" stroke="#2E7D32" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="424" cy="346" r="11" fill="#2E7D32" />
+  <path d="M419 346 L422.5 350 L430 342" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="392" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#1E5C22">Soft passage, empty relief</text>
+
+  <rect x="102" y="424" width="380" height="58" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <text x="120" y="447" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#182217">Non-Habit-Forming Support Goal</text>
+  <text x="120" y="467" font-family="Arial, sans-serif" font-size="12" fill="#526150">Encourages natural gut wave motion without harsh laxative reliance.</text>
+
+  <!-- Right Visual Panel: Consultation Checklist -->
+  <rect x="528" y="188" width="420" height="314" rx="20" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <text x="554" y="220" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D32" letter-spacing="0.6">VITAHOEMEO CONSULTATION CHECKLIST</text>
+
+  <rect x="554" y="238" width="368" height="54" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <circle cx="580" cy="265" r="14" fill="url(#accentGreen)" />
+  <text x="580" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="608" y="261" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#182217">Map Stool Pattern &amp; Urge Timing</text>
+  <text x="608" y="279" font-family="Arial, sans-serif" font-size="11.5" fill="#526150">Dryness, straining, missed mornings, or incomplete emptying</text>
+
+  <rect x="554" y="302" width="368" height="54" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <circle cx="580" cy="329" r="14" fill="url(#accentGreen)" />
+  <text x="580" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="608" y="325" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#182217">Review Thyroid, Medicines &amp; Water</text>
+  <text x="608" y="343" font-family="Arial, sans-serif" font-size="11.5" fill="#526150">Iron pills, calcium, BP tablets, TSH history, and daily fluids</text>
+
+  <rect x="554" y="366" width="368" height="54" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <circle cx="580" cy="393" r="14" fill="url(#accentGreen)" />
+  <text x="580" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="608" y="389" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#182217">Personal Remedy &amp; Gentle Food Plan</text>
+  <text x="608" y="407" font-family="Arial, sans-serif" font-size="11.5" fill="#526150">Matched to digestive rhythm, activity level, and stress load</text>
+
+  <rect x="554" y="430" width="368" height="54" rx="12" fill="#EDF5EC" stroke="#C5DEC2" />
+  <circle cx="580" cy="457" r="14" fill="#1E5C22" />
+  <text x="580" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="608" y="453" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E5C22">Rule Out Red Flag Warning Signs</text>
+  <text x="608" y="471" font-family="Arial, sans-serif" font-size="11.5" fill="#2E5430">Immediate clinic visit for stool blood, weight drop, or vomiting</text>
+</svg>

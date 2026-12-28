@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" width="1024" height="576" role="img" aria-labelledby="asthmaHeroTitle asthmaHeroDesc">
+  <title id="asthmaHeroTitle">Asthma Care Treatment in Homeopathy Overview</title>
+  <desc id="asthmaHeroDesc">Editorial diagram comparing constricted inflamed bronchial airways during a flare versus open relaxed airways alongside the VitaHomeo consultation checklist.</desc>
+  <defs>
+    <linearGradient id="bgSage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9F4" />
+      <stop offset="100%" stop-color="#E7F0E3" />
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E7D32" />
+      <stop offset="100%" stop-color="#1E5C22" />
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#183018" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <rect width="1024" height="576" rx="28" fill="url(#bgSage)" />
+  <circle cx="910" cy="95" r="145" fill="#DCEBD6" opacity="0.55" />
+  <circle cx="115" cy="490" r="120" fill="#DCEBD6" opacity="0.45" />
+
+  <rect x="44" y="40" width="936" height="496" rx="24" fill="#FFFFFF" filter="url(#cardShadow)" />
+
+  <rect x="76" y="68" width="292" height="32" rx="16" fill="#EDF5EC" stroke="#CFE3CC" />
+  <text x="94" y="89" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2E7D32" letter-spacing="0.8">BRONCHIAL AIRWAY &amp; BREATHING CARE</text>
+  <text x="76" y="136" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#182217">Calming Tight Chests &amp; Nighttime Wheezing</text>
+  <text x="76" y="163" font-family="Arial, sans-serif" font-size="14" fill="#526150">Constitutional homeopathic care paired with safe inhaler routines and clean bedroom air</text>
+
+  <!-- Left Visual Panel -->
+  <rect x="76" y="188" width="430" height="314" rx="20" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <text x="102" y="220" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D32" letter-spacing="0.6">BRONCHIAL TUBE RESPONSE</text>
+
+  <!-- Narrowed Airway -->
+  <rect x="102" y="238" width="180" height="170" rx="14" fill="#FFF7F5" stroke="#F4C7BF" />
+  <text x="192" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#9A3412">Tight Flare Airway</text>
+  <circle cx="192" cy="324" r="36" fill="#FED7AA" stroke="#C2410C" stroke-width="4" />
+  <circle cx="192" cy="324" r="14" fill="#FFF7F5" stroke="#EA580C" stroke-width="3" stroke-dasharray="4 3" />
+  <path d="M168 324 L178 324 M206 324 L216 324" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round" />
+  <text x="192" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#7C2D12">Swollen lining, excess mucus,</text>
+  <text x="192" y="397" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#7C2D12">tight band &amp; wheeze</text>
+
+  <!-- Open Airway -->
+  <rect x="302" y="238" width="180" height="170" rx="14" fill="#F2F8F1" stroke="#BFE0BA" />
+  <text x="392" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1E5C22">Open Calm Airway</text>
+  <circle cx="392" cy="324" r="36" fill="#DCFCE7" stroke="#2E7D32" stroke-width="3" />
+  <circle cx="392" cy="324" r="24" fill="#FFFFFF" stroke="#4CAF50" stroke-width="2" />
+  <path d="M385 324 L390 329 L400 318" fill="none" stroke="#1E5C22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="392" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#1E5C22">Relaxed airway muscles,</text>
+  <text x="392" y="397" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#1E5C22">steady clear airflow</text>
+
+  <rect x="102" y="424" width="380" height="58" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <text x="120" y="447" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#182217">Keep Prescribed Inhalers While Building Stability</text>
+  <text x="120" y="467" font-family="Arial, sans-serif" font-size="12" fill="#526150">Supportive care lowers flare sensitivity safely under medical guidance.</text>
+
+  <!-- Right Visual Panel: Consultation Checklist -->
+  <rect x="528" y="188" width="420" height="314" rx="20" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <text x="554" y="220" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D32" letter-spacing="0.6">VITAHOEMEO CONSULTATION CHECKLIST</text>
+
+  <rect x="554" y="238" width="368" height="54" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <circle cx="580" cy="265" r="14" fill="url(#accentGreen)" />
+  <text x="580" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="608" y="261" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#182217">Map Triggers &amp; Night Cough Timing</text>
+  <text x="608" y="279" font-family="Arial, sans-serif" font-size="11.5" fill="#526150">Track cold drafts, house dust, monsoon damp, smoke, or exercise</text>
+
+  <rect x="554" y="302" width="368" height="54" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <circle cx="580" cy="329" r="14" fill="url(#accentGreen)" />
+  <text x="580" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="608" y="325" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#182217">Review Inhalers &amp; Spirometry Notes</text>
+  <text x="608" y="343" font-family="Arial, sans-serif" font-size="11.5" fill="#526150">Log rescue puff frequency, nasal allergies, and chest history</text>
+
+  <rect x="554" y="366" width="368" height="54" rx="12" fill="#FFFFFF" stroke="#E2EBE0" />
+  <circle cx="580" cy="393" r="14" fill="url(#accentGreen)" />
+  <text x="580" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="608" y="389" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#182217">Personal Constitutional Remedy</text>
+  <text x="608" y="407" font-family="Arial, sans-serif" font-size="11.5" fill="#526150">Tailored to posture comfort, phlegm pattern &amp; seasonal shifts</text>
+
+  <rect x="554" y="430" width="368" height="54" rx="12" fill="#EDF5EC" stroke="#C5DEC2" />
+  <circle cx="580" cy="457" r="14" fill="#1E5C22" />
+  <text x="580" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="608" y="453" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E5C22">Emergency Safety Action Plan</text>
+  <text x="608" y="471" font-family="Arial, sans-serif" font-size="11.5" fill="#2E5430">Seek emergency care fast if talking feels hard or rescue puffs fail</text>
+</svg>

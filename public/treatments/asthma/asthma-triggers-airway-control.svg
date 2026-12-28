@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="asthmaTrigTitle asthmaTrigDesc">
+  <title id="asthmaTrigTitle">Everyday Asthma Trigger Control at Home and Outdoors</title>
+  <desc id="asthmaTrigDesc">Comparison of helpful home airway habits versus common triggers like smoke, cold air, damp mold, and pillow dust mites.</desc>
+  <defs>
+    <linearGradient id="atBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9F4" />
+      <stop offset="100%" stop-color="#E7F0E3" />
+    </linearGradient>
+    <filter id="atShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183018" flood-opacity="0.07" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="28" fill="url(#atBg)" />
+  <rect x="36" y="34" width="728" height="532" rx="24" fill="#FFFFFF" filter="url(#atShadow)" />
+
+  <rect x="64" y="60" width="248" height="30" rx="15" fill="#EDF5EC" stroke="#CFE3CC" />
+  <text x="82" y="80" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2E7D32" letter-spacing="0.7">AIRWAY TRIGGER CONTROL</text>
+  <text x="64" y="122" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#182217">Keep Bedroom Air Clean &amp; Gentle on Lungs</text>
+  <text x="64" y="147" font-family="Arial, sans-serif" font-size="13.5" fill="#526150">Fewer inhaled irritants mean fewer sudden nighttime coughs and rescue puffs</text>
+
+  <!-- Left Column -->
+  <rect x="64" y="172" width="322" height="362" rx="18" fill="#F6FAF5" stroke="#C5DEC2" stroke-width="1.5" />
+  <rect x="84" y="192" width="282" height="44" rx="12" fill="#E3F2E1" />
+  <text x="225" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1E5C22">Lung-Friendly Daily Habits</text>
+
+  <circle cx="96" cy="268" r="18" fill="#DCF0DA" />
+  <path d="M89 268 L94 273 L103 263" fill="none" stroke="#1E5C22" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="124" y="264" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Hot-Wash Bedding Weekly</text>
+  <text x="124" y="282" font-family="Arial, sans-serif" font-size="12" fill="#526150">Clears house dust mites trapped in pillows &amp; sheets</text>
+
+  <circle cx="96" cy="332" r="18" fill="#DCF0DA" />
+  <rect x="88" y="324" width="16" height="16" rx="4" fill="#2E7D32" opacity="0.85" />
+  <text x="124" y="328" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Scarf Over Nose in Cold Wind</text>
+  <text x="124" y="346" font-family="Arial, sans-serif" font-size="12" fill="#526150">Warms dry chilly winter air before it reaches lungs</text>
+
+  <circle cx="96" cy="396" r="18" fill="#DCF0DA" />
+  <circle cx="96" cy="396" r="7" fill="#2E7D32" />
+  <text x="124" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Treat Nose Allergies Early</text>
+  <text x="124" y="410" font-family="Arial, sans-serif" font-size="12" fill="#526150">Clear nasal breathing warms &amp; filters inhaled dust</text>
+
+  <rect x="84" y="446" width="282" height="68" rx="12" fill="#FFFFFF" stroke="#CBE1C9" />
+  <text x="100" y="470" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E5C22">Safe Kitchen &amp; Room Cleaning:</text>
+  <text x="100" y="490" font-family="Arial, sans-serif" font-size="12" fill="#526150">Switch on the kitchen chimney while frying spices</text>
+  <text x="100" y="505" font-family="Arial, sans-serif" font-size="12" fill="#526150">and damp-mop floors instead of dry sweeping.</text>
+
+  <!-- Right Column -->
+  <rect x="414" y="172" width="322" height="362" rx="18" fill="#FFFBF7" stroke="#F0D8C8" stroke-width="1.5" />
+  <rect x="434" y="192" width="282" height="44" rx="12" fill="#FEF0E6" />
+  <text x="575" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A3412">Strong Flare Triggers</text>
+
+  <circle cx="446" cy="268" r="18" fill="#FDE8D7" />
+  <line x1="440" y1="262" x2="452" y2="274" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="452" y1="262" x2="440" y2="274" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round" />
+  <text x="474" y="264" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Tobacco, Coils &amp; Incense Smoke</text>
+  <text x="474" y="282" font-family="Arial, sans-serif" font-size="12" fill="#526150">Irritates bronchial linings even hours after burning</text>
+
+  <circle cx="446" cy="332" r="18" fill="#FDE8D7" />
+  <ellipse cx="446" cy="332" rx="9" ry="7" fill="#EA580C" opacity="0.8" />
+  <text x="474" y="328" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">High-Pollution Traffic &amp; Smog</text>
+  <text x="474" y="346" font-family="Arial, sans-serif" font-size="12" fill="#526150">Wear an N95 mask when AQI spikes outdoors</text>
+
+  <circle cx="446" cy="396" r="18" fill="#FDE8D7" />
+  <rect x="438" y="388" width="16" height="16" rx="4" fill="#C2410C" opacity="0.8" />
+  <text x="474" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#182217">Damp Monsoon Walls &amp; Mold</text>
+  <text x="474" y="410" font-family="Arial, sans-serif" font-size="12" fill="#526150">Check cupboards and AC filters for musty fungus</text>
+
+  <rect x="434" y="446" width="282" height="68" rx="12" fill="#FFFFFF" stroke="#F2DCD0" />
+  <text x="450" y="470" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#9A3412">Medication Caution:</text>
+  <text x="450" y="490" font-family="Arial, sans-serif" font-size="12" fill="#526150">Ask your doctor before taking aspirin or NSAID</text>
+  <text x="450" y="505" font-family="Arial, sans-serif" font-size="12" fill="#526150">painkillers if you have drug-sensitive asthma.</text>
+</svg>

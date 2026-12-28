@@ -20,6 +20,9 @@ import { MenopauseSupportTreatmentPage } from "@/components/treatments/Menopause
 import { IbsTreatmentPage } from "@/components/treatments/IbsTreatmentPage";
 import { AcidityGerdTreatmentPage } from "@/components/treatments/AcidityGerdTreatmentPage";
 import { UlcerativeColitisTreatmentPage } from "@/components/treatments/UlcerativeColitisTreatmentPage";
+import { ConstipationTreatmentPage } from "@/components/treatments/ConstipationTreatmentPage";
+import { AllergicRhinitisTreatmentPage } from "@/components/treatments/AllergicRhinitisTreatmentPage";
+import { AsthmaCareTreatmentPage } from "@/components/treatments/AsthmaCareTreatmentPage";
 import { RandomTreatmentDoctors } from "@/components/treatments/RandomTreatmentDoctors";
 import { 
   Check, 
@@ -635,6 +638,119 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  if (slug === "constipation") {
+    return {
+      title: "Constipation Relief Treatment in Homeopathy | Causes & Habits | VitaHomeo",
+      description:
+        "Looking for Constipation Relief treatment in homeopathy? Learn common triggers, gentle fiber and water habits, safe toilet posture, and consult doctors at VitaHomeo.",
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/constipation",
+      },
+      openGraph: {
+        title: "Constipation Relief Treatment in Homeopathy | Causes & Habits | VitaHomeo",
+        description:
+          "Looking for Constipation Relief treatment in homeopathy? Learn common triggers, gentle fiber and water habits, safe toilet posture, and consult doctors at VitaHomeo.",
+        url: "https://www.vitahomeo.com/treatments/constipation",
+        type: "article",
+        images: [
+          {
+            url: "/treatments/constipation/constipation-relief-treatment-homeopathy.svg",
+            width: 1024,
+            height: 576,
+            alt: "Constipation Relief Treatment in Homeopathy overview diagram",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Constipation Relief Treatment in Homeopathy | Causes & Habits | VitaHomeo",
+        description:
+          "Looking for Constipation Relief treatment in homeopathy? Learn common triggers, gentle fiber and water habits, safe toilet posture, and consult doctors at VitaHomeo.",
+        images: ["/treatments/constipation/constipation-relief-treatment-homeopathy.svg"],
+      },
+    };
+  }
+
+  if (slug === "allergic-rhinitis") {
+    return {
+      title: "Allergic Rhinitis Treatment in Homeopathy | Causes & Relief | VitaHomeo",
+      description:
+        "Exploring Allergic Rhinitis Treatment in Homeopathy? Learn triggers, non-drowsy relief, home dust control, saline rinse habits, and book an online doctor review.",
+      keywords: [
+        "Allergic Rhinitis Treatment in Homeopathy",
+        "allergic rhinitis homeopathic care",
+        "dust allergy homeopathy online",
+        "hay fever constitutional consultation",
+        "VitaHomeo allergic rhinitis doctors",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/allergic-rhinitis",
+      },
+      openGraph: {
+        title: "Allergic Rhinitis Treatment in Homeopathy | Causes & Relief | VitaHomeo",
+        description:
+          "Exploring Allergic Rhinitis Treatment in Homeopathy? Learn triggers, non-drowsy relief, home dust control, saline rinse habits, and book an online doctor review.",
+        url: "https://www.vitahomeo.com/treatments/allergic-rhinitis",
+        type: "article",
+        images: [
+          {
+            url: "/treatments/allergic-rhinitis/allergic-rhinitis-treatment-homeopathy.svg",
+            width: 1024,
+            height: 576,
+            alt: "Allergic Rhinitis Treatment in Homeopathy consultation and symptom relief overview",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Allergic Rhinitis Treatment in Homeopathy | Causes & Relief | VitaHomeo",
+        description:
+          "Exploring Allergic Rhinitis Treatment in Homeopathy? Learn triggers, non-drowsy relief, home dust control, saline rinse habits, and book an online doctor review.",
+        images: ["/treatments/allergic-rhinitis/allergic-rhinitis-treatment-homeopathy.svg"],
+      },
+    };
+  }
+
+  if (slug === "asthma") {
+    return {
+      title: "Asthma Care Treatment in Homeopathy | Breathing Relief & Safety | VitaHomeo",
+      description:
+        "Exploring Asthma Care Treatment in Homeopathy? Learn asthma triggers, safe inhaler coordination, clean bedroom air, calm breathing habits, and book online care.",
+      keywords: [
+        "Asthma Care Treatment in Homeopathy",
+        "asthma homeopathic care",
+        "wheezing chest tightness homeopathy",
+        "childhood asthma online consultation",
+        "VitaHomeo asthma doctors",
+      ],
+      alternates: {
+        canonical: "https://www.vitahomeo.com/treatments/asthma",
+      },
+      openGraph: {
+        title: "Asthma Care Treatment in Homeopathy | Breathing Relief & Safety | VitaHomeo",
+        description:
+          "Exploring Asthma Care Treatment in Homeopathy? Learn asthma triggers, safe inhaler coordination, clean bedroom air, calm breathing habits, and book online care.",
+        url: "https://www.vitahomeo.com/treatments/asthma",
+        type: "article",
+        images: [
+          {
+            url: "/treatments/asthma/asthma-care-treatment-homeopathy.svg",
+            width: 1024,
+            height: 576,
+            alt: "Asthma Care Treatment in Homeopathy breathing relief and airway safety overview",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Asthma Care Treatment in Homeopathy | Breathing Relief & Safety | VitaHomeo",
+        description:
+          "Exploring Asthma Care Treatment in Homeopathy? Learn asthma triggers, safe inhaler coordination, clean bedroom air, calm breathing habits, and book online care.",
+        images: ["/treatments/asthma/asthma-care-treatment-homeopathy.svg"],
+      },
+    };
+  }
+
   const condition = treatmentsData[slug];
   const title = condition ? `${condition.title} Homeopathy Treatment | VitaHomeo` : "Homeopathy Treatment | VitaHomeo";
   const description = condition 
@@ -745,6 +861,21 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
   // Dedicated bespoke redesign for Ulcerative Colitis Support Treatment (keeping existing /treatments/ulcerative-colitis URL)
   if (slug === "ulcerative-colitis") {
     return <UlcerativeColitisTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Constipation Relief Treatment (keeping existing /treatments/constipation URL)
+  if (slug === "constipation") {
+    return <ConstipationTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Allergic Rhinitis Treatment (keeping existing /treatments/allergic-rhinitis URL)
+  if (slug === "allergic-rhinitis") {
+    return <AllergicRhinitisTreatmentPage />;
+  }
+
+  // Dedicated bespoke redesign for Asthma Care Treatment (keeping existing /treatments/asthma URL)
+  if (slug === "asthma") {
+    return <AsthmaCareTreatmentPage />;
   }
 
   // Retrieve condition info from data helper. If slug isn't matched, provide fallback
@@ -882,7 +1013,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
                 className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow-sm hover:scale-[1.01] transition-all flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Consult Specialist (₹499)</span>
+                <span>Consult Specialist</span>
               </a>
               <Link 
                 href={`/doctors/${reviewer.slug}`} 
@@ -1055,11 +1186,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
               </div>
 
               <div className="p-3 rounded-xl bg-bg-soft/70 dark:bg-[#162315]/70 border border-line-custom/60 dark:border-[#1d2a1a] space-y-1.5 text-[11px] font-semibold text-body-text dark:text-[#aebba8]">
-                <div className="flex items-center justify-between text-xs font-bold text-ink dark:text-white pb-1.5 border-b border-line-custom/50 dark:border-[#1d2a1a]">
-                  <span>Consultation Fee</span>
-                  <span className="text-brand text-sm">₹499</span>
-                </div>
-                <div className="flex items-center gap-1.5 pt-1">
+                <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                   <span>30–40 Min In-Depth Video Call</span>
                 </div>
@@ -1080,7 +1207,7 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
                 className="w-full h-11 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Book on WhatsApp (₹499)</span>
+                <span>Book on WhatsApp</span>
               </a>
 
               <Link

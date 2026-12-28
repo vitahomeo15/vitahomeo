@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="constPostureTitle constPostureDesc">
+  <title id="constPostureTitle">Toilet Posture, Movement &amp; Bowel Routine for Constipation Relief</title>
+  <desc id="constPostureDesc">Four practical daily habits for constipation relief: footstool toilet posture, not delaying urges, walking, and careful laxative use.</desc>
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F9F4" />
+      <stop offset="100%" stop-color="#E7F0E3" />
+    </linearGradient>
+    <filter id="pShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183018" flood-opacity="0.07" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" rx="28" fill="url(#pBg)" />
+  <rect x="36" y="34" width="728" height="532" rx="24" fill="#FFFFFF" filter="url(#pShadow)" />
+
+  <rect x="64" y="60" width="230" height="30" rx="15" fill="#EDF5EC" stroke="#CFE3CC" />
+  <text x="82" y="80" font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2E7D32" letter-spacing="0.7">POSTURE &amp; BOWEL HABITS</text>
+  <text x="64" y="122" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#182217">Toilet Posture, Movement &amp; Rhythm</text>
+  <text x="64" y="147" font-family="Arial, sans-serif" font-size="13.5" fill="#526150">Simple mechanical and timing habits that lower straining right away</text>
+
+  <!-- Card 1 -->
+  <rect x="64" y="176" width="322" height="168" rx="18" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <circle cx="102" cy="216" r="22" fill="#E3F2E1" />
+  <path d="M94 205 L94 218 L108 218 L108 227" fill="none" stroke="#2E7D32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="136" y="213" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Use a Low Footstool</text>
+  <text x="136" y="232" font-family="Arial, sans-serif" font-size="12" fill="#2E7D32" font-weight="700">Uncrimp the rectal angle</text>
+  <text x="84" y="268" font-family="Arial, sans-serif" font-size="13" fill="#465445">Raise your knees slightly above hip level on</text>
+  <text x="84" y="288" font-family="Arial, sans-serif" font-size="13" fill="#465445">a small bathroom stool and lean forward.</text>
+  <text x="84" y="314" font-family="Arial, sans-serif" font-size="12" fill="#687667">Relaxes pelvic floor muscles so stools pass easily.</text>
+
+  <!-- Card 2 -->
+  <rect x="414" y="176" width="322" height="168" rx="18" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <circle cx="452" cy="216" r="22" fill="#E3F2E1" />
+  <circle cx="452" cy="216" r="10" fill="none" stroke="#2E7D32" stroke-width="2.3" />
+  <path d="M452 210 L452 216 L457 219" fill="none" stroke="#2E7D32" stroke-width="2.3" stroke-linecap="round" />
+  <text x="486" y="213" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Never Hold the Urge</text>
+  <text x="486" y="232" font-family="Arial, sans-serif" font-size="12" fill="#2E7D32" font-weight="700">Answer morning signals fast</text>
+  <text x="434" y="268" font-family="Arial, sans-serif" font-size="13" fill="#465445">Delaying due to rushed commutes lets the</text>
+  <text x="434" y="288" font-family="Arial, sans-serif" font-size="13" fill="#465445">colon pull more water out, drying stools hard.</text>
+  <text x="434" y="314" font-family="Arial, sans-serif" font-size="12" fill="#687667">Keep a calm 10-minute bathroom window after meals.</text>
+
+  <!-- Card 3 -->
+  <rect x="64" y="366" width="322" height="168" rx="18" fill="#F8FAF7" stroke="#DCE5DA" stroke-width="1.5" />
+  <circle cx="102" cy="406" r="22" fill="#E3F2E1" />
+  <path d="M92 414 L100 400 L110 410" fill="none" stroke="#2E7D32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="136" y="403" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#182217">Daily 25-Min Walk</text>
+  <text x="136" y="422" font-family="Arial, sans-serif" font-size="12" fill="#2E7D32" font-weight="700">Wake natural gut waves</text>
+  <text x="84" y="458" font-family="Arial, sans-serif" font-size="13" fill="#465445">Sitting all day slows intestinal muscles down.</text>
+  <text x="84" y="478" font-family="Arial, sans-serif" font-size="13" fill="#465445">A brisk morning walk or Pawanmuktasana</text>
+  <text x="84" y="504" font-family="Arial, sans-serif" font-size="12" fill="#687667">yoga twist stimulates peristalsis naturally.</text>
+
+  <!-- Card 4 -->
+  <rect x="414" y="366" width="322" height="168" rx="18" fill="#EDF5EC" stroke="#BFE0BA" stroke-width="1.5" />
+  <circle cx="452" cy="406" r="22" fill="#2E7D32" />
+  <path d="M445 406 L450 411 L460 401" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="486" y="403" font-family="Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1E5C22">Avoid Harsh Laxative Loops</text>
+  <text x="486" y="422" font-family="Arial, sans-serif" font-size="12" fill="#2E7D32" font-weight="700">Protect natural bowel tone</text>
+  <text x="434" y="458" font-family="Arial, sans-serif" font-size="13" fill="#223520">Frequent senna pills or strong herbal churans</text>
+  <text x="434" y="478" font-family="Arial, sans-serif" font-size="13" fill="#223520">can make bowels lazy over months. Work with</text>
+  <text x="434" y="504" font-family="Arial, sans-serif" font-size="12" fill="#2E5430">a doctor before changing long-term medicines.</text>
+</svg>

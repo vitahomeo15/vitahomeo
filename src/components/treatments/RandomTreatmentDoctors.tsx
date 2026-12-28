@@ -101,8 +101,7 @@ export function RandomTreatmentDoctors({
                       : doc.registration_authority || "State Medical Board Registered"}
                   </p>
                   <p className="text-sm text-body-text dark:text-[#c4d4be] pt-1">
-                    Experience: <strong>{doc.experience || "Senior Clinical Practice"}</strong> | Fee:{" "}
-                    <strong className="text-brand">₹{doc.fee || "499"}</strong>
+                    Experience: <strong>{doc.experience || "Senior Clinical Practice"}</strong>
                   </p>
                 </div>
               </div>
@@ -192,7 +191,7 @@ export function RandomTreatmentDoctors({
                   className="w-full inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-button text-xs font-bold text-white bg-brand hover:bg-brand-hover transition-colors shadow-button-premium"
                 >
                   <MessageCircle className="w-3.5 h-3.5" />
-                  Book Consultation (₹{doc.fee || "499"})
+                  Book Consultation
                 </a>
               </div>
             </div>
